@@ -87,6 +87,22 @@ function tipColors() {
 export function lineConfig({ labels, datasets, unit, animate }) {
   const muted = cssVar("--muted");
   const grid = cssVar("--line");
+  const ys = [];
+  for (const series of datasets) {
+    for (const value of series.data || []) {
+      if (Number.isFinite(value)) ys.push(value);
+    }
+  }
+  const yMin = ys.length ? Math.min(...ys) : 0;
+  const yMax = ys.length ? Math.max(...ys) : 0;
+  const ySpan = yMax - yMin;
+  const collapsed = labels.length < 3 || ySpan === 0;
+  const yBounds = collapsed
+    ? unit === "pct"
+      ? { min: Math.min(-1, yMin - 1), max: Math.max(1, yMax + 1) }
+      : { min: yMin === 0 ? -1 : yMin * 0.9, max: yMax === 0 ? 1 : yMax * 1.1 }
+    : {};
+  const compactChf = unit === "chf" && (yBounds.max ?? yMax) - (yBounds.min ?? yMin) > 20000;
   return {
     type: "line",
     data: {
@@ -112,6 +128,7 @@ export function lineConfig({ labels, datasets, unit, animate }) {
       animation: animate && !reducedMotion() ? { duration: 420 } : false,
       normalized: true,
       interaction: { mode: "index", intersect: false },
+      layout: { padding: { left: 4, right: 12, top: 8, bottom: 4 } },
       plugins: {
         legend: { display: false },
         tooltip: {
@@ -135,7 +152,8 @@ export function lineConfig({ labels, datasets, unit, animate }) {
             color: muted,
             maxRotation: 0,
             autoSkip: true,
-            maxTicksLimit: labels.length < 3 ? 2 : 8,
+            maxTicksLimit: labels.length < 3 ? 3 : 7,
+            padding: 12,
             font: { family: FONT, size: 11 },
             callback(value) {
               const iso = this.getLabelForValue(value);
@@ -146,16 +164,22 @@ export function lineConfig({ labels, datasets, unit, animate }) {
           border: { color: grid },
         },
         y: {
-          grace: "6%",
+          ...yBounds,
+          grace: collapsed ? 0 : "8%",
+          afterFit(scale) {
+            scale.width = Math.max(scale.width, unit === "pct" ? 58 : 52);
+          },
           ticks: {
             color: muted,
-            maxTicksLimit: 6,
+            maxTicksLimit: 5,
+            padding: 8,
             font: { family: FONT, size: 11 },
             callback(value) {
               if (unit === "pct") {
                 const digits = Math.abs(value) >= 10 ? 0 : 1;
                 return formatPct(value, digits);
               }
+              if (!compactChf) return formatNumber(value, 0);
               const abs = Math.abs(value);
               const sign = value < 0 ? "−" : "";
               if (abs >= 1000) return `${sign}${Math.round(abs / 1000)}k`;

@@ -279,12 +279,12 @@ td.left .flags { justify-content: flex-start; }
 }
 table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
 th, td {
-  padding: 9px 10px;
+  padding: 8px 8px;
   text-align: right;
-  white-space: nowrap;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
 }
+td.num, th { white-space: nowrap; }
 th {
   background: var(--bg-raise);
   color: var(--muted);
@@ -318,13 +318,17 @@ td.sticky, th.sticky {
   position: sticky;
   left: 0;
   z-index: 2;
+  min-width: 148px;
   background: var(--bg-raise);
+  box-shadow: 8px 0 8px -8px rgba(0, 0, 0, 0.45);
 }
 th.sticky { z-index: 3; }
 tbody tr:hover td { background: color-mix(in srgb, var(--accent) 8%, var(--bg-raise)); }
-tr.row-locked td:first-child { box-shadow: inset 3px 0 0 #ffc14d; }
-tr.row-readonly td:first-child { box-shadow: inset 3px 0 0 var(--info); }
-tr.row-locked.row-readonly td:first-child { box-shadow: inset 3px 0 0 #ffc14d; }
+tbody tr:hover td.sticky,
+tbody tr:hover th.sticky { background: color-mix(in srgb, var(--accent) 8%, var(--bg-raise)); }
+tr.row-locked td:first-child { box-shadow: inset 3px 0 0 #ffc14d, 8px 0 8px -8px rgba(0, 0, 0, 0.45); }
+tr.row-readonly td:first-child { box-shadow: inset 3px 0 0 var(--info), 8px 0 8px -8px rgba(0, 0, 0, 0.45); }
+tr.row-locked.row-readonly td:first-child { box-shadow: inset 3px 0 0 #ffc14d, 8px 0 8px -8px rgba(0, 0, 0, 0.45); }
 .flags { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: wrap; }
 
 .pill {
