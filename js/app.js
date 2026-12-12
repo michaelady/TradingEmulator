@@ -23,8 +23,9 @@ import {
   sectorPalette,
   SERIES_COLORS,
 } from "./charts.js";
+import { drawAltChart, paintAlternatives, syncAltToggles } from "./alternatives.js";
 
-const TABS = ["overview", "portfolio", "trades", "lab"];
+const TABS = ["overview", "portfolio", "trades", "lab", "alts"];
 const BOOK_ORDER = ["Degiro", "ETFs", "Semtech", "True Wealth 3a"];
 const SERIES = [
   { key: "strategy", label: "Simulated book" },
@@ -65,9 +66,19 @@ const state = {
   lab: null,
   labDefaults: null,
   labResult: null,
+  altBuilt: null,
+  altVisible: null,
+  altUnit: "chf",
   charts: {},
   allocSig: "",
 };
+
+function guardrailsEnabled(data = state.data) {
+  const summary = data?.config_summary || {};
+  if (typeof summary.guardrails_enabled === "boolean") return summary.guardrails_enabled;
+  if (typeof summary.risk?.guardrails_enabled === "boolean") return summary.risk.guardrails_enabled;
+  return true;
+}
 
 function compactSpan(start, end) {
   const a = formatDate(start);
@@ -213,6 +224,13 @@ function renderHeader() {
   if (data.simulated !== true) parts.unshift("This payload is not flagged simulated. Treat every figure as paper output anyway.");
   if (data.base_currency && data.base_currency !== "CHF") parts.push(`Payload base currency is ${data.base_currency}.`);
   document.getElementById("disclaimer").textContent = parts.join(" ");
+  const on = guardrailsEnabled(data);
+  const chip = document.getElementById("guardrail-chip");
+  chip.textContent = on ? "Guardrails on" : "Guardrails off";
+  chip.className = on ? "pill ok" : "pill off";
+  chip.title = on
+    ? "Simulated position, sector, and book caps are enforced."
+    : "Simulated — Emulation Only. Risk guardrails are disabled. Locked unvested RSUs and the True Wealth 3a read-only book still apply.";
 }
 
 function renderMoney() {
@@ -258,11 +276,25 @@ function renderModeNote() {
 }
 
 function renderRiskStrip() {
+  const host = document.getElementById("risk-strip");
+  clear(host);
+  if (!guardrailsEnabled()) {
+    const rule = state.data.config_summary?.risk?.concentration_rule || "Risk guardrails are disabled.";
+    host.append(el("div", { class: "callout" }, [
+      el("p", { class: "eyebrow", text: "GUARDRAILS · SETTINGS" }),
+      el("p", {}, [
+        el("strong", { text: "Guardrails off. " }),
+        "Simulated — Emulation Only. Position, sector, book, order-size, turnover, stop-loss, and drawdown caps are not applied, so this book is not marked with limit breaches.",
+      ]),
+      el("p", { text: rule }),
+      el("p", { text: "Locked unvested RSUs stay locked. True Wealth 3a stays a read-only book." }),
+      el("button", { type: "button", class: "text-btn", "data-open-portfolio": "true", text: "Open holdings" }),
+    ]));
+    return;
+  }
   const concentration = buildConcentration(state.data);
   const breaches = concentration.all.filter((row) => row.status === "breach");
   const nears = concentration.all.filter((row) => row.status === "near");
-  const host = document.getElementById("risk-strip");
-  clear(host);
   const callout = el("div", { class: breaches.length ? "callout danger" : "callout" });
   const phrase = (row) => {
     const cap = row.kind === "Single position" ? "single-position cap" : row.kind === "Sector" ? "sector cap" : "book cap";
@@ -582,6 +614,38 @@ function renderGauge(row, kicker) {
 }
 
 function renderLimits() {
+  const panel = document.getElementById("guardrail-panel");
+  const gauges = document.getElementById("gauges");
+  const wrap = document.getElementById("limit-wrap");
+  const summary = document.querySelector("#rule-details summary");
+  if (!guardrailsEnabled()) {
+    const concentration = buildConcentration(state.data);
+    const lockedValue = concentration.locked.reduce((sum, position) => sum + (num(position.market_value_chf) || 0), 0);
+    const total = num(state.data.totals?.total_nav_chf);
+    const lockedPct = total ? (lockedValue / total) * 100 : null;
+    const rule = state.data.config_summary?.risk?.concentration_rule || "Risk guardrails are disabled.";
+    clear(panel);
+    panel.append(el("div", { class: "callout" }, [
+      el("p", { class: "eyebrow", text: "GUARDRAILS · SETTINGS" }),
+      el("p", {}, [
+        el("strong", { text: "Guardrails off. " }),
+        "Simulated — Emulation Only. Concentration is not tested against a cap.",
+      ]),
+    ]));
+    gauges.hidden = true;
+    wrap.hidden = true;
+    clear(gauges);
+    document.getElementById("limit-note").textContent = lockedValue > 0
+      ? `SIMULATED. Locked unvested SMTC RSUs are CHF ${formatNumber(lockedValue, 2)}${lockedPct == null ? "" : ` (${formatPct(lockedPct, 1, { sign: false })} of total simulated NAV)`} and stay locked. True Wealth 3a remains read-only. Those constraints are not risk-limit breaches.`
+      : "SIMULATED. Guardrails are off. Locked lots and read-only books still apply.";
+    if (summary) summary.textContent = "Guardrails setting";
+    document.getElementById("rule-text").textContent = rule;
+    return;
+  }
+  clear(panel);
+  gauges.hidden = false;
+  wrap.hidden = false;
+  if (summary) summary.textContent = "Simulator concentration rule";
   const concentration = buildConcentration(state.data);
   const smtc = concentration.names.find((row) => row.name === "SMTC") || concentration.names[0];
   const semis = concentration.sectors.find((row) => /semiconductor/i.test(row.name)) || concentration.sectors[0];
@@ -821,7 +885,7 @@ function defaultLab() {
   const costs = state.data.config_summary?.costs || {};
   const profile = costs.profiles?.[costs.default_book_profile] || {};
   return {
-    capPct: num(risk.max_position_pct_of_tradable_nav) ?? 15,
+    capPct: guardrailsEnabled() ? (num(risk.max_position_pct_of_tradable_nav) ?? 15) : 15,
     cadence: "monthly",
     commissionChf: num(profile.commission_fixed_chf) ?? 2,
     slippageBps: num(costs.slippage_bps?.default) ?? 5,
@@ -852,6 +916,12 @@ function writeLabInputs() {
   for (const box of document.querySelectorAll("[data-bench]")) box.checked = !!lab.bench[box.dataset.bench];
   setSeg("lab-unit", lab.unit);
   document.getElementById("min-order-note").textContent = `Minimum simulated order CHF ${formatNumber(lab.minOrderChf, 0)}. Rebalance legs smaller than that are skipped.`;
+  const capHint = document.getElementById("cap-hint");
+  if (capHint) {
+    capHint.textContent = guardrailsEnabled()
+      ? "Percent of tradable NAV. Default is the simulator's single-position limit."
+      : "Illustration only. Guardrails are off, so this cap is not a live limit.";
+  }
 }
 
 function pullLabFromDom() {
@@ -1056,6 +1126,9 @@ function redrawVisible() {
   if (!document.getElementById("panel-overview").hidden) refreshEquityChart();
   if (!document.getElementById("panel-portfolio").hidden) refreshAllocCharts();
   if (!document.getElementById("panel-lab").hidden) drawLabChart();
+  if (!document.getElementById("panel-alts").hidden) {
+    drawAltChart(state.altBuilt, state.altVisible, state.altUnit, state.charts);
+  }
 }
 
 function activateTab(id, { push = true } = {}) {
@@ -1194,6 +1267,19 @@ function bind() {
     setSeg("lab-unit", state.lab.unit);
     renderLab();
   });
+  document.getElementById("alt-toggles").addEventListener("change", (event) => {
+    const input = event.target.closest("[data-alt]");
+    if (!input || !state.altVisible) return;
+    state.altVisible[input.dataset.alt] = input.checked;
+    drawAltChart(state.altBuilt, state.altVisible, state.altUnit, state.charts);
+  });
+  document.getElementById("alt-unit").addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    state.altUnit = button.dataset.value;
+    setSeg("alt-unit", state.altUnit);
+    drawAltChart(state.altBuilt, state.altVisible, state.altUnit, state.charts);
+  });
   document.getElementById("lab-reset").addEventListener("click", () => {
     state.lab = structuredClone(state.labDefaults);
     writeLabInputs();
@@ -1234,6 +1320,10 @@ async function boot() {
     renderTrades();
     writeLabInputs();
     renderLab();
+    state.altBuilt = paintAlternatives(data);
+    state.altVisible = Object.fromEntries((state.altBuilt?.rows || []).map((row) => [row.id, true]));
+    syncAltToggles(state.altBuilt, state.altVisible);
+    setSeg("alt-unit", state.altUnit);
     document.getElementById("boot").hidden = true;
     document.getElementById("main").hidden = false;
     const hash = location.hash.replace("#", "");

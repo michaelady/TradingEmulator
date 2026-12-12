@@ -84,7 +84,7 @@ function tipColors() {
   };
 }
 
-export function lineConfig({ labels, datasets, unit, animate }) {
+export function lineConfig({ labels, datasets, unit, animate, yearTicks = false }) {
   const muted = cssVar("--muted");
   const grid = cssVar("--line");
   const ys = [];
@@ -152,12 +152,14 @@ export function lineConfig({ labels, datasets, unit, animate }) {
             color: muted,
             maxRotation: 0,
             autoSkip: true,
-            maxTicksLimit: labels.length < 3 ? 3 : 7,
+            maxTicksLimit: yearTicks ? 8 : labels.length < 3 ? 3 : 7,
             padding: 12,
             font: { family: FONT, size: 11 },
             callback(value) {
               const iso = this.getLabelForValue(value);
-              return formatDate(iso).replace(/ \d{4}$/, "");
+              const full = formatDate(iso);
+              if (yearTicks) return full.replace(/^\d{1,2} /, "");
+              return full.replace(/ \d{4}$/, "");
             },
           },
           grid: { color: grid, drawTicks: false },

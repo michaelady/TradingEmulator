@@ -34,6 +34,8 @@
     </div>
     <div class="shell status">
       <p class="badge">SIMULATED PAPER TRADING · CHF</p>
+      <p class="emulation">Simulated — Emulation Only</p>
+      <p class="meta" id="guardrail-chip">Guardrails</p>
       <p class="meta" id="updated">Loading simulated snapshot…</p>
       <p class="meta" id="fx">USD/CHF — · EUR/CHF —</p>
     </div>
@@ -43,6 +45,7 @@
         <button type="button" role="tab" id="tab-portfolio" data-tab="portfolio" aria-controls="panel-portfolio" aria-selected="false" tabindex="-1">Portfolio &amp; Books</button>
         <button type="button" role="tab" id="tab-trades" data-tab="trades" aria-controls="panel-trades" aria-selected="false" tabindex="-1">Simulated Trade Log</button>
         <button type="button" role="tab" id="tab-lab" data-tab="lab" aria-controls="panel-lab" aria-selected="false" tabindex="-1">Backtest &amp; Strategy Lab</button>
+        <button type="button" role="tab" id="tab-alts" data-tab="alts" aria-controls="panel-alts" aria-selected="false" tabindex="-1">Alternative Strategies</button>
       </div>
     </div>
   </header>
@@ -148,9 +151,10 @@
       </div>
       <p class="empty" id="holdings-empty" hidden>No simulated holdings match this filter.</p>
 
+      <div id="guardrail-panel"></div>
       <div class="gauge-grid" id="gauges"></div>
       <p class="note" id="limit-note"></p>
-      <div class="table-wrap limit-scroll">
+      <div class="table-wrap limit-scroll" id="limit-wrap">
         <table>
           <thead>
             <tr>
@@ -268,7 +272,7 @@
               <input id="cap-range" type="range" min="1" max="100" step="1" value="15" aria-valuemin="1" aria-valuemax="100">
               <input id="cap-num" type="number" min="1" max="100" step="1" value="15" inputmode="decimal">
             </div>
-            <span class="hint">Percent of tradable NAV. Default is the simulator's single-position limit.</span>
+            <span class="hint" id="cap-hint">Percent of tradable NAV. Default is the simulator's single-position limit.</span>
           </label>
           <label class="field">Rebalance cadence
             <select id="cadence">
@@ -373,11 +377,81 @@
         </div>
       </div>
     </section>
+
+    <section class="panel" id="panel-alts" data-panel="alts" role="tabpanel" aria-labelledby="tab-alts" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Simulated — Emulation Only · CHF · Degiro</p>
+          <h2>Alternative Strategies</h2>
+        </div>
+      </div>
+      <p class="empty" id="alt-missing" hidden>This simulated payload has no alternative_strategies block.</p>
+      <div id="alt-body" class="stack">
+        <p class="lede" id="alt-lead"></p>
+        <div class="toolbar">
+          <div class="series-toggles" id="alt-toggles"></div>
+          <div class="seg" id="alt-unit" role="group" aria-label="Alternative strategy chart units">
+            <button type="button" data-value="chf" aria-pressed="true">CHF</button>
+            <button type="button" data-value="pct" aria-pressed="false">% return</button>
+          </div>
+        </div>
+        <article class="card chart-card">
+          <h3 id="alt-chart-title">Simulated 10-year monthly equity curves</h3>
+          <div class="chart-box" id="alt-box">
+            <div class="watermark" aria-hidden="true">SIMULATED</div>
+            <canvas id="alt-chart" role="img" aria-label="Simulated 10-year monthly equity curves in CHF"></canvas>
+          </div>
+          <p class="empty" id="alt-chart-empty" hidden>Select a series to plot the simulated curves.</p>
+          <p class="note" id="alt-caption"></p>
+        </article>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col" class="left">Strategy</th>
+                <th scope="col">Total return</th>
+                <th scope="col">Return vs S&amp;P</th>
+                <th scope="col">Ending wealth multiple</th>
+                <th scope="col">Final CHF</th>
+                <th scope="col">CAGR</th>
+                <th scope="col">Max DD</th>
+                <th scope="col">Sharpe</th>
+                <th scope="col">Volatility</th>
+                <th scope="col">Win rate</th>
+                <th scope="col">Trades</th>
+              </tr>
+            </thead>
+            <tbody id="alt-metrics"></tbody>
+          </table>
+        </div>
+        <div>
+          <h3 id="alt-live-title">Live simulation</h3>
+          <p class="note" id="alt-live-note"></p>
+        </div>
+        <div class="kpi-grid money" id="alt-indicators"></div>
+        <div class="strategy-live" id="alt-live"></div>
+        <article class="card">
+          <h3>Caveats</h3>
+          <p class="note">Simulated — Emulation Only. These notes come from the payload.</p>
+          <ol id="alt-caveats"></ol>
+        </article>
+        <article class="card">
+          <h3>Sensitivity</h3>
+          <p class="note" id="alt-sensitivity-note"></p>
+          <div class="table-wrap">
+            <table>
+              <thead id="alt-sens-head"></thead>
+              <tbody id="alt-sens-body"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="shell">
-      <p><strong>SIMULATED PAPER TRADING · CHF</strong> · Europe/Zurich · No brokerage connected · No real orders</p>
+      <p><strong>SIMULATED PAPER TRADING · CHF</strong> · Simulated — Emulation Only · Europe/Zurich · No brokerage connected · No real orders</p>
       <p>Daily refresh replaces <code>data/dashboard.json</code>. <a href="./data/dashboard.json">Open the simulated payload</a>.</p>
     </div>
   </footer>
