@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trading Emulator · Simulated Paper Trading · CHF</title>
+  <meta name="description" content="Simulated paper-trading emulator in CHF (Europe/Zurich). All balances, charts, metrics, and trades are simulated. No brokerage is connected.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("te-theme");
+        var theme = stored || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.dataset.theme = theme === "light" ? "light" : "dark";
+      } catch (err) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell top-row">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">TE</div>
+        <div>
+          <p class="kicker">Paper-trading emulator · Europe/Zurich</p>
+          <h1>Trading Emulator</h1>
+        </div>
+      </div>
+      <button type="button" class="theme-btn" id="theme-toggle" aria-pressed="false">Light mode</button>
+    </div>
+    <div class="shell status">
+      <p class="badge">SIMULATED PAPER TRADING · CHF</p>
+      <p class="emulation">Simulated — Emulation Only</p>
+      <p class="meta" id="guardrail-chip">Guardrails</p>
+      <p class="meta" id="updated">Loading simulated snapshot…</p>
+      <p class="meta" id="fx">USD/CHF — · EUR/CHF —</p>
+    </div>
+    <div class="shell">
+      <div class="tabs" role="tablist" aria-label="Simulated book views">
+        <button type="button" role="tab" id="tab-overview" data-tab="overview" aria-controls="panel-overview" aria-selected="true">Overview &amp; Benchmarks</button>
+        <button type="button" role="tab" id="tab-portfolio" data-tab="portfolio" aria-controls="panel-portfolio" aria-selected="false" tabindex="-1">Portfolio &amp; Books</button>
+        <button type="button" role="tab" id="tab-trades" data-tab="trades" aria-controls="panel-trades" aria-selected="false" tabindex="-1">Simulated Trade Log</button>
+        <button type="button" role="tab" id="tab-lab" data-tab="lab" aria-controls="panel-lab" aria-selected="false" tabindex="-1">Backtest &amp; Strategy Lab</button>
+        <button type="button" role="tab" id="tab-alts" data-tab="alts" aria-controls="panel-alts" aria-selected="false" tabindex="-1">Alternative Strategies</button>
+      </div>
+    </div>
+  </header>
+
+  <p class="disclaimer shell" id="disclaimer">Simulation only. Paper-trading emulator. No brokerage is connected. All balances, charts, metrics, and trades on this page are simulated in CHF.</p>
+  <p class="boot shell" id="boot">Loading the simulated CHF book from ./data/dashboard.json…</p>
+  <p class="error shell" id="load-error" hidden></p>
+
+  <main id="main" class="shell" hidden>
+    <section class="panel" id="panel-overview" data-panel="overview" role="tabpanel" aria-labelledby="tab-overview">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">SIMULATED · CHF</p>
+          <h2>Overview &amp; Benchmarks</h2>
+        </div>
+        <div class="toolbar">
+          <div class="seg" id="curve-mode" role="group" aria-label="Equity history">
+            <button type="button" data-value="live" aria-pressed="false">Live book</button>
+            <button type="button" data-value="proforma" aria-pressed="true">Pro-forma backcast</button>
+          </div>
+          <div class="seg" id="curve-unit" role="group" aria-label="Chart units">
+            <button type="button" data-value="chf" aria-pressed="true">CHF</button>
+            <button type="button" data-value="pct" aria-pressed="false">% return</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="kpi-grid money" id="kpi-money"></div>
+      <div class="kpi-grid perf" id="kpi-perf"></div>
+      <div class="callout" id="mode-note"></div>
+      <div id="risk-strip"></div>
+
+      <article class="card chart-card">
+        <div class="toolbar">
+          <h3 id="chart-title">Simulated equity curve</h3>
+          <div class="series-toggles" id="series-toggles">
+            <label class="check"><input type="checkbox" data-series="strategy" checked> Simulated book</label>
+            <label class="check"><input type="checkbox" data-series="buy_hold" checked> Buy &amp; Hold</label>
+            <label class="check"><input type="checkbox" data-series="sp500" checked> S&amp;P 500 (^GSPC)</label>
+            <label class="check"><input type="checkbox" data-series="global_equities" checked> FTSE All-World (VWCE.DE)</label>
+            <label class="check"><input type="checkbox" data-series="nasdaq100" checked> Nasdaq-100 (^NDX)</label>
+            <label class="check"><input type="checkbox" data-series="smi" checked> SMI (^SSMI)</label>
+          </div>
+        </div>
+        <div class="chart-box" id="equity-box">
+          <div class="watermark" aria-hidden="true">SIMULATED</div>
+          <canvas id="equity-chart" role="img" aria-label="Simulated equity curve in CHF"></canvas>
+        </div>
+        <p class="empty" id="equity-empty" hidden>No simulated series is selected.</p>
+        <p class="note" id="chart-caption"></p>
+      </article>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="note" style="caption-side:top;padding:10px 12px 0;text-align:left">SIMULATED benchmark comparison · CHF</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="left">Series</th>
+              <th scope="col">Return</th>
+              <th scope="col">Max drawdown</th>
+              <th scope="col">Alpha of book</th>
+            </tr>
+          </thead>
+          <tbody id="bench-body"></tbody>
+        </table>
+      </div>
+      <p class="note" id="bench-note"></p>
+    </section>
+
+    <section class="panel" id="panel-portfolio" data-panel="portfolio" role="tabpanel" aria-labelledby="tab-portfolio" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">SIMULATED · HOLDINGS · CHF</p>
+          <h2>Portfolio &amp; Books</h2>
+        </div>
+        <p class="note" id="holdings-count"></p>
+      </div>
+      <div class="book-grid" id="book-cards"></div>
+      <div class="filters">
+        <div class="check-row" id="book-filters" role="group" aria-label="Filter by book"></div>
+        <label class="field">Filter holdings
+          <input id="holding-search" type="search" placeholder="Symbol, name, sector" autocomplete="off">
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table id="holdings-table">
+          <thead>
+            <tr>
+              <th scope="col" class="left sticky" aria-sort="none"><button type="button" data-sort="symbol">Symbol</button></th>
+              <th scope="col" class="left" aria-sort="none"><button type="button" data-sort="book">Book</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="shares">Shares</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="last_price">Price</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="currency">Ccy</button></th>
+              <th scope="col" aria-sort="descending"><button type="button" data-sort="market_value_chf">CHF value</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="weight">Weight</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="cost_basis_chf">Cost basis</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="unrealized_chf">Unrealized P&amp;L</button></th>
+              <th scope="col" class="left">Flags</th>
+            </tr>
+          </thead>
+          <tbody id="holdings-body"></tbody>
+        </table>
+      </div>
+      <p class="empty" id="holdings-empty" hidden>No simulated holdings match this filter.</p>
+
+      <div id="guardrail-panel"></div>
+      <div class="gauge-grid" id="gauges"></div>
+      <p class="note" id="limit-note"></p>
+      <div class="table-wrap limit-scroll" id="limit-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" class="left">Check</th>
+              <th scope="col" class="left">Name</th>
+              <th scope="col">Weight</th>
+              <th scope="col">Limit</th>
+              <th scope="col">Vs cap</th>
+              <th scope="col" class="left">Status</th>
+            </tr>
+          </thead>
+          <tbody id="limit-body"></tbody>
+        </table>
+      </div>
+      <details class="card" id="rule-details">
+        <summary>Simulator concentration rule</summary>
+        <p id="rule-text"></p>
+      </details>
+
+      <div class="toolbar">
+        <h3>Simulated allocation</h3>
+        <label class="check"><input type="checkbox" id="alloc-locked"> Show locked RSUs as their own slice</label>
+      </div>
+      <div class="split">
+        <article class="card">
+          <h3>Books</h3>
+          <div class="chart-box sm">
+            <div class="watermark" aria-hidden="true">SIMULATED</div>
+            <canvas id="book-chart" role="img" aria-label="Simulated book allocation"></canvas>
+          </div>
+          <ul class="legend" id="book-legend"></ul>
+        </article>
+        <article class="card">
+          <h3>Sectors</h3>
+          <div class="chart-box sm">
+            <div class="watermark" aria-hidden="true">SIMULATED</div>
+            <canvas id="sector-chart" role="img" aria-label="Simulated sector allocation"></canvas>
+          </div>
+          <ul class="legend" id="sector-legend"></ul>
+        </article>
+      </div>
+      <p class="note" id="alloc-note"></p>
+    </section>
+
+    <section class="panel" id="panel-trades" data-panel="trades" role="tabpanel" aria-labelledby="tab-trades" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">SIMULATED · PAPER FILLS · CHF</p>
+          <h2>Simulated Trade Log</h2>
+        </div>
+        <p class="note" id="trade-count"></p>
+      </div>
+      <div class="filters">
+        <label class="field">Book
+          <select id="trade-book"><option value="all">All books</option></select>
+        </label>
+        <label class="field">Symbol
+          <select id="trade-symbol"><option value="all">All symbols</option></select>
+        </label>
+        <label class="field">Side
+          <select id="trade-side">
+            <option value="all">All sides</option>
+            <option value="buy">Buy</option>
+            <option value="sell">Sell</option>
+          </select>
+        </label>
+        <label class="field">Search
+          <input id="trade-search" type="search" placeholder="Rationale or symbol" autocomplete="off">
+        </label>
+        <div class="exports">
+          <button type="button" class="export-btn" id="export-csv">Export CSV</button>
+          <button type="button" class="export-btn" id="export-json">Export JSON</button>
+        </div>
+      </div>
+      <div class="empty" id="trades-empty">
+        <p class="eyebrow">SIMULATED TRADE LOG</p>
+        <h3>No simulated trades logged yet</h3>
+        <p>The engine has not recorded a paper fill. When fills are added to <code>data/dashboard.json</code> they will show up here. Nothing in this log is a live order.</p>
+      </div>
+      <p class="empty" id="trades-none" hidden>No simulated trades match this filter.</p>
+      <div class="table-wrap" id="trades-wrap" hidden>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" class="left">Timestamp</th>
+              <th scope="col" class="left">Book</th>
+              <th scope="col" class="left">Symbol</th>
+              <th scope="col" class="left">Side</th>
+              <th scope="col">Quantity</th>
+              <th scope="col">Fill price</th>
+              <th scope="col">Ccy</th>
+              <th scope="col">FX rate</th>
+              <th scope="col">Fees CHF</th>
+              <th scope="col">Slippage bps</th>
+              <th scope="col" class="left">Rationale</th>
+            </tr>
+          </thead>
+          <tbody id="trades-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-lab" data-panel="lab" role="tabpanel" aria-labelledby="tab-lab" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">SIMULATED · IN-BROWSER ILLUSTRATION · CHF</p>
+          <h2>Backtest &amp; Strategy Lab</h2>
+        </div>
+      </div>
+      <p class="lede" id="lab-lead"></p>
+      <div class="lab-layout">
+        <div class="card controls">
+          <label class="field">Max single-position cap
+            <div class="cap-row">
+              <input id="cap-range" type="range" min="1" max="100" step="1" value="15" aria-valuemin="1" aria-valuemax="100">
+              <input id="cap-num" type="number" min="1" max="100" step="1" value="15" inputmode="decimal">
+            </div>
+            <span class="hint" id="cap-hint">Percent of tradable NAV. Default is the simulator's single-position limit.</span>
+          </label>
+          <label class="field">Rebalance cadence
+            <select id="cadence">
+              <option value="daily">Daily</option>
+              <option value="weekly">Weekly (5 sessions)</option>
+              <option value="monthly" selected>Monthly (21 sessions)</option>
+              <option value="quarterly">Quarterly (63 sessions)</option>
+              <option value="once">Once at the open</option>
+            </select>
+            <span class="hint">Also how often the trend filter may switch.</span>
+          </label>
+          <label class="field">Commission CHF
+            <input id="commission" type="number" min="0" max="10000" step="0.5" value="2">
+          </label>
+          <label class="field">Slippage bps
+            <input id="slippage" type="number" min="0" max="1000" step="1" value="5">
+          </label>
+          <p class="hint" id="min-order-note"></p>
+          <fieldset>
+            <legend>Trend / volatility filter</legend>
+            <label class="field">SMA sessions
+              <input id="sma" type="number" min="2" max="120" step="1" value="20">
+            </label>
+            <label class="field">Volatility window
+              <input id="vol-window" type="number" min="2" max="120" step="1" value="20">
+            </label>
+            <label class="field">Max annualized vol %
+              <input id="max-vol" type="number" min="1" max="400" step="1" value="80">
+            </label>
+            <span class="hint">Invested only when the static book is above its SMA and trailing vol is under the cap. Otherwise simulated cash earns 0.</span>
+          </fieldset>
+          <label class="field">Single-name proxy
+            <select id="proxy">
+              <option value="nasdaq" selected>Nasdaq-100</option>
+              <option value="sp500">S&amp;P 500</option>
+              <option value="blend">50/50 Nasdaq-100 and S&amp;P 500</option>
+            </select>
+            <span class="hint">Used for names without their own series. Changing it recomputes the SMTC residual.</span>
+          </label>
+          <div class="stack strategy-list" id="strategy-toggles">
+            <label class="check"><input type="checkbox" data-strategy="buy_hold" checked> <span>Buy &amp; Hold<small>Engine pro-forma path. No extra costs.</small></span></label>
+            <label class="check"><input type="checkbox" data-strategy="trim" checked> <span>SMTC trim → global ETFs<small>Cap vested SMTC and shift the excess into FTSE All-World.</small></span></label>
+            <label class="check"><input type="checkbox" data-strategy="equal" checked> <span>Equal-weight rebalance<small>Each tradable symbol to 1/N, using the return map below.</small></span></label>
+            <label class="check"><input type="checkbox" data-strategy="trend" checked> <span>Trend / volatility filter<small>Hold the static book or simulated cash.</small></span></label>
+          </div>
+          <div class="stack">
+            <p class="kicker">Benchmark overlays</p>
+            <label class="check"><input type="checkbox" data-bench="sp500"> S&amp;P 500 (^GSPC)</label>
+            <label class="check"><input type="checkbox" data-bench="global_equities"> FTSE All-World (VWCE.DE)</label>
+            <label class="check"><input type="checkbox" data-bench="nasdaq100"> Nasdaq-100 (^NDX)</label>
+            <label class="check"><input type="checkbox" data-bench="smi"> SMI (^SSMI)</label>
+          </div>
+          <div class="seg" id="lab-unit" role="group" aria-label="Lab chart units">
+            <button type="button" data-value="chf" aria-pressed="true">CHF</button>
+            <button type="button" data-value="pct" aria-pressed="false">% vs start</button>
+          </div>
+          <button type="button" class="reset-btn" id="lab-reset">Reset parameters</button>
+        </div>
+        <div class="stack">
+          <article class="card chart-card">
+            <h3 id="lab-chart-title">Simulated strategy curves</h3>
+            <div class="chart-box" id="lab-box">
+              <div class="watermark" aria-hidden="true">SIMULATED</div>
+              <canvas id="lab-chart" role="img" aria-label="Simulated strategy comparison in CHF"></canvas>
+            </div>
+            <p class="empty" id="lab-empty" hidden>Select a strategy to plot the simulated curves.</p>
+            <p class="note" id="lab-caption"></p>
+          </article>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col" class="left">Strategy</th>
+                  <th scope="col">End CHF</th>
+                  <th scope="col">Return</th>
+                  <th scope="col">Max DD</th>
+                  <th scope="col">Sharpe</th>
+                  <th scope="col">Volatility</th>
+                  <th scope="col">Costs CHF</th>
+                </tr>
+              </thead>
+              <tbody id="lab-metrics"></tbody>
+            </table>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col" class="left">Alpha pp/yr</th>
+                  <th scope="col">vs Buy &amp; Hold</th>
+                  <th scope="col">vs S&amp;P 500</th>
+                  <th scope="col">vs FTSE All-World</th>
+                  <th scope="col">vs Nasdaq-100</th>
+                  <th scope="col">vs SMI</th>
+                </tr>
+              </thead>
+              <tbody id="lab-alpha"></tbody>
+            </table>
+          </div>
+          <ul class="stack" id="lab-notes"></ul>
+          <details class="card mapping" id="lab-mapping"></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-alts" data-panel="alts" role="tabpanel" aria-labelledby="tab-alts" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Simulated — Emulation Only · CHF · Degiro</p>
+          <h2>Alternative Strategies</h2>
+        </div>
+      </div>
+      <p class="empty" id="alt-missing" hidden>This simulated payload has no alternative_strategies block.</p>
+      <div id="alt-body" class="stack">
+        <p class="lede" id="alt-lead"></p>
+        <div class="toolbar">
+          <div class="series-toggles" id="alt-toggles"></div>
+          <div class="seg" id="alt-unit" role="group" aria-label="Alternative strategy chart units">
+            <button type="button" data-value="chf" aria-pressed="true">CHF</button>
+            <button type="button" data-value="pct" aria-pressed="false">% return</button>
+          </div>
+        </div>
+        <article class="card chart-card">
+          <h3 id="alt-chart-title">Simulated 10-year monthly equity curves</h3>
+          <div class="chart-box" id="alt-box">
+            <div class="watermark" aria-hidden="true">SIMULATED</div>
+            <canvas id="alt-chart" role="img" aria-label="Simulated 10-year monthly equity curves in CHF"></canvas>
+          </div>
+          <p class="empty" id="alt-chart-empty" hidden>Select a series to plot the simulated curves.</p>
+          <p class="note" id="alt-caption"></p>
+        </article>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col" class="left">Strategy</th>
+                <th scope="col">Total return</th>
+                <th scope="col">Return vs S&amp;P</th>
+                <th scope="col">Ending wealth multiple</th>
+                <th scope="col">Final CHF</th>
+                <th scope="col">CAGR</th>
+                <th scope="col">Max DD</th>
+                <th scope="col">Sharpe</th>
+                <th scope="col">Volatility</th>
+                <th scope="col">Win rate</th>
+                <th scope="col">Trades</th>
+              </tr>
+            </thead>
+            <tbody id="alt-metrics"></tbody>
+          </table>
+        </div>
+        <div>
+          <h3 id="alt-live-title">Live simulation</h3>
+          <p class="note" id="alt-live-note"></p>
+        </div>
+        <div class="kpi-grid money" id="alt-indicators"></div>
+        <div class="strategy-live" id="alt-live"></div>
+        <article class="card">
+          <h3>Caveats</h3>
+          <p class="note">Simulated — Emulation Only. These notes come from the payload.</p>
+          <ol id="alt-caveats"></ol>
+        </article>
+        <article class="card">
+          <h3>Sensitivity</h3>
+          <p class="note" id="alt-sensitivity-note"></p>
+          <div class="table-wrap">
+            <table>
+              <thead id="alt-sens-head"></thead>
+              <tbody id="alt-sens-body"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">
+      <p><strong>SIMULATED PAPER TRADING · CHF</strong> · Simulated — Emulation Only · Europe/Zurich · No brokerage connected · No real orders</p>
+      <p>Daily refresh replaces <code>data/dashboard.json</code>. <a href="./data/dashboard.json">Open the simulated payload</a>.</p>
+    </div>
+  </footer>
+
+  <script src="./vendor/chart.umd.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

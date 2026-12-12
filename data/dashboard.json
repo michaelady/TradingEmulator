@@ -1,0 +1,6483 @@
+{
+  "simulated": true,
+  "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
+  "base_currency": "CHF",
+  "timezone": "Europe/Zurich",
+  "generated_at": "2026-12-12T21:35:52+01:00",
+  "as_of": "2026-12-11",
+  "inception_date": "2026-12-11",
+  "source": {
+    "primary": "/workspace/invest/yahoo-portfolio-2026-10-27-0806.json",
+    "primary_as_of": "2026-10-27T08:06:00+01:00",
+    "cost_basis_sources": [
+      "/workspace/invest/yahoo-portfolio-2026-09-30-0801.json",
+      "/workspace/invest/yahoo-portfolio-2026-09-29-0758.json",
+      "/workspace/invest/yahoo-portfolio-2026-09-21-0810.json"
+    ],
+    "csv_exports_available": [
+      "/workspace/invest/yahoo-exports/Degiro.csv",
+      "/workspace/invest/yahoo-exports/ETFs.csv",
+      "/workspace/invest/yahoo-exports/Semtech-850-recheck.csv",
+      "/workspace/invest/yahoo-exports/Semtech.csv",
+      "/workspace/invest/yahoo-exports/TrueWealth3a.csv"
+    ]
+  },
+  "totals": {
+    "simulated": true,
+    "currency": "CHF",
+    "by_book": {
+      "Degiro": {
+        "tradable_chf": 30260.95,
+        "locked_chf": 0,
+        "cash_chf": 0.0,
+        "total_chf": 30260.95
+      },
+      "ETFs": {
+        "tradable_chf": 16995.15,
+        "locked_chf": 0,
+        "cash_chf": 0.0,
+        "total_chf": 16995.15
+      },
+      "Semtech": {
+        "tradable_chf": 76617.48,
+        "locked_chf": 101675.9,
+        "cash_chf": 0.0,
+        "total_chf": 178293.38
+      },
+      "True Wealth 3a": {
+        "tradable_chf": 12816.72,
+        "locked_chf": 0,
+        "cash_chf": 0.0,
+        "total_chf": 12816.72
+      }
+    },
+    "tradable_chf": 136690.3,
+    "locked_chf": 101675.9,
+    "cash_chf": 0.0,
+    "tradable_nav_chf": 136690.3,
+    "total_nav_chf": 238366.2
+  },
+  "fx_rates_to_chf": {
+    "USD": {
+      "rate": 0.8650500178337097,
+      "date": "2026-12-11"
+    },
+    "EUR": {
+      "rate": 0.9309499859809875,
+      "date": "2026-12-11"
+    },
+    "CHF": {
+      "rate": 1.0,
+      "date": "2026-12-11"
+    }
+  },
+  "positions": [
+    {
+      "book": "Degiro",
+      "id": "AMD",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "currency": "USD",
+      "sector": "Semiconductors",
+      "asset_class": "Equity",
+      "shares": 21.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 420.2799987792969,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 7634.83,
+      "cost_basis_chf": 2924.85,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": 4709.98,
+      "unrealized_pct": 161.03,
+      "weight_of_tradable_pct": 5.59,
+      "weight_of_total_pct": 3.2,
+      "simulated": true
+    },
+    {
+      "book": "Degiro",
+      "id": "RKLB",
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "currency": "USD",
+      "sector": "Aerospace & Space",
+      "asset_class": "Equity",
+      "shares": 159.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 55.84000015258789,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 7680.4,
+      "cost_basis_chf": 8409.13,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": -728.73,
+      "unrealized_pct": -8.67,
+      "weight_of_tradable_pct": 5.62,
+      "weight_of_total_pct": 3.22,
+      "simulated": true
+    },
+    {
+      "book": "Degiro",
+      "id": "SPCX",
+      "symbol": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "currency": "USD",
+      "sector": "Aerospace & Space",
+      "asset_class": "Equity",
+      "shares": 65.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 144.75999450683594,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 8139.6,
+      "cost_basis_chf": 8091.83,
+      "cost_basis_method": "estimated_prior_plus_adds",
+      "unrealized_chf": 47.77,
+      "unrealized_pct": 0.59,
+      "weight_of_tradable_pct": 5.95,
+      "weight_of_total_pct": 3.41,
+      "simulated": true
+    },
+    {
+      "book": "Degiro",
+      "id": "MSFT",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "currency": "USD",
+      "sector": "Software",
+      "asset_class": "Equity",
+      "shares": 9.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 439.9100036621094,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 3424.9,
+      "cost_basis_chf": 2744.08,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": 680.82,
+      "unrealized_pct": 24.81,
+      "weight_of_tradable_pct": 2.51,
+      "weight_of_total_pct": 1.44,
+      "simulated": true
+    },
+    {
+      "book": "Degiro",
+      "id": "SMTC",
+      "symbol": "SMTC",
+      "name": "Semtech Corp",
+      "currency": "USD",
+      "sector": "Semiconductors",
+      "asset_class": "Equity",
+      "shares": 18.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 104.19999694824219,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 1622.49,
+      "cost_basis_chf": 2009.91,
+      "cost_basis_method": "estimated_prior_plus_adds",
+      "unrealized_chf": -387.42,
+      "unrealized_pct": -19.28,
+      "weight_of_tradable_pct": 1.19,
+      "weight_of_total_pct": 0.68,
+      "simulated": true
+    },
+    {
+      "book": "Degiro",
+      "id": "MRVL",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "currency": "USD",
+      "sector": "Semiconductors",
+      "asset_class": "Equity",
+      "shares": 4.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 148.86000061035156,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 515.09,
+      "cost_basis_chf": 922.16,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": -407.07,
+      "unrealized_pct": -44.14,
+      "weight_of_tradable_pct": 0.38,
+      "weight_of_total_pct": 0.22,
+      "simulated": true
+    },
+    {
+      "book": "Degiro",
+      "id": "SMCI",
+      "symbol": "SMCI",
+      "name": "Super Micro Computer",
+      "currency": "USD",
+      "sector": "AI Hardware / Servers",
+      "asset_class": "Equity",
+      "shares": 10.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 21.579999923706055,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 186.68,
+      "cost_basis_chf": 374.5,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": -187.82,
+      "unrealized_pct": -50.15,
+      "weight_of_tradable_pct": 0.14,
+      "weight_of_total_pct": 0.08,
+      "simulated": true
+    },
+    {
+      "book": "Degiro",
+      "id": "VAN.F",
+      "symbol": "VAN.F",
+      "name": "Advantest Corp (Frankfurt)",
+      "currency": "EUR",
+      "sector": "Semiconductors",
+      "asset_class": "Equity",
+      "shares": 5.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 149.44000244140625,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.9309499859809875,
+      "market_value_chf": 695.61,
+      "cost_basis_chf": 474.26,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": 221.35,
+      "unrealized_pct": 46.67,
+      "weight_of_tradable_pct": 0.51,
+      "weight_of_total_pct": 0.29,
+      "simulated": true
+    },
+    {
+      "book": "Degiro",
+      "id": "ADCT",
+      "symbol": "ADCT",
+      "name": "ADC Therapeutics",
+      "currency": "USD",
+      "sector": "Biotech",
+      "asset_class": "Equity",
+      "shares": 20.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 1.6299999952316284,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 28.2,
+      "cost_basis_chf": 46.68,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": -18.48,
+      "unrealized_pct": -39.59,
+      "weight_of_tradable_pct": 0.02,
+      "weight_of_total_pct": 0.01,
+      "simulated": true
+    },
+    {
+      "book": "Degiro",
+      "id": "SPCE",
+      "symbol": "SPCE",
+      "name": "Virgin Galactic",
+      "currency": "USD",
+      "sector": "Aerospace & Space",
+      "asset_class": "Equity",
+      "shares": 332.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 1.159999966621399,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 333.15,
+      "cost_basis_chf": 667.7,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": -334.55,
+      "unrealized_pct": -50.1,
+      "weight_of_tradable_pct": 0.24,
+      "weight_of_total_pct": 0.14,
+      "simulated": true
+    },
+    {
+      "book": "ETFs",
+      "id": "VWCE.DE",
+      "symbol": "VWCE.DE",
+      "name": "Vanguard FTSE All-World UCITS ETF (Acc)",
+      "currency": "EUR",
+      "sector": "Global Equity ETF",
+      "asset_class": "ETF",
+      "shares": 62.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 165.0,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.9309499859809875,
+      "market_value_chf": 9523.62,
+      "cost_basis_chf": 9058.69,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": 464.93,
+      "unrealized_pct": 5.13,
+      "weight_of_tradable_pct": 6.97,
+      "weight_of_total_pct": 4.0,
+      "simulated": true
+    },
+    {
+      "book": "ETFs",
+      "id": "NQSE.DE",
+      "symbol": "NQSE.DE",
+      "name": "iShares NASDAQ 100 UCITS ETF EUR Hdg (Acc)",
+      "currency": "EUR",
+      "sector": "Nasdaq-100 ETF",
+      "asset_class": "ETF",
+      "shares": 526.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 15.258000373840332,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.9309499859809875,
+      "market_value_chf": 7471.53,
+      "cost_basis_chf": 6518.18,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": 953.35,
+      "unrealized_pct": 14.63,
+      "weight_of_tradable_pct": 5.47,
+      "weight_of_total_pct": 3.13,
+      "simulated": true
+    },
+    {
+      "book": "Semtech",
+      "id": "SMTC",
+      "symbol": "SMTC",
+      "name": "Semtech Corp",
+      "currency": "USD",
+      "sector": "Semiconductors",
+      "asset_class": "Equity",
+      "shares": 850.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 104.19999694824219,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 76617.48,
+      "cost_basis_chf": 65189.7,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": 11427.78,
+      "unrealized_pct": 17.53,
+      "weight_of_tradable_pct": 56.05,
+      "weight_of_total_pct": 32.14,
+      "simulated": true
+    },
+    {
+      "book": "Semtech",
+      "id": "SMTC#RSU",
+      "symbol": "SMTC",
+      "name": "Semtech Corp",
+      "currency": "USD",
+      "sector": "Semiconductors",
+      "asset_class": "Equity",
+      "shares": 1128.0,
+      "locked": true,
+      "tradable": false,
+      "lot_type": "unvested_rsu",
+      "last_price": 104.19999694824219,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 0.8650500178337097,
+      "market_value_chf": 101675.9,
+      "cost_basis_chf": 168994.69,
+      "cost_basis_method": "yahoo_book_level",
+      "unrealized_chf": -67318.79,
+      "unrealized_pct": -39.83,
+      "weight_of_tradable_pct": null,
+      "weight_of_total_pct": 42.66,
+      "simulated": true
+    },
+    {
+      "book": "True Wealth 3a",
+      "id": "XD9C.SW",
+      "symbol": "XD9C.SW",
+      "name": "Xtrackers MSCI USA UCITS ETF 3C CHF Hedged",
+      "currency": "CHF",
+      "sector": "US Equity ETF",
+      "asset_class": "ETF",
+      "shares": 84.0,
+      "locked": false,
+      "tradable": true,
+      "lot_type": "owned",
+      "last_price": 152.5800018310547,
+      "last_price_date": "2026-12-11",
+      "fx_to_chf": 1.0,
+      "market_value_chf": 12816.72,
+      "cost_basis_chf": 13244.86,
+      "cost_basis_method": "yahoo_snapshot",
+      "unrealized_chf": -428.14,
+      "unrealized_pct": -3.23,
+      "weight_of_tradable_pct": 9.38,
+      "weight_of_total_pct": 5.38,
+      "simulated": true
+    }
+  ],
+  "benchmarks": {
+    "sp500": {
+      "ticker": "^GSPC",
+      "label": "S&P 500",
+      "currency": "USD",
+      "price": 7066.169921875,
+      "fx_to_chf": 0.8650500178337097,
+      "level_chf": 6112.5904,
+      "note": "price index (no dividends)",
+      "latest_level_chf": 6112.5904
+    },
+    "global_equities": {
+      "ticker": "VWCE.DE",
+      "label": "Global Equities (FTSE All-World)",
+      "currency": "EUR",
+      "price": 165.0,
+      "fx_to_chf": 0.9309499859809875,
+      "level_chf": 153.6067,
+      "note": "accumulating ETF (dividends reinvested); EUR->CHF",
+      "latest_level_chf": 153.6067
+    },
+    "nasdaq100": {
+      "ticker": "^NDX",
+      "label": "Nasdaq-100",
+      "currency": "USD",
+      "price": 26312.849609375,
+      "fx_to_chf": 0.8650500178337097,
+      "level_chf": 22761.931,
+      "note": "price index (no dividends)",
+      "latest_level_chf": 22761.931
+    },
+    "smi": {
+      "ticker": "^SSMI",
+      "label": "Swiss Market Index",
+      "currency": "CHF",
+      "price": 14868.7802734375,
+      "fx_to_chf": 1.0,
+      "level_chf": 14868.7803,
+      "note": "price index (no dividends)",
+      "latest_level_chf": 14868.7803
+    }
+  },
+  "equity_curve": [
+    {
+      "date": "2026-12-11",
+      "strategy_tradable_chf": 136690.28,
+      "strategy_total_chf": 238366.18,
+      "locked_chf": 101675.9,
+      "buy_and_hold_chf": 136690.28,
+      "sp500": 136690.3,
+      "global_equities": 136690.3,
+      "nasdaq100": 136690.3,
+      "smi": 136690.3
+    }
+  ],
+  "metrics": {
+    "simulated": true,
+    "as_of": "2026-12-11",
+    "strategy_tradable": {
+      "observations": 1,
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "simulated": true,
+      "status": "insufficient_data",
+      "total_return_pct": 0.0
+    },
+    "strategy_total_incl_locked": {
+      "observations": 1,
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "simulated": true,
+      "status": "insufficient_data",
+      "total_return_pct": 0.0
+    },
+    "buy_and_hold_tradable": {
+      "observations": 1,
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "simulated": true,
+      "status": "insufficient_data",
+      "total_return_pct": 0.0
+    },
+    "benchmarks": {
+      "sp500": {
+        "observations": 1,
+        "start": "2026-12-11",
+        "end": "2026-12-11",
+        "simulated": true,
+        "status": "insufficient_data",
+        "total_return_pct": 0.0
+      },
+      "global_equities": {
+        "observations": 1,
+        "start": "2026-12-11",
+        "end": "2026-12-11",
+        "simulated": true,
+        "status": "insufficient_data",
+        "total_return_pct": 0.0
+      },
+      "nasdaq100": {
+        "observations": 1,
+        "start": "2026-12-11",
+        "end": "2026-12-11",
+        "simulated": true,
+        "status": "insufficient_data",
+        "total_return_pct": 0.0
+      },
+      "smi": {
+        "observations": 1,
+        "start": "2026-12-11",
+        "end": "2026-12-11",
+        "simulated": true,
+        "status": "insufficient_data",
+        "total_return_pct": 0.0
+      }
+    },
+    "alpha_vs": {
+      "buy_and_hold": {
+        "excess_total_return_pct": null,
+        "alpha_ann_pct": null,
+        "beta": null,
+        "observations": 0
+      },
+      "sp500": {
+        "excess_total_return_pct": null,
+        "alpha_ann_pct": null,
+        "beta": null,
+        "observations": 0
+      },
+      "global_equities": {
+        "excess_total_return_pct": null,
+        "alpha_ann_pct": null,
+        "beta": null,
+        "observations": 0
+      },
+      "nasdaq100": {
+        "excess_total_return_pct": null,
+        "alpha_ann_pct": null,
+        "beta": null,
+        "observations": 0
+      },
+      "smi": {
+        "excess_total_return_pct": null,
+        "alpha_ann_pct": null,
+        "beta": null,
+        "observations": 0
+      }
+    }
+  },
+  "pro_forma_trailing": {
+    "simulated": true,
+    "kind": "pro_forma_static_holdings",
+    "note": "Starting portfolio (share counts as of the Oct-2026 snapshot) held constant over the past year. Context for risk/return only; NOT simulated trading results.",
+    "start": "2026-06-12",
+    "end": "2026-12-11",
+    "dates": [
+      "2026-06-12",
+      "2026-06-15",
+      "2026-06-16",
+      "2026-06-17",
+      "2026-06-18",
+      "2026-06-19",
+      "2026-06-22",
+      "2026-06-23",
+      "2026-06-24",
+      "2026-06-25",
+      "2026-06-26",
+      "2026-06-29",
+      "2026-06-30",
+      "2026-07-01",
+      "2026-07-02",
+      "2026-07-03",
+      "2026-07-06",
+      "2026-07-07",
+      "2026-07-08",
+      "2026-07-09",
+      "2026-07-10",
+      "2026-07-13",
+      "2026-07-14",
+      "2026-07-15",
+      "2026-07-16",
+      "2026-07-17",
+      "2026-07-20",
+      "2026-07-21",
+      "2026-07-22",
+      "2026-07-23",
+      "2026-07-24",
+      "2026-07-27",
+      "2026-07-28",
+      "2026-07-29",
+      "2026-07-30",
+      "2026-07-31",
+      "2026-08-03",
+      "2026-08-04",
+      "2026-08-05",
+      "2026-08-06",
+      "2026-08-07",
+      "2026-08-10",
+      "2026-08-11",
+      "2026-08-12",
+      "2026-08-13",
+      "2026-08-14",
+      "2026-08-17",
+      "2026-08-18",
+      "2026-08-19",
+      "2026-08-20",
+      "2026-08-21",
+      "2026-08-24",
+      "2026-08-25",
+      "2026-08-26",
+      "2026-08-27",
+      "2026-08-28",
+      "2026-08-31",
+      "2026-09-01",
+      "2026-09-02",
+      "2026-09-03",
+      "2026-09-04",
+      "2026-09-07",
+      "2026-09-08",
+      "2026-09-09",
+      "2026-09-10",
+      "2026-09-11",
+      "2026-09-14",
+      "2026-09-15",
+      "2026-09-16",
+      "2026-09-17",
+      "2026-09-18",
+      "2026-09-21",
+      "2026-09-22",
+      "2026-09-23",
+      "2026-09-24",
+      "2026-09-25",
+      "2026-09-28",
+      "2026-09-29",
+      "2026-09-30",
+      "2026-10-01",
+      "2026-10-02",
+      "2026-10-05",
+      "2026-10-06",
+      "2026-10-07",
+      "2026-10-08",
+      "2026-10-09",
+      "2026-10-12",
+      "2026-10-13",
+      "2026-10-14",
+      "2026-10-15",
+      "2026-10-16",
+      "2026-10-19",
+      "2026-10-20",
+      "2026-10-21",
+      "2026-10-22",
+      "2026-10-23",
+      "2026-10-26",
+      "2026-10-27",
+      "2026-10-28",
+      "2026-10-29",
+      "2026-10-30",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+    ],
+    "tradable_chf": [
+      181736.13,
+      190681.5,
+      181096.51,
+      173712.43,
+      180463.38,
+      180552.04,
+      190474.39,
+      180715.43,
+      176492.32,
+      178114.09,
+      169715.62,
+      176395.47,
+      182708.99,
+      170678.89,
+      161262.12,
+      161341.6,
+      163691.76,
+      152619.61,
+      154003.91,
+      160882.48,
+      159694.61,
+      156787.11,
+      162788.95,
+      157044.75,
+      150338.06,
+      147513.79,
+      148240.62,
+      158665.35,
+      158097.14,
+      159142.29,
+      148831.51,
+      145730.39,
+      137546.08,
+      129608.0,
+      138822.65,
+      141040.37,
+      144605.21,
+      154031.87,
+      146746.38,
+      157700.71,
+      163023.28,
+      156640.87,
+      156589.32,
+      164098.07,
+      159722.69,
+      164948.92,
+      174437.87,
+      159918.36,
+      149839.51,
+      149000.12,
+      148679.54,
+      145662.05,
+      150806.77,
+      160684.55,
+      161994.2,
+      153816.3,
+      155468.17,
+      154887.48,
+      156170.27,
+      157276.85,
+      166381.62,
+      166718.06,
+      177999.5,
+      178420.05,
+      175017.22,
+      181574.91,
+      167086.88,
+      170005.89,
+      183725.32,
+      192935.73,
+      197474.52,
+      193514.6,
+      192141.41,
+      188452.89,
+      193165.88,
+      199302.77,
+      193577.92,
+      197795.61,
+      197178.04,
+      201714.82,
+      209618.02,
+      209012.43,
+      213526.21,
+      210162.7,
+      203735.58,
+      203596.96,
+      189795.86,
+      192302.5,
+      181120.06,
+      167682.03,
+      160674.76,
+      164927.76,
+      160192.21,
+      165332.42,
+      150266.21,
+      155622.24,
+      160303.83,
+      168025.59,
+      170334.25,
+      165318.96,
+      151933.3,
+      147496.91,
+      150778.68,
+      139325.16,
+      120853.99,
+      131217.31,
+      143955.51,
+      142439.1,
+      153194.03,
+      150353.45,
+      145336.92,
+      137441.89,
+      137574.27,
+      136308.22,
+      133385.26,
+      119182.16,
+      133136.93,
+      118187.69,
+      121513.4,
+      122043.27,
+      127179.54,
+      132433.5,
+      138094.49,
+      138597.08,
+      144326.34,
+      136730.29,
+      132362.13,
+      132117.7,
+      136375.53,
+      131268.63,
+      136690.28
+    ],
+    "total_chf": [
+      331244.4,
+      346874.71,
+      325659.46,
+      309152.94,
+      324124.7,
+      324213.36,
+      349885.18,
+      329847.7,
+      321753.53,
+      326472.13,
+      306627.03,
+      318634.77,
+      330350.77,
+      304876.28,
+      284002.67,
+      284082.15,
+      289821.97,
+      267940.52,
+      271440.49,
+      285976.83,
+      283542.58,
+      278234.99,
+      291796.87,
+      279778.06,
+      266725.96,
+      261449.02,
+      263258.91,
+      284980.16,
+      283856.05,
+      286926.11,
+      264857.89,
+      258033.38,
+      240426.33,
+      224615.53,
+      242992.66,
+      248127.97,
+      253455.93,
+      271914.57,
+      257074.64,
+      281212.9,
+      290787.56,
+      276553.0,
+      276596.79,
+      292471.24,
+      282392.86,
+      293836.17,
+      315446.5,
+      283817.0,
+      262649.04,
+      261634.08,
+      260600.96,
+      255044.01,
+      266128.22,
+      288544.52,
+      291127.11,
+      272740.43,
+      276681.11,
+      275993.57,
+      278916.27,
+      280608.82,
+      301090.38,
+      301673.7,
+      326418.88,
+      328208.75,
+      320989.12,
+      334986.2,
+      302621.22,
+      309432.61,
+      339707.83,
+      358735.23,
+      369610.48,
+      357734.81,
+      353550.93,
+      346039.03,
+      356153.97,
+      369576.29,
+      357553.05,
+      367269.74,
+      365295.12,
+      376519.39,
+      392188.98,
+      389791.21,
+      398637.67,
+      392238.66,
+      379563.08,
+      379246.27,
+      348122.69,
+      354572.77,
+      331451.12,
+      302331.2,
+      288339.84,
+      297574.47,
+      287036.72,
+      296973.55,
+      265970.39,
+      277688.66,
+      287364.32,
+      302772.92,
+      307734.51,
+      296862.66,
+      270273.41,
+      261351.98,
+      268407.12,
+      241877.36,
+      205161.37,
+      226144.57,
+      251606.68,
+      247351.36,
+      269709.63,
+      262486.49,
+      253387.15,
+      237110.04,
+      238716.89,
+      235238.88,
+      230251.92,
+      202618.6,
+      231911.42,
+      200252.65,
+      209124.08,
+      209174.9,
+      218826.07,
+      229308.71,
+      240221.2,
+      240860.09,
+      252814.49,
+      238098.98,
+      229763.99,
+      228232.81,
+      236820.58,
+      226936.44,
+      238366.18
+    ],
+    "benchmarks_chf": {
+      "sp500": [
+        181736.13,
+        184595.87,
+        183241.61,
+        182453.42,
+        185698.95,
+        185698.95,
+        185907.36,
+        183443.39,
+        183912.64,
+        183428.2,
+        183341.68,
+        184827.69,
+        186545.3,
+        186247.65,
+        185156.86,
+        185156.86,
+        186653.01,
+        186684.69,
+        185983.83,
+        187145.57,
+        187933.24,
+        188336.72,
+        187729.04,
+        187421.17,
+        187310.86,
+        185419.3,
+        185454.81,
+        187644.68,
+        187803.98,
+        186141.9,
+        186234.37,
+        186814.99,
+        187248.31,
+        183043.41,
+        184339.46,
+        185630.51,
+        189451.57,
+        192544.56,
+        191639.72,
+        192663.77,
+        193855.25,
+        193124.38,
+        192789.16,
+        193743.63,
+        195298.75,
+        194967.44,
+        193104.93,
+        192168.75,
+        189143.3,
+        187931.39,
+        188748.17,
+        188786.44,
+        189322.73,
+        190069.98,
+        191132.34,
+        190656.91,
+        191073.22,
+        190535.73,
+        191714.67,
+        192439.38,
+        191716.34,
+        192067.71,
+        190974.27,
+        190258.5,
+        189897.73,
+        191530.63,
+        191514.52,
+        191112.43,
+        191710.59,
+        193789.14,
+        194112.39,
+        196035.49,
+        196038.75,
+        195559.24,
+        196221.95,
+        197222.41,
+        196571.09,
+        196832.21,
+        196675.89,
+        195849.43,
+        197286.92,
+        198736.74,
+        200141.56,
+        199894.28,
+        198579.24,
+        199760.18,
+        200301.0,
+        199897.35,
+        197444.4,
+        197169.89,
+        195015.39,
+        195599.15,
+        195865.19,
+        196608.91,
+        193245.36,
+        192243.0,
+        194530.99,
+        196575.98,
+        197417.95,
+        196614.72,
+        192029.3,
+        191318.73,
+        190533.88,
+        193771.78,
+        184682.56,
+        185013.85,
+        190320.84,
+        189584.92,
+        193327.48,
+        194368.74,
+        194428.66,
+        191423.76,
+        189616.42,
+        189515.52,
+        186174.24,
+        179419.29,
+        187198.03,
+        186382.17,
+        184653.36,
+        183643.68,
+        187314.99,
+        188995.21,
+        191632.35,
+        192833.39,
+        193254.79,
+        191425.11,
+        189632.14,
+        190259.98,
+        191060.61,
+        184972.92,
+        188017.37
+      ],
+      "global_equities": [
+        181736.13,
+        184244.08,
+        183721.64,
+        184080.73,
+        185480.23,
+        185457.81,
+        186521.93,
+        183568.59,
+        184802.47,
+        183820.28,
+        183260.53,
+        183243.63,
+        185351.76,
+        185691.56,
+        184216.22,
+        185221.17,
+        186527.32,
+        184750.78,
+        183730.33,
+        185558.11,
+        186208.17,
+        186834.38,
+        186113.19,
+        185996.39,
+        186085.6,
+        183881.26,
+        184516.3,
+        185980.62,
+        186792.11,
+        184524.02,
+        185563.2,
+        184940.99,
+        185738.97,
+        184112.75,
+        182892.25,
+        183953.35,
+        187123.59,
+        190005.13,
+        190412.86,
+        190990.03,
+        191604.52,
+        191478.71,
+        191718.3,
+        192330.7,
+        193588.7,
+        192744.14,
+        192933.12,
+        190737.92,
+        188455.34,
+        188167.04,
+        188894.0,
+        188437.65,
+        189195.18,
+        189925.69,
+        190284.9,
+        191878.76,
+        190224.61,
+        190569.82,
+        190968.91,
+        191808.26,
+        191602.84,
+        191819.07,
+        191616.9,
+        190374.98,
+        189641.06,
+        191477.11,
+        190671.98,
+        189930.68,
+        191333.78,
+        192910.72,
+        192312.4,
+        193863.57,
+        194715.32,
+        194101.11,
+        193409.85,
+        194348.75,
+        194432.32,
+        194787.17,
+        195333.5,
+        192320.4,
+        194318.76,
+        195968.25,
+        197568.59,
+        196104.43,
+        194790.96,
+        195878.8,
+        196277.72,
+        195678.6,
+        195173.56,
+        192842.93,
+        192278.87,
+        192582.1,
+        191921.5,
+        192784.36,
+        189287.14,
+        189309.51,
+        190945.63,
+        192980.78,
+        192750.57,
+        192463.03,
+        189063.41,
+        189436.02,
+        187136.49,
+        189586.76,
+        185054.41,
+        184563.7,
+        185906.95,
+        187365.74,
+        191424.29,
+        192392.65,
+        190707.86,
+        190115.74,
+        185587.83,
+        185837.72,
+        185438.84,
+        179328.58,
+        185075.6,
+        180603.27,
+        176745.95,
+        181161.99,
+        184120.7,
+        186585.5,
+        188815.41,
+        190083.22,
+        190949.88,
+        189387.3,
+        186637.5,
+        186996.2,
+        188944.57,
+        186645.07,
+        186707.4
+      ],
+      "nasdaq100": [
+        181736.13,
+        187158.0,
+        183324.73,
+        182948.55,
+        188769.53,
+        188769.53,
+        189315.43,
+        183284.27,
+        183136.62,
+        184049.33,
+        182035.81,
+        185469.46,
+        188850.85,
+        186039.99,
+        181972.52,
+        181972.52,
+        184413.32,
+        181995.75,
+        182320.48,
+        184929.6,
+        185539.31,
+        183897.93,
+        184628.69,
+        183105.2,
+        180962.94,
+        178262.7,
+        178714.31,
+        182689.5,
+        182107.82,
+        179281.96,
+        177225.01,
+        177185.53,
+        175478.6,
+        170597.6,
+        174680.13,
+        175723.31,
+        179867.98,
+        185558.98,
+        183470.44,
+        184058.73,
+        186245.44,
+        185023.94,
+        184695.59,
+        186485.05,
+        188911.85,
+        188670.97,
+        187533.23,
+        184757.16,
+        181066.12,
+        180166.42,
+        180756.63,
+        179534.25,
+        180622.07,
+        181467.23,
+        183761.88,
+        182471.58,
+        183626.31,
+        182044.01,
+        182745.63,
+        183627.43,
+        184012.53,
+        184349.78,
+        184149.64,
+        183813.99,
+        182549.82,
+        184211.57,
+        183569.84,
+        182815.48,
+        184257.34,
+        187352.51,
+        188607.1,
+        192980.65,
+        194568.43,
+        193900.77,
+        194660.57,
+        195486.2,
+        194229.52,
+        195215.61,
+        195998.42,
+        195391.36,
+        197353.94,
+        199215.43,
+        200419.67,
+        200198.63,
+        197029.34,
+        198038.28,
+        197278.42,
+        196314.53,
+        192110.53,
+        191123.96,
+        186348.04,
+        188325.26,
+        187798.59,
+        189539.41,
+        183113.38,
+        183106.04,
+        186011.05,
+        189263.99,
+        190583.69,
+        187765.8,
+        180316.8,
+        178057.77,
+        177884.7,
+        179714.78,
+        167703.29,
+        169742.56,
+        176409.15,
+        175350.23,
+        180531.77,
+        181603.05,
+        180169.97,
+        176023.35,
+        174902.58,
+        175955.76,
+        172515.44,
+        162954.0,
+        173479.54,
+        170136.52,
+        167909.79,
+        166991.66,
+        172026.21,
+        174640.59,
+        178629.79,
+        178800.19,
+        180669.57,
+        176922.7,
+        174169.3,
+        175473.64,
+        177251.15,
+        171012.1,
+        175564.65
+      ],
+      "smi": [
+        181736.13,
+        181862.35,
+        182445.55,
+        183157.62,
+        182502.56,
+        182611.13,
+        183598.7,
+        184423.2,
+        187168.19,
+        188682.35,
+        187896.83,
+        188575.49,
+        188178.02,
+        187118.47,
+        190286.79,
+        191231.53,
+        189614.36,
+        190385.82,
+        187918.57,
+        188461.47,
+        188723.84,
+        189136.02,
+        188812.4,
+        189681.3,
+        189149.42,
+        190163.76,
+        188979.32,
+        189561.33,
+        189794.93,
+        188456.84,
+        189945.01,
+        191201.43,
+        193181.6,
+        192051.64,
+        190810.6,
+        190196.1,
+        190535.89,
+        191748.45,
+        192919.49,
+        192484.51,
+        192831.33,
+        194008.48,
+        193233.57,
+        191566.01,
+        191906.21,
+        190786.47,
+        189616.08,
+        189861.49,
+        190732.25,
+        190488.04,
+        191665.59,
+        191535.8,
+        192571.21,
+        192804.69,
+        190702.95,
+        190907.11,
+        189404.49,
+        190045.63,
+        190419.23,
+        190840.82,
+        190856.34,
+        189311.02,
+        186370.88,
+        183017.89,
+        182161.43,
+        182627.7,
+        183996.83,
+        183073.17,
+        183865.84,
+        184908.55,
+        182779.51,
+        185031.46,
+        184989.16,
+        184569.29,
+        184358.5,
+        184887.34,
+        184850.22,
+        184442.95,
+        183357.81,
+        180606.97,
+        181111.7,
+        181676.61,
+        182808.81,
+        183067.2,
+        180794.57,
+        182788.53,
+        183987.55,
+        184646.18,
+        187329.66,
+        190240.78,
+        190794.95,
+        190496.26,
+        191949.17,
+        192930.49,
+        192871.89,
+        191736.91,
+        192752.31,
+        193530.27,
+        193311.12,
+        195641.29,
+        196354.55,
+        196246.62,
+        195458.73,
+        199167.68,
+        198436.93,
+        196166.82,
+        198150.83,
+        199367.75,
+        199578.81,
+        200845.84,
+        200271.66,
+        201417.91,
+        198547.1,
+        197354.97,
+        195177.0,
+        193192.33,
+        195359.95,
+        195336.75,
+        194422.38,
+        196447.61,
+        197273.43,
+        197038.77,
+        198548.82,
+        200949.12,
+        200575.65,
+        201190.41,
+        200777.17,
+        200581.49,
+        200577.51,
+        197780.54,
+        197125.09
+      ]
+    },
+    "metrics": {
+      "starting_portfolio_tradable": {
+        "observations": 131,
+        "start": "2026-06-12",
+        "end": "2026-12-11",
+        "simulated": true,
+        "total_return_pct": -24.786,
+        "calendar_days": 182,
+        "cagr_pct": -43.54,
+        "volatility_ann_pct": 73.992,
+        "sharpe": -0.375,
+        "max_drawdown_pct": -44.65,
+        "positive_day_rate_pct": 51.5
+      },
+      "starting_portfolio_total": {
+        "observations": 131,
+        "start": "2026-06-12",
+        "end": "2026-12-11",
+        "simulated": true,
+        "total_return_pct": -28.039,
+        "calendar_days": 182,
+        "cagr_pct": -48.333,
+        "volatility_ann_pct": 87.745,
+        "sharpe": -0.286,
+        "max_drawdown_pct": -49.766,
+        "positive_day_rate_pct": 52.3
+      },
+      "sp500": {
+        "observations": 131,
+        "start": "2026-06-12",
+        "end": "2026-12-11",
+        "simulated": true,
+        "total_return_pct": 3.456,
+        "calendar_days": 182,
+        "cagr_pct": 7.057,
+        "volatility_ann_pct": 17.479,
+        "sharpe": 0.464,
+        "max_drawdown_pct": -10.425,
+        "positive_day_rate_pct": 53.1
+      },
+      "global_equities": {
+        "observations": 131,
+        "start": "2026-06-12",
+        "end": "2026-12-11",
+        "simulated": true,
+        "total_return_pct": 2.735,
+        "calendar_days": 182,
+        "cagr_pct": 5.565,
+        "volatility_ann_pct": 15.403,
+        "sharpe": 0.416,
+        "max_drawdown_pct": -10.539,
+        "positive_day_rate_pct": 56.2
+      },
+      "nasdaq100": {
+        "observations": 131,
+        "start": "2026-06-12",
+        "end": "2026-12-11",
+        "simulated": true,
+        "total_return_pct": -3.396,
+        "calendar_days": 182,
+        "cagr_pct": -6.699,
+        "volatility_ann_pct": 27.647,
+        "sharpe": -0.104,
+        "max_drawdown_pct": -18.694,
+        "positive_day_rate_pct": 49.2
+      },
+      "smi": {
+        "observations": 131,
+        "start": "2026-06-12",
+        "end": "2026-12-11",
+        "simulated": true,
+        "total_return_pct": 8.468,
+        "calendar_days": 182,
+        "cagr_pct": 17.718,
+        "volatility_ann_pct": 11.234,
+        "sharpe": 1.459,
+        "max_drawdown_pct": -6.908,
+        "positive_day_rate_pct": 55.4
+      }
+    },
+    "alpha_vs": {
+      "sp500": {
+        "excess_total_return_pct": -28.243,
+        "alpha_ann_pct": -49.48,
+        "beta": 2.684,
+        "observations": 130
+      },
+      "global_equities": {
+        "excess_total_return_pct": -27.522,
+        "alpha_ann_pct": -44.541,
+        "beta": 2.624,
+        "observations": 130
+      },
+      "nasdaq100": {
+        "excess_total_return_pct": -21.391,
+        "alpha_ann_pct": -21.675,
+        "beta": 2.092,
+        "observations": 130
+      },
+      "smi": {
+        "excess_total_return_pct": -33.254,
+        "alpha_ann_pct": -11.074,
+        "beta": -1.016,
+        "observations": 130
+      }
+    }
+  },
+  "trades": [],
+  "trade_count": 0,
+  "config_summary": {
+    "costs": {
+      "default_book_profile": "degiro_like",
+      "profiles": {
+        "degiro_like": {
+          "commission_fixed_chf": 2,
+          "commission_bps": 0,
+          "commission_min_chf": 2,
+          "fx_conversion_bps": 25,
+          "stamp_duty_bps": 0,
+          "note": "Degiro-style: ~CHF/EUR 2 per order (CSV exports show 0-20, mostly 2-4); 0.25% AutoFX when trading non-CHF instruments"
+        },
+        "employer_plan_broker": {
+          "commission_fixed_chf": 4,
+          "commission_bps": 0,
+          "commission_min_chf": 4,
+          "fx_conversion_bps": 50,
+          "stamp_duty_bps": 0,
+          "note": "Assumed flat cost for selling vested Semtech shares through an employer-plan broker (conservative; fact-check with the real plan)"
+        },
+        "robo_3a": {
+          "commission_fixed_chf": 0,
+          "commission_bps": 0,
+          "commission_min_chf": 0,
+          "fx_conversion_bps": 0,
+          "stamp_duty_bps": 0,
+          "note": "True Wealth is a managed mandate; its all-in fee (~0.25-0.5% p.a.) is not modelled per trade"
+        }
+      },
+      "book_profiles": {
+        "Degiro": "degiro_like",
+        "ETFs": "degiro_like",
+        "Semtech": "employer_plan_broker",
+        "True Wealth 3a": "robo_3a"
+      },
+      "slippage_bps": {
+        "default": 5,
+        "by_asset_class": {
+          "ETF": 3
+        },
+        "by_symbol": {
+          "ADCT": 40,
+          "SPCE": 30,
+          "SMCI": 12,
+          "RKLB": 10,
+          "SPCX": 10,
+          "VAN.F": 15,
+          "NQSE.DE": 6,
+          "XD9C.SW": 6
+        }
+      },
+      "note": "Fill = reference close adjusted by slippage (buy up / sell down), plus fees; whole shares only"
+    },
+    "risk": {
+      "guardrails_enabled": false,
+      "min_order_chf": 0,
+      "max_order_pct_of_tradable_nav": 100,
+      "max_position_pct_of_tradable_nav": 100,
+      "max_sector_pct_of_tradable_nav": 100,
+      "max_book_pct_of_tradable_nav": 100,
+      "max_asset_class_equity_single_name_pct": 100,
+      "stop_loss_pct_from_cost": -100,
+      "trailing_stop_pct_from_peak": -100,
+      "portfolio_drawdown_halt_pct": -100,
+      "max_daily_turnover_pct": 10000,
+      "allow_short": false,
+      "allow_leverage": false,
+      "min_cash_buffer_chf": 0,
+      "concentration_rule": "Disabled per Adrian's instruction (2026-12-12): no position, sector, book, order-size, turnover, stop-loss, or drawdown caps. Emulation-only, cash-funded, locked unvested RSUs, and True Wealth 3a read-only still apply."
+    },
+    "books": {
+      "Degiro": {
+        "trading_enabled": true,
+        "note": "taxable brokerage book"
+      },
+      "ETFs": {
+        "trading_enabled": true,
+        "note": "core ETF sleeve"
+      },
+      "Semtech": {
+        "trading_enabled": true,
+        "note": "Vested SMTC tradable (insider-window / blackout rules NOT modelled). Unvested RSU lot is locked.",
+        "blackout_modelled": false
+      },
+      "True Wealth 3a": {
+        "trading_enabled": false,
+        "note": "Pillar 3a robo mandate; discretionary trades disabled by default (assumption - set true to simulate switches)"
+      }
+    },
+    "benchmarks": {
+      "buy_and_hold": {
+        "label": "Buy & Hold (starting portfolio, zero trades)",
+        "ticker": null
+      },
+      "sp500": {
+        "label": "S&P 500",
+        "ticker": "^GSPC",
+        "currency": "USD",
+        "alt": "SPY",
+        "note": "price index (no dividends)"
+      },
+      "global_equities": {
+        "label": "Global Equities (FTSE All-World)",
+        "ticker": "VWCE.DE",
+        "currency": "EUR",
+        "alt": "URTH",
+        "note": "accumulating ETF (dividends reinvested); EUR->CHF"
+      },
+      "nasdaq100": {
+        "label": "Nasdaq-100",
+        "ticker": "^NDX",
+        "currency": "USD",
+        "alt": "QQQ",
+        "note": "price index (no dividends)"
+      },
+      "smi": {
+        "label": "Swiss Market Index",
+        "ticker": "^SSMI",
+        "currency": "CHF",
+        "note": "price index (no dividends)"
+      }
+    }
+  },
+  "import_flags": [],
+  "closed_positions": [],
+  "watch_only": [],
+  "alternative_strategies": {
+    "simulated": true,
+    "backtest_period": {
+      "start": "2016-12-12",
+      "end": "2026-12-11"
+    },
+    "start_capital_chf": 136690.3,
+    "execution": {
+      "signal_timing": "signal at day t close, executed at day t+1 close (strictly causal)",
+      "fees": "CHF 2 per order + 0.25% AutoFX on non-CHF instruments",
+      "slippage_bps": {
+        "US stocks": 5,
+        "EU/UK/CH stocks": 8,
+        "QQQ3.L": 12,
+        "LQQ.PA": 12,
+        "ZGLD.SW": 5
+      },
+      "shares": "whole shares",
+      "cash_rate": "0% on CHF cash",
+      "cash_buffer_pct": 0.4,
+      "drift_threshold_pct_nav": 3.0
+    },
+    "caveats": [
+      "None of the 3 pre-specified strategies reached a 10x return multiple vs the S&P 500 in CHF over 2016-12-12..2026-12-11; best was S2 at ~7.0x return multiple / ~4.7x ending wealth.",
+      "Survivorship/hindsight bias: the stock universe is today's list of well-known large caps listed before 2016 (it includes laggards and blow-ups, but not delisted/acquired names); real-time results would likely be worse.",
+      "Parameters were chosen ex ante but the strategy families were designed knowing that tech/semis and Nasdaq led the decade; in-sample result.",
+      "Leveraged daily ETPs (QQQ3.L 3x, LQQ.PA 2x) suffer volatility decay in choppy markets and can lose most of their value in a crash; the WisdomTree 3x product carries issuer/termination risk. Drawdowns of 48-56% occurred even with trend filters.",
+      "^GSPC benchmark is a price index (no dividends, ~1.5-2%/yr understatement), while strategies use adjusted (total-return) prices - this flatters the comparison. CHF cash earns 0%.",
+      "Fills at the t+1 close with fixed slippage; EU instruments forward-filled on US-calendar days; taxes, Degiro exchange connectivity fees and spread widening in stress are not modelled.",
+      "Results are hypothetical and simulated; past performance does not predict future returns."
+    ],
+    "sensitivity": {
+      "note": "Parameter variants run AFTER the rules were pre-specified, for transparency only. The live strategies use the pre-specified parameters (top_n=3, sleeve_n=2). Choosing the best variant in hindsight would be overfitting.",
+      "columns": [
+        "variant",
+        "total_return_pct",
+        "return_multiple_vs_sp500",
+        "ending_wealth_multiple_vs_sp500",
+        "max_drawdown_pct",
+        "sharpe"
+      ],
+      "rows": [
+        [
+          "S1 top_n=1",
+          1760.73,
+          10.605,
+          6.994,
+          -62.05,
+          0.809
+        ],
+        [
+          "S1 top_n=2",
+          637.77,
+          3.841,
+          2.773,
+          -52.88,
+          0.679
+        ],
+        [
+          "S1 top_n=3 (live)",
+          713.15,
+          4.295,
+          3.057,
+          -48.44,
+          0.739
+        ],
+        [
+          "S1 top_n=5",
+          679.83,
+          4.095,
+          2.931,
+          -46.29,
+          0.779
+        ],
+        [
+          "S1 skip last month (12-1/6-1)",
+          940.96,
+          5.667,
+          3.913,
+          -46.48,
+          0.805
+        ],
+        [
+          "S1 lookbacks 3/6m",
+          621.39,
+          3.743,
+          2.712,
+          -48.86,
+          0.723
+        ],
+        [
+          "S3 sleeve_n=1",
+          995.01,
+          5.993,
+          4.116,
+          -50.03,
+          0.821
+        ],
+        [
+          "S3 sleeve_n=2 (live)",
+          600.21,
+          3.615,
+          2.632,
+          -48.14,
+          0.737
+        ],
+        [
+          "S3 sleeve_n=3",
+          624.35,
+          3.76,
+          2.723,
+          -48.23,
+          0.764
+        ],
+        [
+          "S3 core 70%/sleeve 30%",
+          902.07,
+          5.433,
+          3.767,
+          -54.99,
+          0.787
+        ]
+      ]
+    },
+    "live_start_date": "2026-12-14",
+    "live_last_run": null,
+    "indicators_last_close": {
+      "^GSPC": {
+        "close": 7066.1699,
+        "sma200": 7374.051
+      },
+      "^NDX": {
+        "close": 26312.8496,
+        "sma50": 28306.026,
+        "sma200": 28197.974,
+        "vol20_annual": 0.414
+      },
+      "ZGLD.SW": {
+        "close": 947.0,
+        "sma200": 1033.4825
+      }
+    },
+    "backtest_benchmarks": {
+      "sp500": {
+        "ticker": "^GSPC",
+        "metrics": {
+          "start": "2016-12-12",
+          "end": "2026-12-11",
+          "years": 10.0,
+          "start_chf": 136690.3,
+          "final_chf": 363642.24,
+          "total_return_pct": 166.03,
+          "wealth_multiple": 2.66,
+          "cagr_pct": 10.28,
+          "volatility_pct": 19.83,
+          "sharpe": 0.594,
+          "sortino": 0.829,
+          "max_drawdown_pct": -33.78,
+          "max_drawdown_trough_date": "2020-03-23",
+          "monthly_win_rate_pct": 60.0,
+          "best_month_pct": 13.27,
+          "worst_month_pct": -13.17,
+          "calendar_year_returns_pct": {
+            "2016": -0.89,
+            "2017": 14.91,
+            "2018": -5.77,
+            "2019": 26.92,
+            "2020": 5.81,
+            "2021": 31.52,
+            "2022": -18.64,
+            "2023": 13.53,
+            "2024": 32.06,
+            "2025": 2.02,
+            "2026": 12.79
+          }
+        },
+        "equity_curve_monthly": [
+          [
+            "2016-12-12",
+            136690.3
+          ],
+          [
+            "2016-12-30",
+            135467.09
+          ],
+          [
+            "2017-01-31",
+            134806.94
+          ],
+          [
+            "2017-02-28",
+            141946.19
+          ],
+          [
+            "2017-03-31",
+            140621.69
+          ],
+          [
+            "2017-04-28",
+            141039.16
+          ],
+          [
+            "2017-05-31",
+            138886.87
+          ],
+          [
+            "2017-06-30",
+            137725.92
+          ],
+          [
+            "2017-07-31",
+            142154.27
+          ],
+          [
+            "2017-08-31",
+            141070.33
+          ],
+          [
+            "2017-09-29",
+            145469.05
+          ],
+          [
+            "2017-10-31",
+            152395.08
+          ],
+          [
+            "2017-11-30",
+            155057.15
+          ],
+          [
+            "2017-12-29",
+            155667.04
+          ],
+          [
+            "2018-01-31",
+            157002.16
+          ],
+          [
+            "2018-02-28",
+            151657.45
+          ],
+          [
+            "2018-03-29",
+            150194.47
+          ],
+          [
+            "2018-04-30",
+            156037.75
+          ],
+          [
+            "2018-05-31",
+            158476.03
+          ],
+          [
+            "2018-06-29",
+            161327.98
+          ],
+          [
+            "2018-07-31",
+            165917.88
+          ],
+          [
+            "2018-08-31",
+            167193.37
+          ],
+          [
+            "2018-09-28",
+            169364.06
+          ],
+          [
+            "2018-10-31",
+            162129.91
+          ],
+          [
+            "2018-11-30",
+            163531.18
+          ],
+          [
+            "2018-12-31",
+            146688.45
+          ],
+          [
+            "2019-01-31",
+            159823.14
+          ],
+          [
+            "2019-02-28",
+            165734.06
+          ],
+          [
+            "2019-03-29",
+            167748.65
+          ],
+          [
+            "2019-04-30",
+            178580.95
+          ],
+          [
+            "2019-05-31",
+            164851.63
+          ],
+          [
+            "2019-06-28",
+            170920.92
+          ],
+          [
+            "2019-07-31",
+            176205.57
+          ],
+          [
+            "2019-08-30",
+            171624.96
+          ],
+          [
+            "2019-09-30",
+            176663.31
+          ],
+          [
+            "2019-10-31",
+            178738.66
+          ],
+          [
+            "2019-11-29",
+            186552.62
+          ],
+          [
+            "2019-12-31",
+            186171.99
+          ],
+          [
+            "2020-01-31",
+            186018.55
+          ],
+          [
+            "2020-02-28",
+            170256.45
+          ],
+          [
+            "2020-03-31",
+            147840.87
+          ],
+          [
+            "2020-04-30",
+            167452.98
+          ],
+          [
+            "2020-05-29",
+            174588.22
+          ],
+          [
+            "2020-06-30",
+            174626.28
+          ],
+          [
+            "2020-07-31",
+            176795.19
+          ],
+          [
+            "2020-08-31",
+            188224.41
+          ],
+          [
+            "2020-09-30",
+            184201.87
+          ],
+          [
+            "2020-10-30",
+            178057.26
+          ],
+          [
+            "2020-11-30",
+            194819.31
+          ],
+          [
+            "2020-12-31",
+            196990.12
+          ],
+          [
+            "2021-01-29",
+            196349.45
+          ],
+          [
+            "2021-02-26",
+            205318.02
+          ],
+          [
+            "2021-03-31",
+            223090.74
+          ],
+          [
+            "2021-04-30",
+            226105.29
+          ],
+          [
+            "2021-05-28",
+            224357.06
+          ],
+          [
+            "2021-06-30",
+            236473.88
+          ],
+          [
+            "2021-07-30",
+            236824.99
+          ],
+          [
+            "2021-08-31",
+            246268.22
+          ],
+          [
+            "2021-09-30",
+            238955.96
+          ],
+          [
+            "2021-10-29",
+            249741.2
+          ],
+          [
+            "2021-11-30",
+            250738.23
+          ],
+          [
+            "2021-12-31",
+            259073.56
+          ],
+          [
+            "2022-01-31",
+            250132.42
+          ],
+          [
+            "2022-02-28",
+            241108.62
+          ],
+          [
+            "2022-03-31",
+            248815.62
+          ],
+          [
+            "2022-04-29",
+            238854.93
+          ],
+          [
+            "2022-05-31",
+            235873.48
+          ],
+          [
+            "2022-06-30",
+            215081.37
+          ],
+          [
+            "2022-07-29",
+            234514.17
+          ],
+          [
+            "2022-08-31",
+            230361.16
+          ],
+          [
+            "2022-09-30",
+            207963.31
+          ],
+          [
+            "2022-10-31",
+            229519.83
+          ],
+          [
+            "2022-11-30",
+            231638.31
+          ],
+          [
+            "2022-12-30",
+            210792.34
+          ],
+          [
+            "2023-01-31",
+            224398.68
+          ],
+          [
+            "2023-02-28",
+            220976.52
+          ],
+          [
+            "2023-03-31",
+            223290.09
+          ],
+          [
+            "2023-04-28",
+            221722.69
+          ],
+          [
+            "2023-05-31",
+            226254.14
+          ],
+          [
+            "2023-06-30",
+            238052.87
+          ],
+          [
+            "2023-07-31",
+            237960.8
+          ],
+          [
+            "2023-08-31",
+            236842.29
+          ],
+          [
+            "2023-09-29",
+            233354.41
+          ],
+          [
+            "2023-10-31",
+            225056.8
+          ],
+          [
+            "2023-11-30",
+            237317.35
+          ],
+          [
+            "2023-12-29",
+            239312.25
+          ],
+          [
+            "2024-01-31",
+            248449.3
+          ],
+          [
+            "2024-02-29",
+            266407.85
+          ],
+          [
+            "2024-03-28",
+            283045.65
+          ],
+          [
+            "2024-04-30",
+            275457.76
+          ],
+          [
+            "2024-05-31",
+            283605.66
+          ],
+          [
+            "2024-06-28",
+            291882.19
+          ],
+          [
+            "2024-07-31",
+            288491.32
+          ],
+          [
+            "2024-08-30",
+            284594.89
+          ],
+          [
+            "2024-09-30",
+            289784.03
+          ],
+          [
+            "2024-10-31",
+            294040.57
+          ],
+          [
+            "2024-11-29",
+            316645.76
+          ],
+          [
+            "2024-12-31",
+            316045.7
+          ],
+          [
+            "2025-01-31",
+            326786.57
+          ],
+          [
+            "2025-02-28",
+            318785.25
+          ],
+          [
+            "2025-03-31",
+            295065.82
+          ],
+          [
+            "2025-04-30",
+            273646.52
+          ],
+          [
+            "2025-05-30",
+            289079.06
+          ],
+          [
+            "2025-06-30",
+            292622.12
+          ],
+          [
+            "2025-07-31",
+            306949.94
+          ],
+          [
+            "2025-08-29",
+            308071.35
+          ],
+          [
+            "2025-09-30",
+            316808.86
+          ],
+          [
+            "2025-10-31",
+            326189.62
+          ],
+          [
+            "2025-11-28",
+            327839.98
+          ],
+          [
+            "2025-12-31",
+            322414.71
+          ],
+          [
+            "2026-01-30",
+            315554.33
+          ],
+          [
+            "2026-02-27",
+            316428.4
+          ],
+          [
+            "2026-03-31",
+            309788.47
+          ],
+          [
+            "2026-04-30",
+            335118.23
+          ],
+          [
+            "2026-05-29",
+            353386.01
+          ],
+          [
+            "2026-06-30",
+            360795.14
+          ],
+          [
+            "2026-07-31",
+            359025.84
+          ],
+          [
+            "2026-08-31",
+            369552.52
+          ],
+          [
+            "2026-09-30",
+            380388.59
+          ],
+          [
+            "2026-10-30",
+            371401.66
+          ],
+          [
+            "2026-11-30",
+            365533.48
+          ],
+          [
+            "2026-12-11",
+            363642.24
+          ]
+        ]
+      },
+      "nasdaq100": {
+        "ticker": "^NDX",
+        "metrics": {
+          "start": "2016-12-12",
+          "end": "2026-12-11",
+          "years": 10.0,
+          "start_chf": 136690.3,
+          "final_chf": 627003.18,
+          "total_return_pct": 358.7,
+          "wealth_multiple": 4.587,
+          "cagr_pct": 16.46,
+          "volatility_pct": 24.49,
+          "sharpe": 0.747,
+          "sortino": 1.055,
+          "max_drawdown_pct": -35.31,
+          "max_drawdown_trough_date": "2022-12-28",
+          "monthly_win_rate_pct": 65.0,
+          "best_month_pct": 15.79,
+          "worst_month_pct": -12.06,
+          "calendar_year_returns_pct": {
+            "2016": -0.31,
+            "2017": 26.55,
+            "2018": -0.54,
+            "2019": 35.86,
+            "2020": 34.32,
+            "2021": 31.24,
+            "2022": -32.3,
+            "2023": 40.56,
+            "2024": 33.75,
+            "2025": 5.33,
+            "2026": 13.86
+          },
+          "beta_vs_sp500": 1.161,
+          "alpha_vs_sp500_annual_pct": 4.6,
+          "return_multiple_vs_sp500": 2.16,
+          "ending_wealth_multiple_vs_sp500": 1.724,
+          "excess_cagr_vs_sp500_pct": 6.18
+        },
+        "equity_curve_monthly": [
+          [
+            "2016-12-12",
+            136690.3
+          ],
+          [
+            "2016-12-30",
+            136264.88
+          ],
+          [
+            "2017-01-31",
+            140152.29
+          ],
+          [
+            "2017-02-28",
+            148219.9
+          ],
+          [
+            "2017-03-31",
+            149813.0
+          ],
+          [
+            "2017-04-28",
+            152938.73
+          ],
+          [
+            "2017-05-31",
+            154354.76
+          ],
+          [
+            "2017-06-30",
+            148597.68
+          ],
+          [
+            "2017-07-31",
+            156683.6
+          ],
+          [
+            "2017-08-31",
+            158265.29
+          ],
+          [
+            "2017-09-29",
+            159860.92
+          ],
+          [
+            "2017-10-31",
+            171214.85
+          ],
+          [
+            "2017-11-30",
+            172619.92
+          ],
+          [
+            "2017-12-29",
+            172443.64
+          ],
+          [
+            "2018-01-31",
+            178922.91
+          ],
+          [
+            "2018-02-28",
+            177363.16
+          ],
+          [
+            "2018-03-29",
+            173308.15
+          ],
+          [
+            "2018-04-30",
+            180229.3
+          ],
+          [
+            "2018-05-31",
+            188997.43
+          ],
+          [
+            "2018-06-29",
+            193479.4
+          ],
+          [
+            "2018-07-31",
+            197280.72
+          ],
+          [
+            "2018-08-31",
+            204232.45
+          ],
+          [
+            "2018-09-28",
+            205275.47
+          ],
+          [
+            "2018-10-31",
+            192876.25
+          ],
+          [
+            "2018-11-30",
+            190633.53
+          ],
+          [
+            "2018-12-31",
+            171506.6
+          ],
+          [
+            "2019-01-31",
+            189020.06
+          ],
+          [
+            "2019-02-28",
+            195607.25
+          ],
+          [
+            "2019-03-29",
+            202205.75
+          ],
+          [
+            "2019-04-30",
+            218423.9
+          ],
+          [
+            "2019-05-31",
+            197702.52
+          ],
+          [
+            "2019-06-28",
+            206374.54
+          ],
+          [
+            "2019-07-31",
+            214863.07
+          ],
+          [
+            "2019-08-30",
+            208848.94
+          ],
+          [
+            "2019-09-30",
+            212955.07
+          ],
+          [
+            "2019-10-31",
+            220253.29
+          ],
+          [
+            "2019-11-29",
+            231109.23
+          ],
+          [
+            "2019-12-31",
+            233015.88
+          ],
+          [
+            "2020-01-31",
+            240104.75
+          ],
+          [
+            "2020-02-28",
+            225806.61
+          ],
+          [
+            "2020-03-31",
+            206947.44
+          ],
+          [
+            "2020-04-30",
+            239616.17
+          ],
+          [
+            "2020-05-29",
+            253742.06
+          ],
+          [
+            "2020-06-30",
+            264897.53
+          ],
+          [
+            "2020-07-31",
+            272926.87
+          ],
+          [
+            "2020-08-31",
+            301543.72
+          ],
+          [
+            "2020-09-30",
+            289581.69
+          ],
+          [
+            "2020-10-30",
+            278680.82
+          ],
+          [
+            "2020-11-30",
+            305579.81
+          ],
+          [
+            "2020-12-31",
+            312980.54
+          ],
+          [
+            "2021-01-29",
+            316384.11
+          ],
+          [
+            "2021-02-26",
+            322025.36
+          ],
+          [
+            "2021-03-31",
+            340387.86
+          ],
+          [
+            "2021-04-30",
+            347065.58
+          ],
+          [
+            "2021-05-28",
+            338197.21
+          ],
+          [
+            "2021-06-30",
+            370838.77
+          ],
+          [
+            "2021-07-30",
+            373235.8
+          ],
+          [
+            "2021-08-31",
+            392881.44
+          ],
+          [
+            "2021-09-30",
+            377320.78
+          ],
+          [
+            "2021-10-29",
+            397995.81
+          ],
+          [
+            "2021-11-30",
+            410199.28
+          ],
+          [
+            "2021-12-31",
+            410758.49
+          ],
+          [
+            "2022-01-31",
+            382941.31
+          ],
+          [
+            "2022-02-28",
+            363408.19
+          ],
+          [
+            "2022-03-31",
+            377347.47
+          ],
+          [
+            "2022-04-29",
+            344079.0
+          ],
+          [
+            "2022-05-31",
+            334144.16
+          ],
+          [
+            "2022-06-30",
+            302651.77
+          ],
+          [
+            "2022-07-29",
+            340409.63
+          ],
+          [
+            "2022-08-31",
+            330971.66
+          ],
+          [
+            "2022-09-30",
+            294638.15
+          ],
+          [
+            "2022-10-31",
+            313051.46
+          ],
+          [
+            "2022-11-30",
+            316240.8
+          ],
+          [
+            "2022-12-30",
+            278099.08
+          ],
+          [
+            "2023-01-31",
+            308452.6
+          ],
+          [
+            "2023-02-28",
+            310351.47
+          ],
+          [
+            "2023-03-31",
+            331643.91
+          ],
+          [
+            "2023-04-28",
+            326155.19
+          ],
+          [
+            "2023-05-31",
+            357263.81
+          ],
+          [
+            "2023-06-30",
+            375956.09
+          ],
+          [
+            "2023-07-31",
+            378334.81
+          ],
+          [
+            "2023-08-31",
+            377121.58
+          ],
+          [
+            "2023-09-29",
+            370796.1
+          ],
+          [
+            "2023-10-31",
+            358058.03
+          ],
+          [
+            "2023-11-30",
+            383651.35
+          ],
+          [
+            "2023-12-29",
+            390888.34
+          ],
+          [
+            "2024-01-31",
+            406853.67
+          ],
+          [
+            "2024-02-29",
+            436752.5
+          ],
+          [
+            "2024-03-28",
+            455327.15
+          ],
+          [
+            "2024-04-30",
+            441744.64
+          ],
+          [
+            "2024-05-31",
+            461241.86
+          ],
+          [
+            "2024-06-28",
+            487165.8
+          ],
+          [
+            "2024-07-31",
+            468364.79
+          ],
+          [
+            "2024-08-30",
+            456674.83
+          ],
+          [
+            "2024-09-30",
+            467113.58
+          ],
+          [
+            "2024-10-31",
+            474649.36
+          ],
+          [
+            "2024-11-29",
+            508713.78
+          ],
+          [
+            "2024-12-31",
+            522798.97
+          ],
+          [
+            "2025-01-31",
+            538016.57
+          ],
+          [
+            "2025-02-28",
+            517710.24
+          ],
+          [
+            "2025-03-31",
+            469349.72
+          ],
+          [
+            "2025-04-30",
+            445279.91
+          ],
+          [
+            "2025-05-30",
+            483204.72
+          ],
+          [
+            "2025-06-30",
+            495227.27
+          ],
+          [
+            "2025-07-31",
+            520545.53
+          ],
+          [
+            "2025-08-29",
+            517028.99
+          ],
+          [
+            "2025-09-30",
+            541287.24
+          ],
+          [
+            "2025-10-31",
+            570965.77
+          ],
+          [
+            "2025-11-28",
+            563729.22
+          ],
+          [
+            "2025-12-31",
+            550655.63
+          ],
+          [
+            "2026-01-30",
+            538044.94
+          ],
+          [
+            "2026-02-27",
+            531636.28
+          ],
+          [
+            "2026-03-31",
+            521610.48
+          ],
+          [
+            "2026-04-30",
+            590894.49
+          ],
+          [
+            "2026-05-29",
+            654796.36
+          ],
+          [
+            "2026-06-30",
+            674452.87
+          ],
+          [
+            "2026-07-31",
+            627569.8
+          ],
+          [
+            "2026-08-31",
+            655794.2
+          ],
+          [
+            "2026-09-30",
+            699979.37
+          ],
+          [
+            "2026-10-30",
+            643974.77
+          ],
+          [
+            "2026-11-30",
+            623703.05
+          ],
+          [
+            "2026-12-11",
+            627003.18
+          ]
+        ]
+      },
+      "smi": {
+        "ticker": "^SSMI",
+        "metrics": {
+          "start": "2016-12-12",
+          "end": "2026-12-11",
+          "years": 10.0,
+          "start_chf": 136690.3,
+          "final_chf": 252785.49,
+          "total_return_pct": 84.93,
+          "wealth_multiple": 1.849,
+          "cagr_pct": 6.34,
+          "volatility_pct": 14.11,
+          "sharpe": 0.508,
+          "sortino": 0.696,
+          "max_drawdown_pct": -27.54,
+          "max_drawdown_trough_date": "2020-03-23",
+          "monthly_win_rate_pct": 60.8,
+          "best_month_pct": 9.28,
+          "worst_month_pct": -8.83,
+          "calendar_year_returns_pct": {
+            "2016": 2.24,
+            "2017": 14.14,
+            "2018": -10.15,
+            "2019": 25.95,
+            "2020": 0.82,
+            "2021": 20.29,
+            "2022": -16.67,
+            "2023": 3.81,
+            "2024": 4.16,
+            "2025": 14.37,
+            "2026": 12.07
+          },
+          "beta_vs_sp500": 0.311,
+          "alpha_vs_sp500_annual_pct": 3.5,
+          "return_multiple_vs_sp500": 0.512,
+          "ending_wealth_multiple_vs_sp500": 0.695,
+          "excess_cagr_vs_sp500_pct": -3.94
+        },
+        "equity_curve_monthly": [
+          [
+            "2016-12-12",
+            136690.3
+          ],
+          [
+            "2016-12-30",
+            139746.76
+          ],
+          [
+            "2017-01-31",
+            140967.78
+          ],
+          [
+            "2017-02-28",
+            145288.09
+          ],
+          [
+            "2017-03-31",
+            147210.57
+          ],
+          [
+            "2017-04-28",
+            149825.0
+          ],
+          [
+            "2017-05-31",
+            153292.71
+          ],
+          [
+            "2017-06-30",
+            151426.84
+          ],
+          [
+            "2017-07-31",
+            153944.88
+          ],
+          [
+            "2017-08-31",
+            151742.39
+          ],
+          [
+            "2017-09-29",
+            155686.81
+          ],
+          [
+            "2017-10-31",
+            157127.14
+          ],
+          [
+            "2017-11-30",
+            158429.25
+          ],
+          [
+            "2017-12-29",
+            159502.03
+          ],
+          [
+            "2018-01-31",
+            158711.99
+          ],
+          [
+            "2018-02-28",
+            151418.18
+          ],
+          [
+            "2018-03-29",
+            148606.02
+          ],
+          [
+            "2018-04-30",
+            151076.11
+          ],
+          [
+            "2018-05-31",
+            143777.38
+          ],
+          [
+            "2018-06-29",
+            146367.49
+          ],
+          [
+            "2018-07-31",
+            155973.62
+          ],
+          [
+            "2018-08-31",
+            152560.3
+          ],
+          [
+            "2018-09-28",
+            154505.75
+          ],
+          [
+            "2018-10-31",
+            153386.57
+          ],
+          [
+            "2018-11-30",
+            153651.78
+          ],
+          [
+            "2018-12-31",
+            143307.29
+          ],
+          [
+            "2019-01-31",
+            152487.37
+          ],
+          [
+            "2019-02-28",
+            159622.23
+          ],
+          [
+            "2019-03-29",
+            161133.62
+          ],
+          [
+            "2019-04-30",
+            166096.24
+          ],
+          [
+            "2019-05-31",
+            161918.06
+          ],
+          [
+            "2019-06-28",
+            168280.88
+          ],
+          [
+            "2019-07-31",
+            168638.41
+          ],
+          [
+            "2019-08-30",
+            168236.85
+          ],
+          [
+            "2019-09-30",
+            171342.44
+          ],
+          [
+            "2019-10-31",
+            173748.1
+          ],
+          [
+            "2019-11-29",
+            178396.53
+          ],
+          [
+            "2019-12-31",
+            180499.57
+          ],
+          [
+            "2020-01-31",
+            180685.55
+          ],
+          [
+            "2020-02-28",
+            167138.24
+          ],
+          [
+            "2020-03-31",
+            158312.8
+          ],
+          [
+            "2020-04-30",
+            163710.31
+          ],
+          [
+            "2020-05-29",
+            167146.06
+          ],
+          [
+            "2020-06-30",
+            170781.06
+          ],
+          [
+            "2020-07-31",
+            170111.22
+          ],
+          [
+            "2020-08-31",
+            172315.57
+          ],
+          [
+            "2020-09-30",
+            173190.12
+          ],
+          [
+            "2020-10-30",
+            162992.02
+          ],
+          [
+            "2020-11-30",
+            178110.74
+          ],
+          [
+            "2020-12-31",
+            181971.34
+          ],
+          [
+            "2021-01-29",
+            180059.57
+          ],
+          [
+            "2021-02-26",
+            178889.22
+          ],
+          [
+            "2021-03-31",
+            187817.35
+          ],
+          [
+            "2021-04-30",
+            187391.8
+          ],
+          [
+            "2021-05-28",
+            194257.02
+          ],
+          [
+            "2021-06-30",
+            203039.27
+          ],
+          [
+            "2021-07-30",
+            205999.17
+          ],
+          [
+            "2021-08-31",
+            211002.42
+          ],
+          [
+            "2021-09-30",
+            197934.36
+          ],
+          [
+            "2021-10-29",
+            205852.1
+          ],
+          [
+            "2021-11-30",
+            206728.0
+          ],
+          [
+            "2021-12-31",
+            218900.27
+          ],
+          [
+            "2022-01-31",
+            207867.24
+          ],
+          [
+            "2022-02-28",
+            203788.34
+          ],
+          [
+            "2022-03-31",
+            206759.28
+          ],
+          [
+            "2022-04-29",
+            206202.15
+          ],
+          [
+            "2022-05-31",
+            197406.13
+          ],
+          [
+            "2022-06-30",
+            182612.29
+          ],
+          [
+            "2022-07-29",
+            189492.63
+          ],
+          [
+            "2022-08-31",
+            184547.36
+          ],
+          [
+            "2022-09-30",
+            174559.55
+          ],
+          [
+            "2022-10-31",
+            184086.62
+          ],
+          [
+            "2022-11-30",
+            189184.22
+          ],
+          [
+            "2022-12-30",
+            182411.51
+          ],
+          [
+            "2023-01-31",
+            191870.58
+          ],
+          [
+            "2023-02-28",
+            188684.05
+          ],
+          [
+            "2023-03-31",
+            188818.2
+          ],
+          [
+            "2023-04-28",
+            194443.85
+          ],
+          [
+            "2023-05-31",
+            190716.36
+          ],
+          [
+            "2023-06-30",
+            191777.24
+          ],
+          [
+            "2023-07-31",
+            192269.59
+          ],
+          [
+            "2023-08-31",
+            189153.29
+          ],
+          [
+            "2023-09-29",
+            186391.46
+          ],
+          [
+            "2023-10-31",
+            176661.06
+          ],
+          [
+            "2023-11-30",
+            184535.29
+          ],
+          [
+            "2023-12-29",
+            189354.58
+          ],
+          [
+            "2024-01-31",
+            192679.82
+          ],
+          [
+            "2024-02-29",
+            194473.11
+          ],
+          [
+            "2024-03-28",
+            199430.1
+          ],
+          [
+            "2024-04-30",
+            191447.76
+          ],
+          [
+            "2024-05-31",
+            204027.72
+          ],
+          [
+            "2024-06-28",
+            203908.2
+          ],
+          [
+            "2024-07-31",
+            209409.93
+          ],
+          [
+            "2024-08-30",
+            211435.6
+          ],
+          [
+            "2024-09-30",
+            206884.07
+          ],
+          [
+            "2024-10-31",
+            200492.51
+          ],
+          [
+            "2024-11-29",
+            200004.24
+          ],
+          [
+            "2024-12-31",
+            197227.96
+          ],
+          [
+            "2025-01-31",
+            214164.27
+          ],
+          [
+            "2025-02-28",
+            221090.36
+          ],
+          [
+            "2025-03-31",
+            214181.79
+          ],
+          [
+            "2025-04-30",
+            206001.89
+          ],
+          [
+            "2025-05-30",
+            207873.7
+          ],
+          [
+            "2025-06-30",
+            202677.83
+          ],
+          [
+            "2025-07-31",
+            201224.91
+          ],
+          [
+            "2025-08-29",
+            207202.16
+          ],
+          [
+            "2025-09-30",
+            205873.35
+          ],
+          [
+            "2025-10-31",
+            207999.85
+          ],
+          [
+            "2025-11-28",
+            218191.32
+          ],
+          [
+            "2025-12-31",
+            225561.64
+          ],
+          [
+            "2026-01-30",
+            224214.81
+          ],
+          [
+            "2026-02-27",
+            238258.39
+          ],
+          [
+            "2026-03-31",
+            217219.37
+          ],
+          [
+            "2026-04-30",
+            223330.92
+          ],
+          [
+            "2026-05-29",
+            230240.0
+          ],
+          [
+            "2026-06-30",
+            241312.13
+          ],
+          [
+            "2026-07-31",
+            243900.03
+          ],
+          [
+            "2026-08-31",
+            242884.89
+          ],
+          [
+            "2026-09-30",
+            235130.87
+          ],
+          [
+            "2026-10-30",
+            251797.38
+          ],
+          [
+            "2026-11-30",
+            252674.8
+          ],
+          [
+            "2026-12-11",
+            252785.49
+          ]
+        ]
+      }
+    },
+    "strategies": {
+      "S1_momentum_leaders": {
+        "label": "S1 - Concentrated Momentum Leaders (Degiro US/EU stocks)",
+        "short": "Momentum Leaders",
+        "params": {
+          "top_n": 3,
+          "lookbacks": [
+            126,
+            252
+          ],
+          "skip": 0,
+          "rebalance": "monthly (last trading day of month signal)",
+          "regime": "^GSPC close vs 200d SMA, exit < 0.98x, re-enter > 1.00x (checked daily)",
+          "stock_filter": "close > own 200d SMA and blended momentum > 0",
+          "defensive": "ZGLD.SW if gold > its 200d SMA else CHF cash"
+        },
+        "backtest_metrics": {
+          "start": "2016-12-12",
+          "end": "2026-12-11",
+          "years": 10.0,
+          "start_chf": 136276.94,
+          "final_chf": 1108142.33,
+          "total_return_pct": 713.15,
+          "wealth_multiple": 8.132,
+          "cagr_pct": 23.33,
+          "volatility_pct": 38.53,
+          "sharpe": 0.739,
+          "sortino": 1.064,
+          "max_drawdown_pct": -48.44,
+          "max_drawdown_trough_date": "2026-12-10",
+          "monthly_win_rate_pct": 57.5,
+          "best_month_pct": 41.06,
+          "worst_month_pct": -31.68,
+          "calendar_year_returns_pct": {
+            "2016": 8.96,
+            "2017": 54.5,
+            "2018": 21.03,
+            "2019": 50.28,
+            "2020": 104.35,
+            "2021": -0.17,
+            "2022": -27.47,
+            "2023": 17.38,
+            "2024": 73.52,
+            "2025": -25.05,
+            "2026": 17.58
+          },
+          "trade_count": 444,
+          "round_trips_closed": 236,
+          "trade_win_rate_pct": 59.3,
+          "beta_vs_sp500": 0.853,
+          "alpha_vs_sp500_annual_pct": 18.41,
+          "return_multiple_vs_sp500": 4.295,
+          "ending_wealth_multiple_vs_sp500": 3.057,
+          "excess_cagr_vs_sp500_pct": 13.05,
+          "total_fees_chf": 178907.98,
+          "final_holdings": {}
+        },
+        "backtest_equity_curve_monthly": [
+          [
+            "2016-12-12",
+            136276.94
+          ],
+          [
+            "2016-12-30",
+            148490.46
+          ],
+          [
+            "2017-01-31",
+            145094.61
+          ],
+          [
+            "2017-02-28",
+            159501.31
+          ],
+          [
+            "2017-03-31",
+            172142.27
+          ],
+          [
+            "2017-04-28",
+            162493.75
+          ],
+          [
+            "2017-05-31",
+            181051.45
+          ],
+          [
+            "2017-06-30",
+            172612.74
+          ],
+          [
+            "2017-07-31",
+            184766.02
+          ],
+          [
+            "2017-08-31",
+            208582.41
+          ],
+          [
+            "2017-09-29",
+            223749.2
+          ],
+          [
+            "2017-10-31",
+            233655.3
+          ],
+          [
+            "2017-11-30",
+            235739.74
+          ],
+          [
+            "2017-12-29",
+            229417.29
+          ],
+          [
+            "2018-01-31",
+            266852.29
+          ],
+          [
+            "2018-02-28",
+            274166.58
+          ],
+          [
+            "2018-03-29",
+            270215.81
+          ],
+          [
+            "2018-04-30",
+            283975.75
+          ],
+          [
+            "2018-05-31",
+            323239.09
+          ],
+          [
+            "2018-06-29",
+            340860.59
+          ],
+          [
+            "2018-07-31",
+            325417.92
+          ],
+          [
+            "2018-08-31",
+            343036.73
+          ],
+          [
+            "2018-09-28",
+            357171.23
+          ],
+          [
+            "2018-10-31",
+            288949.12
+          ],
+          [
+            "2018-11-30",
+            279113.97
+          ],
+          [
+            "2018-12-31",
+            277653.96
+          ],
+          [
+            "2019-01-31",
+            290761.86
+          ],
+          [
+            "2019-02-28",
+            301628.31
+          ],
+          [
+            "2019-03-29",
+            314777.8
+          ],
+          [
+            "2019-04-30",
+            342096.34
+          ],
+          [
+            "2019-05-31",
+            347490.78
+          ],
+          [
+            "2019-06-28",
+            360949.17
+          ],
+          [
+            "2019-07-31",
+            376835.59
+          ],
+          [
+            "2019-08-30",
+            385644.02
+          ],
+          [
+            "2019-09-30",
+            354353.29
+          ],
+          [
+            "2019-10-31",
+            376827.78
+          ],
+          [
+            "2019-11-29",
+            383951.21
+          ],
+          [
+            "2019-12-31",
+            417255.24
+          ],
+          [
+            "2020-01-31",
+            440231.7
+          ],
+          [
+            "2020-02-28",
+            415458.75
+          ],
+          [
+            "2020-03-31",
+            358260.35
+          ],
+          [
+            "2020-04-30",
+            378418.86
+          ],
+          [
+            "2020-05-29",
+            392800.34
+          ],
+          [
+            "2020-06-30",
+            464523.11
+          ],
+          [
+            "2020-07-31",
+            525326.61
+          ],
+          [
+            "2020-08-31",
+            704132.18
+          ],
+          [
+            "2020-09-30",
+            669356.08
+          ],
+          [
+            "2020-10-30",
+            608091.25
+          ],
+          [
+            "2020-11-30",
+            781796.42
+          ],
+          [
+            "2020-12-31",
+            852660.62
+          ],
+          [
+            "2021-01-29",
+            903144.63
+          ],
+          [
+            "2021-02-26",
+            915894.7
+          ],
+          [
+            "2021-03-31",
+            836936.61
+          ],
+          [
+            "2021-04-30",
+            802976.31
+          ],
+          [
+            "2021-05-28",
+            785077.31
+          ],
+          [
+            "2021-06-30",
+            839849.4
+          ],
+          [
+            "2021-07-30",
+            804831.12
+          ],
+          [
+            "2021-08-31",
+            788582.03
+          ],
+          [
+            "2021-09-30",
+            747899.85
+          ],
+          [
+            "2021-10-29",
+            817995.12
+          ],
+          [
+            "2021-11-30",
+            920662.01
+          ],
+          [
+            "2021-12-31",
+            851228.2
+          ],
+          [
+            "2022-01-31",
+            771966.91
+          ],
+          [
+            "2022-02-28",
+            689535.01
+          ],
+          [
+            "2022-03-31",
+            720518.72
+          ],
+          [
+            "2022-04-29",
+            680006.23
+          ],
+          [
+            "2022-05-31",
+            646809.44
+          ],
+          [
+            "2022-06-30",
+            633433.44
+          ],
+          [
+            "2022-07-29",
+            637490.54
+          ],
+          [
+            "2022-08-31",
+            637490.54
+          ],
+          [
+            "2022-09-30",
+            637490.54
+          ],
+          [
+            "2022-10-31",
+            637490.54
+          ],
+          [
+            "2022-11-30",
+            637490.54
+          ],
+          [
+            "2022-12-30",
+            617373.54
+          ],
+          [
+            "2023-01-31",
+            604804.49
+          ],
+          [
+            "2023-02-28",
+            592344.75
+          ],
+          [
+            "2023-03-31",
+            644637.78
+          ],
+          [
+            "2023-04-28",
+            653458.7
+          ],
+          [
+            "2023-05-31",
+            733399.75
+          ],
+          [
+            "2023-06-30",
+            797067.53
+          ],
+          [
+            "2023-07-31",
+            826437.18
+          ],
+          [
+            "2023-08-31",
+            834715.58
+          ],
+          [
+            "2023-09-29",
+            764368.29
+          ],
+          [
+            "2023-10-31",
+            721878.91
+          ],
+          [
+            "2023-11-30",
+            722769.61
+          ],
+          [
+            "2023-12-29",
+            724653.91
+          ],
+          [
+            "2024-01-31",
+            866880.04
+          ],
+          [
+            "2024-02-29",
+            1087010.08
+          ],
+          [
+            "2024-03-28",
+            1148122.89
+          ],
+          [
+            "2024-04-30",
+            1093051.98
+          ],
+          [
+            "2024-05-31",
+            1195494.07
+          ],
+          [
+            "2024-06-28",
+            1205357.13
+          ],
+          [
+            "2024-07-31",
+            1172374.38
+          ],
+          [
+            "2024-08-30",
+            1176604.45
+          ],
+          [
+            "2024-09-30",
+            1192517.18
+          ],
+          [
+            "2024-10-31",
+            1219773.52
+          ],
+          [
+            "2024-11-29",
+            1197697.42
+          ],
+          [
+            "2024-12-31",
+            1257393.12
+          ],
+          [
+            "2025-01-31",
+            1105349.17
+          ],
+          [
+            "2025-02-28",
+            973274.07
+          ],
+          [
+            "2025-03-31",
+            929824.55
+          ],
+          [
+            "2025-04-30",
+            919609.55
+          ],
+          [
+            "2025-05-30",
+            875226.57
+          ],
+          [
+            "2025-06-30",
+            909750.08
+          ],
+          [
+            "2025-07-31",
+            865640.5
+          ],
+          [
+            "2025-08-29",
+            883252.47
+          ],
+          [
+            "2025-09-30",
+            942156.66
+          ],
+          [
+            "2025-10-31",
+            961694.08
+          ],
+          [
+            "2025-11-28",
+            896161.94
+          ],
+          [
+            "2025-12-31",
+            942469.16
+          ],
+          [
+            "2026-01-30",
+            1218087.11
+          ],
+          [
+            "2026-02-27",
+            1202198.53
+          ],
+          [
+            "2026-03-31",
+            1128392.81
+          ],
+          [
+            "2026-04-30",
+            1215934.79
+          ],
+          [
+            "2026-05-29",
+            1715181.73
+          ],
+          [
+            "2026-06-30",
+            2106438.07
+          ],
+          [
+            "2026-07-31",
+            1439138.19
+          ],
+          [
+            "2026-08-31",
+            1504244.38
+          ],
+          [
+            "2026-09-30",
+            1922058.17
+          ],
+          [
+            "2026-10-30",
+            1397487.38
+          ],
+          [
+            "2026-11-30",
+            1144256.41
+          ],
+          [
+            "2026-12-11",
+            1108142.33
+          ]
+        ],
+        "instruments_used": [
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 48
+          },
+          {
+            "symbol": "SHOP",
+            "name": "Shopify Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 41
+          },
+          {
+            "symbol": "AMD",
+            "name": "Advanced Micro Devices, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 37
+          },
+          {
+            "symbol": "TSLA",
+            "name": "Tesla, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 25
+          },
+          {
+            "symbol": "MU",
+            "name": "Micron Technology, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 24
+          },
+          {
+            "symbol": "ZGLD.SW",
+            "name": "Swisscanto (CH) Gold ETF (physical, CHF)",
+            "exchange": "Swiss",
+            "currency": "CHF",
+            "type": "UCITS ETP/ETF",
+            "trades": 22
+          },
+          {
+            "symbol": "NFLX",
+            "name": "Netflix, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 18
+          },
+          {
+            "symbol": "LRCX",
+            "name": "Lam Research Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 17
+          },
+          {
+            "symbol": "ANET",
+            "name": "Arista Networks, Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 16
+          },
+          {
+            "symbol": "TEVA",
+            "name": "Teva Pharmaceutical Industries Limited",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 15
+          },
+          {
+            "symbol": "AVGO",
+            "name": "Broadcom Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 15
+          },
+          {
+            "symbol": "GE",
+            "name": "GE Aerospace",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 14
+          },
+          {
+            "symbol": "AMAT",
+            "name": "Applied Materials, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "F",
+            "name": "Ford Motor Company",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "BHC",
+            "name": "Bausch Health Companies Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 9
+          },
+          {
+            "symbol": "MELI",
+            "name": "MercadoLibre, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 9
+          },
+          {
+            "symbol": "META",
+            "name": "Meta Platforms, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 9
+          },
+          {
+            "symbol": "NOW",
+            "name": "ServiceNow, Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "LLY",
+            "name": "Eli Lilly and Company",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "XOM",
+            "name": "ExxonMobil Holdings Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "GILD",
+            "name": "Gilead Sciences, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "INTC",
+            "name": "Intel Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "MRK",
+            "name": "Merck & Co., Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "BABA",
+            "name": "Alibaba Group Holding Limited",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "AMZN",
+            "name": "Amazon.com, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "BA",
+            "name": "The Boeing Company",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "ADBE",
+            "name": "Adobe Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "ASML.AS",
+            "name": "ASML Holding N.V.",
+            "exchange": "Amsterdam",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "CVX",
+            "name": "Chevron Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "RMS.PA",
+            "name": "Hermès International Société en commandite par actions",
+            "exchange": "Paris",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "T",
+            "name": "AT&T Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "ORCL",
+            "name": "Oracle Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "BAYN.DE",
+            "name": "Bayer Aktiengesellschaft",
+            "exchange": "XETRA",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "BIDU",
+            "name": "Baidu, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "NVO",
+            "name": "Novo Nordisk A/S",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "COST",
+            "name": "Costco Wholesale Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "KLAC",
+            "name": "KLA Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "CFR.SW",
+            "name": "Compagnie Financière Richemont SA",
+            "exchange": "Swiss",
+            "currency": "CHF",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "VRTX",
+            "name": "Vertex Pharmaceuticals Incorporated",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "TSM",
+            "name": "Taiwan Semiconductor Manufacturing Company Limited",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "IBM",
+            "name": "International Business Machines Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          }
+        ],
+        "recent_backtest_signals": [
+          {
+            "date": "2026-04-08",
+            "targets": {
+              "MU": 0.3333,
+              "LRCX": 0.3333,
+              "AMAT": 0.3333
+            },
+            "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: MU +296%, LRCX +176%, AMAT +127%"
+          },
+          {
+            "date": "2026-04-30",
+            "targets": {
+              "MU": 0.3333,
+              "INTC": 0.3333,
+              "LRCX": 0.3333
+            },
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +335%, INTC +232%, LRCX +156%"
+          },
+          {
+            "date": "2026-05-29",
+            "targets": {
+              "MU": 0.3333,
+              "INTC": 0.3333,
+              "AMD": 0.3333
+            },
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +586%, INTC +320%, AMD +237%"
+          },
+          {
+            "date": "2026-06-30",
+            "targets": {
+              "MU": 0.3333,
+              "INTC": 0.3333,
+              "LRCX": 0.3333
+            },
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +576%, INTC +409%, LRCX +251%"
+          },
+          {
+            "date": "2026-07-31",
+            "targets": {
+              "MU": 0.3333,
+              "INTC": 0.3333,
+              "AMD": 0.3333
+            },
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +355%, INTC +217%, AMD +131%"
+          },
+          {
+            "date": "2026-08-31",
+            "targets": {
+              "MU": 0.3333,
+              "INTC": 0.3333,
+              "AMD": 0.3333
+            },
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +419%, INTC +184%, AMD +165%"
+          },
+          {
+            "date": "2026-09-30",
+            "targets": {
+              "MU": 0.3333,
+              "AMD": 0.3333,
+              "INTC": 0.3333
+            },
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +406%, AMD +256%, INTC +225%"
+          },
+          {
+            "date": "2026-10-30",
+            "targets": {
+              "MU": 0.3333,
+              "AMD": 0.3333,
+              "TEVA": 0.3333
+            },
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +189%, AMD +73%, TEVA +72%"
+          },
+          {
+            "date": "2026-11-19",
+            "targets": {},
+            "reason": "^GSPC regime OFF (below 200d SMA band) -> defensive: CHF cash (gold below 200d SMA)"
+          },
+          {
+            "date": "2026-11-30",
+            "targets": {},
+            "reason": "^GSPC regime OFF (below 200d SMA band) -> defensive: CHF cash (gold below 200d SMA)"
+          },
+          {
+            "date": "2026-12-01",
+            "targets": {
+              "BAYN.DE": 0.3333,
+              "AMD": 0.3333,
+              "BHC": 0.3333
+            },
+            "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: BAYN.DE +67%, AMD +59%, BHC +58%"
+          },
+          {
+            "date": "2026-12-10",
+            "targets": {},
+            "reason": "^GSPC regime OFF (below 200d SMA band) -> defensive: CHF cash (gold below 200d SMA)"
+          }
+        ],
+        "live": {
+          "status": "cash - awaiting first open-hours run",
+          "cash_chf": 136690.3,
+          "nav_chf": 136690.3,
+          "positions": {},
+          "nav_history": [
+            {
+              "date": "2026-12-11",
+              "nav_chf": 136690.3,
+              "note": "baseline (cash)"
+            }
+          ],
+          "trades": [],
+          "return_since_start_pct": null,
+          "last_rebalance": null
+        },
+        "next_signal": {
+          "signal_date": "2026-12-11",
+          "execute_on": "2026-12-14",
+          "targets": {},
+          "cash_weight": 1,
+          "rebalance_due": false,
+          "last_signal_change": "2026-12-10",
+          "reason": "^GSPC regime OFF (below 200d SMA band) -> defensive: CHF cash (gold below 200d SMA)",
+          "regime": {
+            "bull": false
+          },
+          "instruments": {}
+        },
+        "simulated": true
+      },
+      "S2_leveraged_trend": {
+        "label": "S2 - Trend/Vol-Filtered Leveraged UCITS Index ETPs",
+        "short": "Leveraged Trend ETPs",
+        "params": {
+          "regime": "^NDX close vs 200d SMA, exit < 0.98x, re-enter > 1.00x (checked daily)",
+          "vol": "^NDX 20d realized vol (annualized): < 25% -> QQQ3.L 3x; 25-35% -> LQQ.PA 2x; >= 35% -> defensive",
+          "defensive": "ZGLD.SW if gold > its 200d SMA else CHF cash"
+        },
+        "backtest_metrics": {
+          "start": "2016-12-12",
+          "end": "2026-12-11",
+          "years": 10.0,
+          "start_chf": 136186.06,
+          "final_chf": 1717184.53,
+          "total_return_pct": 1160.91,
+          "wealth_multiple": 12.609,
+          "cagr_pct": 28.86,
+          "volatility_pct": 45.32,
+          "sharpe": 0.79,
+          "sortino": 1.098,
+          "max_drawdown_pct": -55.96,
+          "max_drawdown_trough_date": "2023-03-13",
+          "monthly_win_rate_pct": 58.3,
+          "best_month_pct": 35.59,
+          "worst_month_pct": -38.87,
+          "calendar_year_returns_pct": {
+            "2016": 3.53,
+            "2017": 105.76,
+            "2018": -5.62,
+            "2019": 65.7,
+            "2020": 29.41,
+            "2021": 68.75,
+            "2022": -48.3,
+            "2023": 117.12,
+            "2024": 71.26,
+            "2025": 4.82,
+            "2026": -13.98
+          },
+          "trade_count": 130,
+          "round_trips_closed": 65,
+          "trade_win_rate_pct": 60.0,
+          "beta_vs_sp500": 0.852,
+          "alpha_vs_sp500_annual_pct": 25.76,
+          "return_multiple_vs_sp500": 6.992,
+          "ending_wealth_multiple_vs_sp500": 4.74,
+          "excess_cagr_vs_sp500_pct": 18.58,
+          "total_fees_chf": 201789.16,
+          "final_holdings": {}
+        },
+        "backtest_equity_curve_monthly": [
+          [
+            "2016-12-12",
+            136186.06
+          ],
+          [
+            "2016-12-30",
+            140988.25
+          ],
+          [
+            "2017-01-31",
+            151279.08
+          ],
+          [
+            "2017-02-28",
+            177321.04
+          ],
+          [
+            "2017-03-31",
+            185248.25
+          ],
+          [
+            "2017-04-28",
+            197589.48
+          ],
+          [
+            "2017-05-31",
+            213273.68
+          ],
+          [
+            "2017-06-30",
+            195084.54
+          ],
+          [
+            "2017-07-31",
+            221261.57
+          ],
+          [
+            "2017-08-31",
+            228421.93
+          ],
+          [
+            "2017-09-29",
+            229528.32
+          ],
+          [
+            "2017-10-31",
+            267736.66
+          ],
+          [
+            "2017-11-30",
+            278798.58
+          ],
+          [
+            "2017-12-29",
+            290102.98
+          ],
+          [
+            "2018-01-31",
+            342035.92
+          ],
+          [
+            "2018-02-28",
+            302083.93
+          ],
+          [
+            "2018-03-29",
+            246213.46
+          ],
+          [
+            "2018-04-30",
+            263075.46
+          ],
+          [
+            "2018-05-31",
+            298845.57
+          ],
+          [
+            "2018-06-29",
+            312905.35
+          ],
+          [
+            "2018-07-31",
+            327221.05
+          ],
+          [
+            "2018-08-31",
+            377636.49
+          ],
+          [
+            "2018-09-28",
+            376590.99
+          ],
+          [
+            "2018-10-31",
+            293795.43
+          ],
+          [
+            "2018-11-30",
+            271511.79
+          ],
+          [
+            "2018-12-31",
+            273788.81
+          ],
+          [
+            "2019-01-31",
+            286852.81
+          ],
+          [
+            "2019-02-28",
+            295207.52
+          ],
+          [
+            "2019-03-29",
+            322900.47
+          ],
+          [
+            "2019-04-30",
+            381761.27
+          ],
+          [
+            "2019-05-31",
+            297826.81
+          ],
+          [
+            "2019-06-28",
+            334315.09
+          ],
+          [
+            "2019-07-31",
+            380358.18
+          ],
+          [
+            "2019-08-30",
+            332178.37
+          ],
+          [
+            "2019-09-30",
+            333347.63
+          ],
+          [
+            "2019-10-31",
+            370949.99
+          ],
+          [
+            "2019-11-29",
+            424894.31
+          ],
+          [
+            "2019-12-31",
+            453656.71
+          ],
+          [
+            "2020-01-31",
+            500233.44
+          ],
+          [
+            "2020-02-28",
+            384028.46
+          ],
+          [
+            "2020-03-31",
+            368992.07
+          ],
+          [
+            "2020-04-30",
+            389684.58
+          ],
+          [
+            "2020-05-29",
+            399908.63
+          ],
+          [
+            "2020-06-30",
+            460354.33
+          ],
+          [
+            "2020-07-31",
+            488960.55
+          ],
+          [
+            "2020-08-31",
+            657143.41
+          ],
+          [
+            "2020-09-30",
+            508290.97
+          ],
+          [
+            "2020-10-30",
+            448679.5
+          ],
+          [
+            "2020-11-30",
+            530114.47
+          ],
+          [
+            "2020-12-31",
+            587060.47
+          ],
+          [
+            "2021-01-29",
+            604066.21
+          ],
+          [
+            "2021-02-26",
+            600894.24
+          ],
+          [
+            "2021-03-31",
+            618610.63
+          ],
+          [
+            "2021-04-30",
+            666196.65
+          ],
+          [
+            "2021-05-28",
+            631072.38
+          ],
+          [
+            "2021-06-30",
+            772289.83
+          ],
+          [
+            "2021-07-30",
+            816358.6
+          ],
+          [
+            "2021-08-31",
+            929746.67
+          ],
+          [
+            "2021-09-30",
+            817116.93
+          ],
+          [
+            "2021-10-29",
+            946004.4
+          ],
+          [
+            "2021-11-30",
+            1028800.67
+          ],
+          [
+            "2021-12-31",
+            990681.87
+          ],
+          [
+            "2022-01-31",
+            605634.43
+          ],
+          [
+            "2022-02-28",
+            591891.32
+          ],
+          [
+            "2022-03-31",
+            592735.61
+          ],
+          [
+            "2022-04-29",
+            554793.65
+          ],
+          [
+            "2022-05-31",
+            527684.76
+          ],
+          [
+            "2022-06-30",
+            516761.76
+          ],
+          [
+            "2022-07-29",
+            512212.97
+          ],
+          [
+            "2022-08-31",
+            512212.97
+          ],
+          [
+            "2022-09-30",
+            512212.97
+          ],
+          [
+            "2022-10-31",
+            512212.97
+          ],
+          [
+            "2022-11-30",
+            512212.97
+          ],
+          [
+            "2022-12-30",
+            512212.97
+          ],
+          [
+            "2023-01-31",
+            519904.63
+          ],
+          [
+            "2023-02-28",
+            532068.6
+          ],
+          [
+            "2023-03-31",
+            637444.42
+          ],
+          [
+            "2023-04-28",
+            625394.28
+          ],
+          [
+            "2023-05-31",
+            792680.44
+          ],
+          [
+            "2023-06-30",
+            934434.22
+          ],
+          [
+            "2023-07-31",
+            1003338.19
+          ],
+          [
+            "2023-08-31",
+            958821.58
+          ],
+          [
+            "2023-09-29",
+            847018.12
+          ],
+          [
+            "2023-10-31",
+            741740.7
+          ],
+          [
+            "2023-11-30",
+            963546.14
+          ],
+          [
+            "2023-12-29",
+            1112093.11
+          ],
+          [
+            "2024-01-31",
+            1186461.43
+          ],
+          [
+            "2024-02-29",
+            1339631.27
+          ],
+          [
+            "2024-03-28",
+            1439160.32
+          ],
+          [
+            "2024-04-30",
+            1291604.6
+          ],
+          [
+            "2024-05-31",
+            1385866.18
+          ],
+          [
+            "2024-06-28",
+            1745453.63
+          ],
+          [
+            "2024-07-31",
+            1537979.18
+          ],
+          [
+            "2024-08-30",
+            1444230.49
+          ],
+          [
+            "2024-09-30",
+            1559014.12
+          ],
+          [
+            "2024-10-31",
+            1556081.27
+          ],
+          [
+            "2024-11-29",
+            1798763.41
+          ],
+          [
+            "2024-12-31",
+            1904570.62
+          ],
+          [
+            "2025-01-31",
+            2010484.73
+          ],
+          [
+            "2025-02-28",
+            1649466.35
+          ],
+          [
+            "2025-03-31",
+            1413836.88
+          ],
+          [
+            "2025-04-30",
+            1398293.88
+          ],
+          [
+            "2025-05-30",
+            1357439.88
+          ],
+          [
+            "2025-06-30",
+            1548795.06
+          ],
+          [
+            "2025-07-31",
+            1742180.22
+          ],
+          [
+            "2025-08-29",
+            1694877.8
+          ],
+          [
+            "2025-09-30",
+            1912944.99
+          ],
+          [
+            "2025-10-31",
+            2204274.02
+          ],
+          [
+            "2025-11-28",
+            2039053.76
+          ],
+          [
+            "2025-12-31",
+            1996302.81
+          ],
+          [
+            "2026-01-30",
+            1960680.72
+          ],
+          [
+            "2026-02-27",
+            1782089.58
+          ],
+          [
+            "2026-03-31",
+            1508430.65
+          ],
+          [
+            "2026-04-30",
+            1953594.84
+          ],
+          [
+            "2026-05-29",
+            2648909.86
+          ],
+          [
+            "2026-06-30",
+            2553911.69
+          ],
+          [
+            "2026-07-31",
+            2069481.45
+          ],
+          [
+            "2026-08-31",
+            2357840.86
+          ],
+          [
+            "2026-09-30",
+            2616259.17
+          ],
+          [
+            "2026-10-30",
+            2032334.73
+          ],
+          [
+            "2026-11-30",
+            1717184.53
+          ],
+          [
+            "2026-12-11",
+            1717184.53
+          ]
+        ],
+        "instruments_used": [
+          {
+            "symbol": "LQQ.PA",
+            "name": "Amundi Nasdaq-100 Daily (2x) Leveraged UCITS ETF",
+            "exchange": "Paris",
+            "currency": "EUR",
+            "type": "UCITS ETP/ETF",
+            "trades": 52
+          },
+          {
+            "symbol": "QQQ3.L",
+            "name": "WisdomTree NASDAQ 100 3x Daily Leveraged",
+            "exchange": "LSE",
+            "currency": "USD",
+            "type": "UCITS ETP/ETF",
+            "trades": 46
+          },
+          {
+            "symbol": "ZGLD.SW",
+            "name": "Swisscanto (CH) Gold ETF (physical, CHF)",
+            "exchange": "Swiss",
+            "currency": "CHF",
+            "type": "UCITS ETP/ETF",
+            "trades": 32
+          }
+        ],
+        "recent_backtest_signals": [
+          {
+            "date": "2025-03-10",
+            "targets": {
+              "ZGLD.SW": 1.0
+            },
+            "reason": "^NDX below 200d SMA band -> defensive: gold (ZGLD.SW) above 200d SMA"
+          },
+          {
+            "date": "2025-05-12",
+            "targets": {
+              "LQQ.PA": 1.0
+            },
+            "reason": "^NDX uptrend, 20d vol 26% (25-35%) -> 2x LQQ.PA"
+          },
+          {
+            "date": "2025-05-15",
+            "targets": {
+              "QQQ3.L": 1.0
+            },
+            "reason": "^NDX uptrend, 20d vol 23% < 25% -> 3x QQQ3.L"
+          },
+          {
+            "date": "2026-03-26",
+            "targets": {
+              "ZGLD.SW": 1.0
+            },
+            "reason": "^NDX below 200d SMA band -> defensive: gold (ZGLD.SW) above 200d SMA"
+          },
+          {
+            "date": "2026-04-08",
+            "targets": {
+              "QQQ3.L": 1.0
+            },
+            "reason": "^NDX uptrend, 20d vol 24% < 25% -> 3x QQQ3.L"
+          },
+          {
+            "date": "2026-06-11",
+            "targets": {
+              "LQQ.PA": 1.0
+            },
+            "reason": "^NDX uptrend, 20d vol 27% (25-35%) -> 2x LQQ.PA"
+          },
+          {
+            "date": "2026-07-20",
+            "targets": {
+              "QQQ3.L": 1.0
+            },
+            "reason": "^NDX uptrend, 20d vol 23% < 25% -> 3x QQQ3.L"
+          },
+          {
+            "date": "2026-08-04",
+            "targets": {
+              "LQQ.PA": 1.0
+            },
+            "reason": "^NDX uptrend, 20d vol 26% (25-35%) -> 2x LQQ.PA"
+          },
+          {
+            "date": "2026-08-11",
+            "targets": {
+              "QQQ3.L": 1.0
+            },
+            "reason": "^NDX uptrend, 20d vol 25% < 25% -> 3x QQQ3.L"
+          },
+          {
+            "date": "2026-08-12",
+            "targets": {
+              "LQQ.PA": 1.0
+            },
+            "reason": "^NDX uptrend, 20d vol 25% (25-35%) -> 2x LQQ.PA"
+          },
+          {
+            "date": "2026-08-13",
+            "targets": {
+              "QQQ3.L": 1.0
+            },
+            "reason": "^NDX uptrend, 20d vol 24% < 25% -> 3x QQQ3.L"
+          },
+          {
+            "date": "2026-11-05",
+            "targets": {},
+            "reason": "^NDX below 200d SMA band -> defensive: CHF cash (gold below 200d SMA)"
+          }
+        ],
+        "live": {
+          "status": "cash - awaiting first open-hours run",
+          "cash_chf": 136690.3,
+          "nav_chf": 136690.3,
+          "positions": {},
+          "nav_history": [
+            {
+              "date": "2026-12-11",
+              "nav_chf": 136690.3,
+              "note": "baseline (cash)"
+            }
+          ],
+          "trades": [],
+          "return_since_start_pct": null,
+          "last_rebalance": null
+        },
+        "next_signal": {
+          "signal_date": "2026-12-11",
+          "execute_on": "2026-12-14",
+          "targets": {},
+          "cash_weight": 1,
+          "rebalance_due": false,
+          "last_signal_change": "2026-11-05",
+          "reason": "^NDX below 200d SMA band -> defensive: CHF cash (gold below 200d SMA)",
+          "regime": {
+            "bull": false
+          },
+          "instruments": {}
+        },
+        "simulated": true
+      },
+      "S3_breakout_hybrid": {
+        "label": "S3 - Dual-Momentum Breakout + Leveraged Core Hybrid",
+        "short": "Breakout + Lev Core",
+        "params": {
+          "core_weight": 0.5,
+          "sleeve_weight": 0.5,
+          "sleeve_n": 2,
+          "sleeve_rebalance_days": 10,
+          "core": "^NDX > 200d and 50d > 200d -> QQQ3.L; ^NDX > 200d only -> LQQ.PA; else defensive (daily)",
+          "sleeve": "^GSPC > 200d: top-2 stocks within 5% of 252d high, 63d CHF return > ^GSPC 63d (relative) and 252d return > 0 (absolute), ranked by 63d relative strength; else defensive",
+          "defensive": "ZGLD.SW if gold > its 200d SMA else CHF cash"
+        },
+        "backtest_metrics": {
+          "start": "2016-12-12",
+          "end": "2026-12-11",
+          "years": 10.0,
+          "start_chf": 136229.49,
+          "final_chf": 953896.54,
+          "total_return_pct": 600.21,
+          "wealth_multiple": 7.002,
+          "cagr_pct": 21.49,
+          "volatility_pct": 34.68,
+          "sharpe": 0.737,
+          "sortino": 1.032,
+          "max_drawdown_pct": -48.14,
+          "max_drawdown_trough_date": "2020-03-16",
+          "monthly_win_rate_pct": 60.8,
+          "best_month_pct": 27.99,
+          "worst_month_pct": -23.98,
+          "calendar_year_returns_pct": {
+            "2016": 8.4,
+            "2017": 44.81,
+            "2018": 5.21,
+            "2019": 41.22,
+            "2020": 34.93,
+            "2021": 30.7,
+            "2022": -35.09,
+            "2023": 54.07,
+            "2024": 58.84,
+            "2025": -0.77,
+            "2026": 7.99
+          },
+          "trade_count": 1014,
+          "round_trips_closed": 557,
+          "trade_win_rate_pct": 62.5,
+          "beta_vs_sp500": 0.838,
+          "alpha_vs_sp500_annual_pct": 15.7,
+          "return_multiple_vs_sp500": 3.615,
+          "ending_wealth_multiple_vs_sp500": 2.632,
+          "excess_cagr_vs_sp500_pct": 11.21,
+          "total_fees_chf": 216728.02,
+          "final_holdings": {}
+        },
+        "backtest_equity_curve_monthly": [
+          [
+            "2016-12-12",
+            136229.49
+          ],
+          [
+            "2016-12-30",
+            147679.32
+          ],
+          [
+            "2017-01-31",
+            150286.67
+          ],
+          [
+            "2017-02-28",
+            159038.48
+          ],
+          [
+            "2017-03-31",
+            164521.2
+          ],
+          [
+            "2017-04-28",
+            175999.67
+          ],
+          [
+            "2017-05-31",
+            191279.1
+          ],
+          [
+            "2017-06-30",
+            177849.74
+          ],
+          [
+            "2017-07-31",
+            190187.11
+          ],
+          [
+            "2017-08-31",
+            196503.09
+          ],
+          [
+            "2017-09-29",
+            197647.03
+          ],
+          [
+            "2017-10-31",
+            210396.28
+          ],
+          [
+            "2017-11-30",
+            210983.79
+          ],
+          [
+            "2017-12-29",
+            213854.67
+          ],
+          [
+            "2018-01-31",
+            228573.43
+          ],
+          [
+            "2018-02-28",
+            228741.01
+          ],
+          [
+            "2018-03-29",
+            205648.79
+          ],
+          [
+            "2018-04-30",
+            211819.96
+          ],
+          [
+            "2018-05-31",
+            230095.84
+          ],
+          [
+            "2018-06-29",
+            232843.78
+          ],
+          [
+            "2018-07-31",
+            232873.79
+          ],
+          [
+            "2018-08-31",
+            273553.42
+          ],
+          [
+            "2018-09-28",
+            291323.61
+          ],
+          [
+            "2018-10-31",
+            233209.61
+          ],
+          [
+            "2018-11-30",
+            223993.31
+          ],
+          [
+            "2018-12-31",
+            225000.51
+          ],
+          [
+            "2019-01-31",
+            235746.1
+          ],
+          [
+            "2019-02-28",
+            242784.33
+          ],
+          [
+            "2019-03-29",
+            254408.42
+          ],
+          [
+            "2019-04-30",
+            274017.98
+          ],
+          [
+            "2019-05-31",
+            234039.18
+          ],
+          [
+            "2019-06-28",
+            249424.69
+          ],
+          [
+            "2019-07-31",
+            268026.16
+          ],
+          [
+            "2019-08-30",
+            265847.32
+          ],
+          [
+            "2019-09-30",
+            267277.86
+          ],
+          [
+            "2019-10-31",
+            286717.77
+          ],
+          [
+            "2019-11-29",
+            306226.97
+          ],
+          [
+            "2019-12-31",
+            317748.74
+          ],
+          [
+            "2020-01-31",
+            359134.37
+          ],
+          [
+            "2020-02-28",
+            299109.39
+          ],
+          [
+            "2020-03-31",
+            230577.29
+          ],
+          [
+            "2020-04-30",
+            273457.27
+          ],
+          [
+            "2020-05-29",
+            282284.07
+          ],
+          [
+            "2020-06-30",
+            325805.83
+          ],
+          [
+            "2020-07-31",
+            346751.51
+          ],
+          [
+            "2020-08-31",
+            434158.66
+          ],
+          [
+            "2020-09-30",
+            356431.8
+          ],
+          [
+            "2020-10-30",
+            331723.58
+          ],
+          [
+            "2020-11-30",
+            392475.45
+          ],
+          [
+            "2020-12-31",
+            428743.57
+          ],
+          [
+            "2021-01-29",
+            459391.46
+          ],
+          [
+            "2021-02-26",
+            459043.11
+          ],
+          [
+            "2021-03-31",
+            487215.83
+          ],
+          [
+            "2021-04-30",
+            499165.13
+          ],
+          [
+            "2021-05-28",
+            468210.92
+          ],
+          [
+            "2021-06-30",
+            532823.36
+          ],
+          [
+            "2021-07-30",
+            533609.9
+          ],
+          [
+            "2021-08-31",
+            592204.11
+          ],
+          [
+            "2021-09-30",
+            520508.63
+          ],
+          [
+            "2021-10-29",
+            545724.36
+          ],
+          [
+            "2021-11-30",
+            555747.37
+          ],
+          [
+            "2021-12-31",
+            560374.29
+          ],
+          [
+            "2022-01-31",
+            426001.22
+          ],
+          [
+            "2022-02-28",
+            398466.72
+          ],
+          [
+            "2022-03-31",
+            397830.56
+          ],
+          [
+            "2022-04-29",
+            397756.66
+          ],
+          [
+            "2022-05-31",
+            378373.67
+          ],
+          [
+            "2022-06-30",
+            370563.67
+          ],
+          [
+            "2022-07-29",
+            365053.9
+          ],
+          [
+            "2022-08-31",
+            365053.9
+          ],
+          [
+            "2022-09-30",
+            365053.9
+          ],
+          [
+            "2022-10-31",
+            365053.9
+          ],
+          [
+            "2022-11-30",
+            365053.9
+          ],
+          [
+            "2022-12-30",
+            363730.35
+          ],
+          [
+            "2023-01-31",
+            371992.28
+          ],
+          [
+            "2023-02-28",
+            366498.19
+          ],
+          [
+            "2023-03-31",
+            401311.55
+          ],
+          [
+            "2023-04-28",
+            392808.03
+          ],
+          [
+            "2023-05-31",
+            485393.34
+          ],
+          [
+            "2023-06-30",
+            549770.23
+          ],
+          [
+            "2023-07-31",
+            580229.66
+          ],
+          [
+            "2023-08-31",
+            558644.15
+          ],
+          [
+            "2023-09-29",
+            514015.35
+          ],
+          [
+            "2023-10-31",
+            456908.53
+          ],
+          [
+            "2023-11-30",
+            514682.52
+          ],
+          [
+            "2023-12-29",
+            560417.52
+          ],
+          [
+            "2024-01-31",
+            608878.96
+          ],
+          [
+            "2024-02-29",
+            713277.82
+          ],
+          [
+            "2024-03-28",
+            755126.77
+          ],
+          [
+            "2024-04-30",
+            698401.76
+          ],
+          [
+            "2024-05-31",
+            725925.82
+          ],
+          [
+            "2024-06-28",
+            792567.77
+          ],
+          [
+            "2024-07-31",
+            747593.79
+          ],
+          [
+            "2024-08-30",
+            710481.65
+          ],
+          [
+            "2024-09-30",
+            718993.94
+          ],
+          [
+            "2024-10-31",
+            714708.87
+          ],
+          [
+            "2024-11-29",
+            822149.63
+          ],
+          [
+            "2024-12-31",
+            890164.19
+          ],
+          [
+            "2025-01-31",
+            917844.57
+          ],
+          [
+            "2025-02-28",
+            842749.92
+          ],
+          [
+            "2025-03-31",
+            760164.58
+          ],
+          [
+            "2025-04-30",
+            751830.58
+          ],
+          [
+            "2025-05-30",
+            742409.91
+          ],
+          [
+            "2025-06-30",
+            764247.92
+          ],
+          [
+            "2025-07-31",
+            858805.16
+          ],
+          [
+            "2025-08-29",
+            801152.49
+          ],
+          [
+            "2025-09-30",
+            855777.11
+          ],
+          [
+            "2025-10-31",
+            968664.06
+          ],
+          [
+            "2025-11-28",
+            903344.63
+          ],
+          [
+            "2025-12-31",
+            883335.16
+          ],
+          [
+            "2026-01-30",
+            970516.94
+          ],
+          [
+            "2026-02-27",
+            889030.21
+          ],
+          [
+            "2026-03-31",
+            841485.14
+          ],
+          [
+            "2026-04-30",
+            1076992.77
+          ],
+          [
+            "2026-05-29",
+            1368664.02
+          ],
+          [
+            "2026-06-30",
+            1421187.64
+          ],
+          [
+            "2026-07-31",
+            1180531.29
+          ],
+          [
+            "2026-08-31",
+            1288870.81
+          ],
+          [
+            "2026-09-30",
+            1331139.4
+          ],
+          [
+            "2026-10-30",
+            1135974.71
+          ],
+          [
+            "2026-11-30",
+            955453.94
+          ],
+          [
+            "2026-12-11",
+            953896.54
+          ]
+        ],
+        "instruments_used": [
+          {
+            "symbol": "QQQ3.L",
+            "name": "WisdomTree NASDAQ 100 3x Daily Leveraged",
+            "exchange": "LSE",
+            "currency": "USD",
+            "type": "UCITS ETP/ETF",
+            "trades": 206
+          },
+          {
+            "symbol": "ZGLD.SW",
+            "name": "Swisscanto (CH) Gold ETF (physical, CHF)",
+            "exchange": "Swiss",
+            "currency": "CHF",
+            "type": "UCITS ETP/ETF",
+            "trades": 58
+          },
+          {
+            "symbol": "SHOP",
+            "name": "Shopify Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 47
+          },
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 39
+          },
+          {
+            "symbol": "MELI",
+            "name": "MercadoLibre, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 31
+          },
+          {
+            "symbol": "MU",
+            "name": "Micron Technology, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 30
+          },
+          {
+            "symbol": "AMD",
+            "name": "Advanced Micro Devices, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 29
+          },
+          {
+            "symbol": "ANET",
+            "name": "Arista Networks, Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 27
+          },
+          {
+            "symbol": "LLY",
+            "name": "Eli Lilly and Company",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 20
+          },
+          {
+            "symbol": "LQQ.PA",
+            "name": "Amundi Nasdaq-100 Daily (2x) Leveraged UCITS ETF",
+            "exchange": "Paris",
+            "currency": "EUR",
+            "type": "UCITS ETP/ETF",
+            "trades": 20
+          },
+          {
+            "symbol": "AVGO",
+            "name": "Broadcom Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 18
+          },
+          {
+            "symbol": "TSLA",
+            "name": "Tesla, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 18
+          },
+          {
+            "symbol": "BHC",
+            "name": "Bausch Health Companies Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 17
+          },
+          {
+            "symbol": "LRCX",
+            "name": "Lam Research Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 16
+          },
+          {
+            "symbol": "NFLX",
+            "name": "Netflix, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 16
+          },
+          {
+            "symbol": "QCOM",
+            "name": "QUALCOMM Incorporated",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 16
+          },
+          {
+            "symbol": "GE",
+            "name": "GE Aerospace",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 16
+          },
+          {
+            "symbol": "CFR.SW",
+            "name": "Compagnie Financière Richemont SA",
+            "exchange": "Swiss",
+            "currency": "CHF",
+            "type": "stock",
+            "trades": 16
+          },
+          {
+            "symbol": "NOW",
+            "name": "ServiceNow, Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 15
+          },
+          {
+            "symbol": "ABBV",
+            "name": "AbbVie Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 15
+          },
+          {
+            "symbol": "VRTX",
+            "name": "Vertex Pharmaceuticals Incorporated",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 14
+          },
+          {
+            "symbol": "INTC",
+            "name": "Intel Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 14
+          },
+          {
+            "symbol": "BABA",
+            "name": "Alibaba Group Holding Limited",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 12
+          },
+          {
+            "symbol": "BA",
+            "name": "The Boeing Company",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 12
+          },
+          {
+            "symbol": "META",
+            "name": "Meta Platforms, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "TSM",
+            "name": "Taiwan Semiconductor Manufacturing Company Limited",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "AMAT",
+            "name": "Applied Materials, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "ORCL",
+            "name": "Oracle Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "XOM",
+            "name": "ExxonMobil Holdings Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "GILD",
+            "name": "Gilead Sciences, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 10
+          },
+          {
+            "symbol": "BIDU",
+            "name": "Baidu, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 9
+          },
+          {
+            "symbol": "AMGN",
+            "name": "Amgen Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 9
+          },
+          {
+            "symbol": "PYPL",
+            "name": "PayPal Holdings, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "F",
+            "name": "Ford Motor Company",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "GOOGL",
+            "name": "Alphabet Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "CVX",
+            "name": "Chevron Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "CAT",
+            "name": "Caterpillar Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "UNH",
+            "name": "UnitedHealth Group Incorporated",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "HSBA.L",
+            "name": "HSBC Holdings plc",
+            "exchange": "LSE",
+            "currency": "GBP",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "CRM",
+            "name": "Salesforce, Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "TEVA",
+            "name": "Teva Pharmaceutical Industries Limited",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "RIO.L",
+            "name": "Rio Tinto Group",
+            "exchange": "LSE",
+            "currency": "GBP",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "RMS.PA",
+            "name": "Hermès International Société en commandite par actions",
+            "exchange": "Paris",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "NKE",
+            "name": "NIKE, Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "SIE.DE",
+            "name": "Siemens Aktiengesellschaft",
+            "exchange": "XETRA",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "REGN",
+            "name": "Regeneron Pharmaceuticals, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "NVO",
+            "name": "Novo Nordisk A/S",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "BAYN.DE",
+            "name": "Bayer Aktiengesellschaft",
+            "exchange": "XETRA",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "WMT",
+            "name": "Walmart Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "KLAC",
+            "name": "KLA Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "AAPL",
+            "name": "Apple Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "MSFT",
+            "name": "Microsoft Corporation",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "VOW3.DE",
+            "name": "Volkswagen AG",
+            "exchange": "XETRA",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "MC.PA",
+            "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+            "exchange": "Paris",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "MRK",
+            "name": "Merck & Co., Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "ULVR.L",
+            "name": "Unilever PLC",
+            "exchange": "LSE",
+            "currency": "GBP",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "DIS",
+            "name": "The Walt Disney Company",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "ABBN.SW",
+            "name": "ABB Ltd",
+            "exchange": "Swiss",
+            "currency": "CHF",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "ISRG",
+            "name": "Intuitive Surgical, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "BKNG",
+            "name": "Booking Holdings Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "CVS",
+            "name": "CVS Health Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "ASML.AS",
+            "name": "ASML Holding N.V.",
+            "exchange": "Amsterdam",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "UBSG.SW",
+            "name": "UBS Group AG",
+            "exchange": "Swiss",
+            "currency": "CHF",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "TTE.PA",
+            "name": "TotalEnergies SE",
+            "exchange": "Paris",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "GS",
+            "name": "The Goldman Sachs Group, Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "AMZN",
+            "name": "Amazon.com, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "ADBE",
+            "name": "Adobe Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "PFE",
+            "name": "Pfizer Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "MCD",
+            "name": "McDonald's Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "SAP.DE",
+            "name": "SAP SE",
+            "exchange": "XETRA",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "T",
+            "name": "AT&T Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "INTU",
+            "name": "Intuit Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "SHEL.L",
+            "name": "Shell plc",
+            "exchange": "LSE",
+            "currency": "GBP",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "BP.L",
+            "name": "BP p.l.c.",
+            "exchange": "LSE",
+            "currency": "GBP",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "IBM",
+            "name": "International Business Machines Corporation",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "ALV.DE",
+            "name": "Allianz SE",
+            "exchange": "XETRA",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "VZ",
+            "name": "Verizon Communications Inc.",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "CSCO",
+            "name": "Cisco Systems, Inc.",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "TXN",
+            "name": "Texas Instruments Incorporated",
+            "exchange": "NasdaqGS",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "MA",
+            "name": "Mastercard Incorporated",
+            "exchange": "NYSE",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          }
+        ],
+        "recent_backtest_signals": [
+          {
+            "date": "2026-09-25",
+            "targets": {
+              "QQQ3.L": 0.5,
+              "MSFT": 0.25,
+              "META": 0.25
+            },
+            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: MSFT RS +34%, META RS +32%"
+          },
+          {
+            "date": "2026-10-09",
+            "targets": {
+              "QQQ3.L": 0.5,
+              "MSFT": 0.25,
+              "SHOP": 0.25
+            },
+            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: MSFT RS +34%, SHOP RS +34%"
+          },
+          {
+            "date": "2026-10-23",
+            "targets": {
+              "QQQ3.L": 0.5,
+              "CRM": 0.25,
+              "MSFT": 0.25
+            },
+            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: CRM RS +41%, MSFT RS +32%"
+          },
+          {
+            "date": "2026-11-05",
+            "targets": {
+              "CRM": 0.25,
+              "MSFT": 0.25
+            },
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: CRM RS +41%, MSFT RS +32%"
+          },
+          {
+            "date": "2026-11-06",
+            "targets": {
+              "GILD": 0.25,
+              "ABBV": 0.25
+            },
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: GILD RS +31%, ABBV RS +23%"
+          },
+          {
+            "date": "2026-11-11",
+            "targets": {
+              "QQQ3.L": 0.5,
+              "GILD": 0.25,
+              "ABBV": 0.25
+            },
+            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: GILD RS +31%, ABBV RS +23%"
+          },
+          {
+            "date": "2026-11-16",
+            "targets": {
+              "GILD": 0.25,
+              "ABBV": 0.25
+            },
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: GILD RS +31%, ABBV RS +23%"
+          },
+          {
+            "date": "2026-11-19",
+            "targets": {},
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve: ^GSPC below 200d band -> defensive: CHF cash (gold below 200d SMA)"
+          },
+          {
+            "date": "2026-11-20",
+            "targets": {},
+            "reason": "bi-weekly drift check; core defensive: CHF cash (gold below 200d SMA); sleeve: ^GSPC below 200d band -> defensive: CHF cash (gold below 200d SMA)"
+          },
+          {
+            "date": "2026-12-01",
+            "targets": {
+              "BHC": 0.25,
+              "DIS": 0.25
+            },
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: BHC RS +33%, DIS RS +27%"
+          },
+          {
+            "date": "2026-12-07",
+            "targets": {
+              "BHC": 0.25,
+              "REGN": 0.25
+            },
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: BHC RS +50%, REGN RS +36%"
+          },
+          {
+            "date": "2026-12-10",
+            "targets": {},
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve: ^GSPC below 200d band -> defensive: CHF cash (gold below 200d SMA)"
+          }
+        ],
+        "live": {
+          "status": "cash - awaiting first open-hours run",
+          "cash_chf": 136690.3,
+          "nav_chf": 136690.3,
+          "positions": {},
+          "nav_history": [
+            {
+              "date": "2026-12-11",
+              "nav_chf": 136690.3,
+              "note": "baseline (cash)"
+            }
+          ],
+          "trades": [],
+          "return_since_start_pct": null,
+          "last_rebalance": null
+        },
+        "next_signal": {
+          "signal_date": "2026-12-11",
+          "execute_on": "2026-12-14",
+          "targets": {},
+          "cash_weight": 1,
+          "rebalance_due": false,
+          "last_signal_change": "2026-12-10",
+          "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve: ^GSPC below 200d band -> defensive: CHF cash (gold below 200d SMA)",
+          "regime": {
+            "ndx_bull": false,
+            "spx_bull": false
+          },
+          "instruments": {}
+        },
+        "simulated": true
+      }
+    }
+  }
+}

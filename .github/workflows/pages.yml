@@ -33,7 +33,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Test and build the web desk
+      - name: Test the Vite desk
         working-directory: web
         run: npm ci && npm test && npm run build
 
@@ -41,13 +41,19 @@ jobs:
         working-directory: engine
         run: pip install -r requirements.txt && python -m pytest -q
 
+      - name: Assemble the static dashboard
+        run: |
+          mkdir -p _site
+          cp index.html favicon.svg .nojekyll _site/
+          cp -R css js data vendor _site/
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: web/dist
+          path: _site
 
   deploy:
     needs: build
