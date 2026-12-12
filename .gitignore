@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.local
+.coverage
+htmlcov/
+simulation-state.json

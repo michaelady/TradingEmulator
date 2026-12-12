@@ -1,0 +1,9 @@
+Symbol,Current Price,Date,Time,Change,Open,High,Low,Volume,Trade Date,Purchase Price,Quantity,Commission,High Limit,Low Limit,Comment,Transaction Type
+MSFT,420,20261201,16:00,1,410,425,408,1000000,20240115,380,40,2,,,Synthetic example,BUY
+NVDA,130,20261201,16:00,2,120,132,118,2000000,20240601,90,20,1,,,Synthetic example,BUY
+NVDA,,,,,,,,,20250301,110,10,1,,,Synthetic example add,BUY
+AAPL,190,20261201,16:00,0.5,188,191,187,900000,20240201,175,30,,,,Synthetic example,BUY
+VWCE.DE,120,20261201,16:00,0.2,119,121,118,50000,20240315,110,15,3,,,Synthetic example,BUY
+SPY,520,20261201,16:00,1,515,522,512,3000000,20240501,450,10,0,,,Synthetic example,BUY
+NESN.SW,90,20261201,16:00,-0.2,91,92,89,80000,20230110,92,20,5,,,Synthetic unvested RSU,BUY
+MSFT,,,,,,,,,20250901,400,10,1,,,Synthetic example trim,SELL
