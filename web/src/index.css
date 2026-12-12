@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #eef2f5;
+  --panel: #ffffff;
+  --ink: #14202b;
+  --muted: #5c6c7b;
+  --line: #d5dee7;
+  --accent: #8a6116;
+  --accent-ink: #fffaf0;
+  --up: #0c7a4b;
+  --down: #b42318;
+  --shadow: 0 10px 30px rgba(20, 32, 43, 0.06);
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #0c1014;
+  --panel: #141a21;
+  --ink: #e7eef5;
+  --muted: #93a1b0;
+  --line: #2a3544;
+  --accent: #e3b341;
+  --accent-ink: #1a1406;
+  --up: #3ddc97;
+  --down: #ff6b6b;
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 320px at 0% -10%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 55%),
+    var(--bg);
+  color: var(--ink);
+  font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  opacity: 0.4;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
