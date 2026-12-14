@@ -212,7 +212,8 @@ function renderHeader() {
   const data = state.data;
   state.tz = data.timezone || "Europe/Zurich";
   const updated = document.getElementById("updated");
-  updated.textContent = `Updated ${formatTimestamp(data.generated_at, state.tz)} · prices as of ${formatDate(data.as_of)}`;
+  updated.textContent = `Last updated ${formatTimestamp(data.generated_at, state.tz)} · as of ${formatDate(data.as_of)}`;
+  updated.classList.add("last-updated");
   const fx = data.fx_rates_to_chf || {};
   const usd = num(fx.USD?.rate);
   const eur = num(fx.EUR?.rate);
@@ -235,11 +236,14 @@ function renderHeader() {
 
 function renderMoney() {
   const totals = state.data.totals || {};
+  const navNote = totals.tradable_nav_chf == null
+    ? "Holdings, cash, and locked RSUs"
+    : `Includes cash · tradable NAV CHF ${formatNumber(totals.tradable_nav_chf, 2)}`;
   replace(document.getElementById("kpi-money"), [
     kpiMoney("Simulated tradable", totals.tradable_chf, "Vested holdings the simulator can paper-trade"),
-    kpiMoney("Locked RSUs", totals.locked_chf, "Unvested SMTC · not tradable"),
-    kpiMoney("Total simulated", totals.total_nav_chf, "Tradable plus locked RSUs"),
     kpiMoney("Cash", totals.cash_chf, "Simulated cash across books"),
+    kpiMoney("Locked RSUs", totals.locked_chf, "Unvested SMTC · not tradable"),
+    kpiMoney("Total simulated", totals.total_nav_chf, navNote),
   ]);
 }
 
@@ -776,6 +780,7 @@ function pick(obj, keys) {
 function normalizeTrade(raw) {
   const side = String(pick(raw, ["side", "action", "direction"]) || "").toLowerCase();
   return {
+    id: pick(raw, ["id", "trade_id"]) || "",
     timestamp: pick(raw, ["timestamp", "time", "ts", "filled_at", "datetime", "date"]),
     book: pick(raw, ["book", "book_name"]) || "—",
     symbol: pick(raw, ["symbol", "ticker"]) || "—",
@@ -783,25 +788,36 @@ function normalizeTrade(raw) {
     quantity: num(pick(raw, ["quantity", "qty", "shares", "size"])),
     fill_price: num(pick(raw, ["fill_price", "price", "fill"])),
     currency: pick(raw, ["currency", "ccy"]) || "—",
-    fx_rate: num(pick(raw, ["fx_rate", "fx", "fx_to_chf"])),
+    fx_rate: num(pick(raw, ["fx_rate_to_chf", "fx_rate", "fx", "fx_to_chf"])),
+    gross_chf: num(pick(raw, ["gross_chf", "gross"])),
     fees_chf: num(pick(raw, ["fees_chf", "fees", "commission_chf", "fee_chf"])),
+    net_chf: num(pick(raw, ["net_cash_chf", "net_chf", "net"])),
+    realized_pnl_chf: num(pick(raw, ["realized_pnl_chf", "realized_pnl", "pnl_chf"])),
     slippage_bps: num(pick(raw, ["slippage_bps", "slippage"])),
+    strategy: pick(raw, ["strategy", "strategy_id"]) || "",
     rationale: pick(raw, ["rationale", "reason", "note", "comment"]) || "",
   };
 }
 
+function tradeTime(trade) {
+  const parsed = Date.parse(trade?.timestamp || "");
+  return Number.isNaN(parsed) ? 0 : parsed;
+}
+
 function filteredTrades() {
   const book = document.getElementById("trade-book").value;
+  const strategy = document.getElementById("trade-strategy").value;
   const symbol = document.getElementById("trade-symbol").value;
   const side = document.getElementById("trade-side").value;
   const query = document.getElementById("trade-search").value.trim().toLowerCase();
   return state.trades.filter((trade) => {
     if (book !== "all" && trade.book !== book) return false;
+    if (strategy !== "all" && (trade.strategy || "") !== strategy) return false;
     if (symbol !== "all" && trade.symbol !== symbol) return false;
     if (side !== "all" && trade.side !== side) return false;
     if (!query) return true;
-    return [trade.timestamp, trade.book, trade.symbol, trade.side, trade.rationale].join(" ").toLowerCase().includes(query);
-  });
+    return [trade.id, trade.timestamp, trade.book, trade.symbol, trade.side, trade.strategy, trade.rationale].join(" ").toLowerCase().includes(query);
+  }).sort((a, b) => tradeTime(b) - tradeTime(a) || String(b.id || "").localeCompare(String(a.id || "")));
 }
 
 function renderTrades() {
@@ -816,17 +832,24 @@ function renderTrades() {
     } else {
       side.textContent = trade.side || "—";
     }
+    const whenCell = el("td", { class: "left" }, [
+      el("div", { class: "num", text: when === "Invalid Date" ? String(trade.timestamp || "—") : when }),
+      trade.id ? el("div", { class: "subnum", text: trade.id }) : null,
+    ]);
+    const priceText = trade.fill_price == null ? "—" : `${formatNumber(trade.fill_price, 4)} ${trade.currency && trade.currency !== "—" ? trade.currency : ""}`.trim();
     body.append(el("tr", {}, [
-      el("td", { class: "left num", text: when === "Invalid Date" ? String(trade.timestamp) : when }),
+      whenCell,
       el("td", { class: "left", text: trade.book }),
       el("td", { class: "left", text: trade.symbol }),
       side,
       el("td", { class: "num", text: formatShares(trade.quantity) }),
-      el("td", { class: "num", text: formatPrice(trade.fill_price) }),
-      el("td", { text: trade.currency }),
-      el("td", { class: "num", text: trade.fx_rate == null ? "—" : formatNumber(trade.fx_rate, 4) }),
+      el("td", { class: "num", text: priceText }),
+      el("td", { class: "num", text: trade.fx_rate == null ? "—" : formatNumber(trade.fx_rate, 6) }),
+      el("td", { class: "num", text: formatNumber(trade.gross_chf, 2) }),
       el("td", { class: "num", text: formatNumber(trade.fees_chf, 2) }),
-      el("td", { class: "num", text: trade.slippage_bps == null ? "—" : formatNumber(trade.slippage_bps, 1) }),
+      el("td", { class: "num", text: formatNumber(trade.net_chf, 2) }),
+      el("td", { class: `num ${toneClass(trade.realized_pnl_chf)}`, text: formatSigned(trade.realized_pnl_chf, 2) }),
+      el("td", { class: "left", text: trade.strategy || "—" }),
       el("td", { class: "left wrap", text: trade.rationale || "—" }),
     ]));
   }
@@ -842,9 +865,11 @@ function renderTrades() {
 function fillTradeFilters() {
   const books = new Set(bookNames(state.data));
   const symbols = new Set();
+  const strategies = new Set();
   for (const trade of state.trades) {
     if (trade.book && trade.book !== "—") books.add(trade.book);
     if (trade.symbol && trade.symbol !== "—") symbols.add(trade.symbol);
+    if (trade.strategy) strategies.add(trade.strategy);
   }
   const fill = (id, values, allLabel) => {
     const select = document.getElementById(id);
@@ -855,13 +880,14 @@ function fillTradeFilters() {
     if ([...select.options].some((option) => option.value === current)) select.value = current;
   };
   fill("trade-book", [...books], "All books");
+  fill("trade-strategy", [...strategies].sort(), "All strategies");
   fill("trade-symbol", [...symbols].sort(), "All symbols");
 }
 
 function exportTrades(kind) {
   const rows = filteredTrades();
   if (kind === "csv") {
-    const header = ["timestamp", "book", "symbol", "side", "quantity", "fill_price", "currency", "fx_rate", "fees_chf", "slippage_bps", "rationale"];
+    const header = ["id", "timestamp", "book", "symbol", "side", "quantity", "fill_price", "currency", "fx_rate", "gross_chf", "fees_chf", "net_chf", "realized_pnl_chf", "strategy", "rationale"];
     const lines = [header.join(",")];
     for (const trade of rows) {
       lines.push(header.map((key) => csvCell(trade[key] ?? "")).join(","));
@@ -1239,7 +1265,7 @@ function bind() {
     state.allocSig = "";
     refreshAllocCharts();
   });
-  for (const id of ["trade-book", "trade-symbol", "trade-side"]) {
+  for (const id of ["trade-book", "trade-strategy", "trade-symbol", "trade-side"]) {
     document.getElementById(id).addEventListener("change", renderTrades);
   }
   document.getElementById("trade-search").addEventListener("input", renderTrades);

@@ -3,8 +3,8 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-12T21:35:52+01:00",
-  "as_of": "2026-12-11",
+  "generated_at": "2026-12-14T16:15:35+01:00",
+  "as_of": "2026-12-14",
   "inception_date": "2026-12-11",
   "source": {
     "primary": "/workspace/invest/yahoo-portfolio-2026-10-27-0806.json",
@@ -27,48 +27,48 @@
     "currency": "CHF",
     "by_book": {
       "Degiro": {
-        "tradable_chf": 30260.95,
+        "tradable_chf": 30854.97,
         "locked_chf": 0,
         "cash_chf": 0.0,
-        "total_chf": 30260.95
+        "total_chf": 30854.97
       },
       "ETFs": {
-        "tradable_chf": 16995.15,
+        "tradable_chf": 17027.85,
         "locked_chf": 0,
         "cash_chf": 0.0,
-        "total_chf": 16995.15
+        "total_chf": 17027.85
       },
       "Semtech": {
-        "tradable_chf": 76617.48,
-        "locked_chf": 101675.9,
-        "cash_chf": 0.0,
-        "total_chf": 178293.38
+        "tradable_chf": 62543.9,
+        "locked_chf": 108537.72,
+        "cash_chf": 19134.26,
+        "total_chf": 190215.88
       },
       "True Wealth 3a": {
-        "tradable_chf": 12816.72,
+        "tradable_chf": 12813.36,
         "locked_chf": 0,
         "cash_chf": 0.0,
-        "total_chf": 12816.72
+        "total_chf": 12813.36
       }
     },
-    "tradable_chf": 136690.3,
-    "locked_chf": 101675.9,
-    "cash_chf": 0.0,
-    "tradable_nav_chf": 136690.3,
-    "total_nav_chf": 238366.2
+    "tradable_chf": 123240.08,
+    "locked_chf": 108537.72,
+    "cash_chf": 19134.26,
+    "tradable_nav_chf": 142374.34,
+    "total_nav_chf": 250912.06
   },
   "fx_rates_to_chf": {
     "USD": {
-      "rate": 0.8650500178337097,
-      "date": "2026-12-11"
+      "rate": 0.8664299845695496,
+      "date": "2026-12-14"
     },
     "EUR": {
-      "rate": 0.9309499859809875,
-      "date": "2026-12-11"
+      "rate": 0.9312099814414978,
+      "date": "2026-12-14"
     },
     "CHF": {
       "rate": 1.0,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     }
   },
   "positions": [
@@ -84,16 +84,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 420.2799987792969,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 7634.83,
+      "last_price": 433.8800048828125,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 7894.46,
       "cost_basis_chf": 2924.85,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 4709.98,
-      "unrealized_pct": 161.03,
-      "weight_of_tradable_pct": 5.59,
-      "weight_of_total_pct": 3.2,
+      "unrealized_chf": 4969.61,
+      "unrealized_pct": 169.91,
+      "weight_of_tradable_pct": 5.54,
+      "weight_of_total_pct": 3.15,
       "simulated": true
     },
     {
@@ -108,16 +108,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 55.84000015258789,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 7680.4,
+      "last_price": 56.22010040283203,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 7745.01,
       "cost_basis_chf": 8409.13,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -728.73,
-      "unrealized_pct": -8.67,
-      "weight_of_tradable_pct": 5.62,
-      "weight_of_total_pct": 3.22,
+      "unrealized_chf": -664.12,
+      "unrealized_pct": -7.9,
+      "weight_of_tradable_pct": 5.44,
+      "weight_of_total_pct": 3.09,
       "simulated": true
     },
     {
@@ -132,16 +132,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 144.75999450683594,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 8139.6,
+      "last_price": 146.9499969482422,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 8275.92,
       "cost_basis_chf": 8091.83,
       "cost_basis_method": "estimated_prior_plus_adds",
-      "unrealized_chf": 47.77,
-      "unrealized_pct": 0.59,
-      "weight_of_tradable_pct": 5.95,
-      "weight_of_total_pct": 3.41,
+      "unrealized_chf": 184.09,
+      "unrealized_pct": 2.28,
+      "weight_of_tradable_pct": 5.81,
+      "weight_of_total_pct": 3.3,
       "simulated": true
     },
     {
@@ -156,16 +156,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 439.9100036621094,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 3424.9,
+      "last_price": 438.6499938964844,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 3420.54,
       "cost_basis_chf": 2744.08,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 680.82,
-      "unrealized_pct": 24.81,
-      "weight_of_tradable_pct": 2.51,
-      "weight_of_total_pct": 1.44,
+      "unrealized_chf": 676.46,
+      "unrealized_pct": 24.65,
+      "weight_of_tradable_pct": 2.4,
+      "weight_of_total_pct": 1.36,
       "simulated": true
     },
     {
@@ -180,16 +180,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 104.19999694824219,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 1622.49,
+      "last_price": 111.05500030517578,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 1731.98,
       "cost_basis_chf": 2009.91,
       "cost_basis_method": "estimated_prior_plus_adds",
-      "unrealized_chf": -387.42,
-      "unrealized_pct": -19.28,
-      "weight_of_tradable_pct": 1.19,
-      "weight_of_total_pct": 0.68,
+      "unrealized_chf": -277.93,
+      "unrealized_pct": -13.83,
+      "weight_of_tradable_pct": 1.22,
+      "weight_of_total_pct": 0.69,
       "simulated": true
     },
     {
@@ -204,14 +204,14 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 148.86000061035156,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 515.09,
+      "last_price": 156.66000366210938,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 542.94,
       "cost_basis_chf": 922.16,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -407.07,
-      "unrealized_pct": -44.14,
+      "unrealized_chf": -379.22,
+      "unrealized_pct": -41.12,
       "weight_of_tradable_pct": 0.38,
       "weight_of_total_pct": 0.22,
       "simulated": true
@@ -228,15 +228,15 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 21.579999923706055,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 186.68,
+      "last_price": 21.940000534057617,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 190.09,
       "cost_basis_chf": 374.5,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -187.82,
-      "unrealized_pct": -50.15,
-      "weight_of_tradable_pct": 0.14,
+      "unrealized_chf": -184.41,
+      "unrealized_pct": -49.24,
+      "weight_of_tradable_pct": 0.13,
       "weight_of_total_pct": 0.08,
       "simulated": true
     },
@@ -252,16 +252,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 149.44000244140625,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.9309499859809875,
-      "market_value_chf": 695.61,
+      "last_price": 151.5,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.9312099814414978,
+      "market_value_chf": 705.39,
       "cost_basis_chf": 474.26,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 221.35,
-      "unrealized_pct": 46.67,
-      "weight_of_tradable_pct": 0.51,
-      "weight_of_total_pct": 0.29,
+      "unrealized_chf": 231.13,
+      "unrealized_pct": 48.73,
+      "weight_of_tradable_pct": 0.5,
+      "weight_of_total_pct": 0.28,
       "simulated": true
     },
     {
@@ -276,14 +276,14 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 1.6299999952316284,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 28.2,
+      "last_price": 1.6100000143051147,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 27.9,
       "cost_basis_chf": 46.68,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -18.48,
-      "unrealized_pct": -39.59,
+      "unrealized_chf": -18.78,
+      "unrealized_pct": -40.23,
       "weight_of_tradable_pct": 0.02,
       "weight_of_total_pct": 0.01,
       "simulated": true
@@ -300,16 +300,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 1.159999966621399,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 333.15,
+      "last_price": 1.1150000095367432,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 320.74,
       "cost_basis_chf": 667.7,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -334.55,
-      "unrealized_pct": -50.1,
-      "weight_of_tradable_pct": 0.24,
-      "weight_of_total_pct": 0.14,
+      "unrealized_chf": -346.96,
+      "unrealized_pct": -51.96,
+      "weight_of_tradable_pct": 0.23,
+      "weight_of_total_pct": 0.13,
       "simulated": true
     },
     {
@@ -324,16 +324,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 165.0,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.9309499859809875,
-      "market_value_chf": 9523.62,
+      "last_price": 165.05999755859375,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.9312099814414978,
+      "market_value_chf": 9529.74,
       "cost_basis_chf": 9058.69,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 464.93,
-      "unrealized_pct": 5.13,
-      "weight_of_tradable_pct": 6.97,
-      "weight_of_total_pct": 4.0,
+      "unrealized_chf": 471.05,
+      "unrealized_pct": 5.2,
+      "weight_of_tradable_pct": 6.69,
+      "weight_of_total_pct": 3.8,
       "simulated": true
     },
     {
@@ -348,16 +348,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 15.258000373840332,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.9309499859809875,
-      "market_value_chf": 7471.53,
+      "last_price": 15.307999610900879,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.9312099814414978,
+      "market_value_chf": 7498.11,
       "cost_basis_chf": 6518.18,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 953.35,
-      "unrealized_pct": 14.63,
-      "weight_of_tradable_pct": 5.47,
-      "weight_of_total_pct": 3.13,
+      "unrealized_chf": 979.93,
+      "unrealized_pct": 15.03,
+      "weight_of_tradable_pct": 5.27,
+      "weight_of_total_pct": 2.99,
       "simulated": true
     },
     {
@@ -368,20 +368,20 @@
       "currency": "USD",
       "sector": "Semiconductors",
       "asset_class": "Equity",
-      "shares": 850.0,
+      "shares": 650.0,
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 104.19999694824219,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 76617.48,
-      "cost_basis_chf": 65189.7,
+      "last_price": 111.05500030517578,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 62543.9,
+      "cost_basis_chf": 49850.9471,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 11427.78,
-      "unrealized_pct": 17.53,
-      "weight_of_tradable_pct": 56.05,
-      "weight_of_total_pct": 32.14,
+      "unrealized_chf": 12692.95,
+      "unrealized_pct": 25.46,
+      "weight_of_tradable_pct": 43.93,
+      "weight_of_total_pct": 24.93,
       "simulated": true
     },
     {
@@ -396,16 +396,16 @@
       "locked": true,
       "tradable": false,
       "lot_type": "unvested_rsu",
-      "last_price": 104.19999694824219,
-      "last_price_date": "2026-12-11",
-      "fx_to_chf": 0.8650500178337097,
-      "market_value_chf": 101675.9,
+      "last_price": 111.05500030517578,
+      "last_price_date": "2026-12-14",
+      "fx_to_chf": 0.8664299845695496,
+      "market_value_chf": 108537.72,
       "cost_basis_chf": 168994.69,
       "cost_basis_method": "yahoo_book_level",
-      "unrealized_chf": -67318.79,
-      "unrealized_pct": -39.83,
+      "unrealized_chf": -60456.97,
+      "unrealized_pct": -35.77,
       "weight_of_tradable_pct": null,
-      "weight_of_total_pct": 42.66,
+      "weight_of_total_pct": 43.26,
       "simulated": true
     },
     {
@@ -420,16 +420,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 152.5800018310547,
-      "last_price_date": "2026-12-11",
+      "last_price": 152.5399932861328,
+      "last_price_date": "2026-12-14",
       "fx_to_chf": 1.0,
-      "market_value_chf": 12816.72,
+      "market_value_chf": 12813.36,
       "cost_basis_chf": 13244.86,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -428.14,
-      "unrealized_pct": -3.23,
-      "weight_of_tradable_pct": 9.38,
-      "weight_of_total_pct": 5.38,
+      "unrealized_chf": -431.5,
+      "unrealized_pct": -3.26,
+      "weight_of_tradable_pct": 9.0,
+      "weight_of_total_pct": 5.11,
       "simulated": true
     }
   ],
@@ -442,7 +442,7 @@
       "fx_to_chf": 0.8650500178337097,
       "level_chf": 6112.5904,
       "note": "price index (no dividends)",
-      "latest_level_chf": 6112.5904
+      "latest_level_chf": 6154.325
     },
     "global_equities": {
       "ticker": "VWCE.DE",
@@ -452,7 +452,7 @@
       "fx_to_chf": 0.9309499859809875,
       "level_chf": 153.6067,
       "note": "accumulating ETF (dividends reinvested); EUR->CHF",
-      "latest_level_chf": 153.6067
+      "latest_level_chf": 153.7121
     },
     "nasdaq100": {
       "ticker": "^NDX",
@@ -462,7 +462,7 @@
       "fx_to_chf": 0.8650500178337097,
       "level_chf": 22761.931,
       "note": "price index (no dividends)",
-      "latest_level_chf": 22761.931
+      "latest_level_chf": 23017.0043
     },
     "smi": {
       "ticker": "^SSMI",
@@ -472,7 +472,7 @@
       "fx_to_chf": 1.0,
       "level_chf": 14868.7803,
       "note": "price index (no dividends)",
-      "latest_level_chf": 14868.7803
+      "latest_level_chf": 14857.4902
     }
   },
   "equity_curve": [
@@ -486,99 +486,149 @@
       "global_equities": 136690.3,
       "nasdaq100": 136690.3,
       "smi": 136690.3
+    },
+    {
+      "date": "2026-12-14",
+      "strategy_tradable_chf": 142373.0,
+      "strategy_total_chf": 250913.22,
+      "locked_chf": 108540.23,
+      "buy_and_hold_chf": 142483.45,
+      "sp500": 137623.57,
+      "global_equities": 136784.07,
+      "nasdaq100": 138222.07,
+      "smi": 136586.51
     }
   ],
   "metrics": {
     "simulated": true,
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "strategy_tradable": {
-      "observations": 1,
+      "observations": 2,
       "start": "2026-12-11",
-      "end": "2026-12-11",
+      "end": "2026-12-14",
       "simulated": true,
-      "status": "insufficient_data",
-      "total_return_pct": 0.0
+      "total_return_pct": 4.157,
+      "calendar_days": 3,
+      "cagr_pct": null,
+      "volatility_ann_pct": null,
+      "sharpe": null,
+      "max_drawdown_pct": 0.0,
+      "positive_day_rate_pct": 100.0,
+      "round_trip_sells": 1,
+      "win_rate_pct": 100.0
     },
     "strategy_total_incl_locked": {
-      "observations": 1,
+      "observations": 2,
       "start": "2026-12-11",
-      "end": "2026-12-11",
+      "end": "2026-12-14",
       "simulated": true,
-      "status": "insufficient_data",
-      "total_return_pct": 0.0
+      "total_return_pct": 5.264,
+      "calendar_days": 3,
+      "cagr_pct": null,
+      "volatility_ann_pct": null,
+      "sharpe": null,
+      "max_drawdown_pct": 0.0,
+      "positive_day_rate_pct": 100.0,
+      "round_trip_sells": 1,
+      "win_rate_pct": 100.0
     },
     "buy_and_hold_tradable": {
-      "observations": 1,
+      "observations": 2,
       "start": "2026-12-11",
-      "end": "2026-12-11",
+      "end": "2026-12-14",
       "simulated": true,
-      "status": "insufficient_data",
-      "total_return_pct": 0.0
+      "total_return_pct": 4.238,
+      "calendar_days": 3,
+      "cagr_pct": null,
+      "volatility_ann_pct": null,
+      "sharpe": null,
+      "max_drawdown_pct": 0.0,
+      "positive_day_rate_pct": 100.0
     },
     "benchmarks": {
       "sp500": {
-        "observations": 1,
+        "observations": 2,
         "start": "2026-12-11",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "status": "insufficient_data",
-        "total_return_pct": 0.0
+        "total_return_pct": 0.683,
+        "calendar_days": 3,
+        "cagr_pct": null,
+        "volatility_ann_pct": null,
+        "sharpe": null,
+        "max_drawdown_pct": 0.0,
+        "positive_day_rate_pct": 100.0
       },
       "global_equities": {
-        "observations": 1,
+        "observations": 2,
         "start": "2026-12-11",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "status": "insufficient_data",
-        "total_return_pct": 0.0
+        "total_return_pct": 0.069,
+        "calendar_days": 3,
+        "cagr_pct": null,
+        "volatility_ann_pct": null,
+        "sharpe": null,
+        "max_drawdown_pct": 0.0,
+        "positive_day_rate_pct": 100.0
       },
       "nasdaq100": {
-        "observations": 1,
+        "observations": 2,
         "start": "2026-12-11",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "status": "insufficient_data",
-        "total_return_pct": 0.0
+        "total_return_pct": 1.121,
+        "calendar_days": 3,
+        "cagr_pct": null,
+        "volatility_ann_pct": null,
+        "sharpe": null,
+        "max_drawdown_pct": 0.0,
+        "positive_day_rate_pct": 100.0
       },
       "smi": {
-        "observations": 1,
+        "observations": 2,
         "start": "2026-12-11",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "status": "insufficient_data",
-        "total_return_pct": 0.0
+        "total_return_pct": -0.076,
+        "calendar_days": 3,
+        "cagr_pct": null,
+        "volatility_ann_pct": null,
+        "sharpe": null,
+        "max_drawdown_pct": -0.076,
+        "positive_day_rate_pct": 0.0
       }
     },
     "alpha_vs": {
       "buy_and_hold": {
-        "excess_total_return_pct": null,
+        "excess_total_return_pct": -0.081,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 0
+        "observations": 1
       },
       "sp500": {
-        "excess_total_return_pct": null,
+        "excess_total_return_pct": 3.475,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 0
+        "observations": 1
       },
       "global_equities": {
-        "excess_total_return_pct": null,
+        "excess_total_return_pct": 4.089,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 0
+        "observations": 1
       },
       "nasdaq100": {
-        "excess_total_return_pct": null,
+        "excess_total_return_pct": 3.037,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 0
+        "observations": 1
       },
       "smi": {
-        "excess_total_return_pct": null,
+        "excess_total_return_pct": 4.233,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 0
+        "observations": 1
       }
     }
   },
@@ -587,7 +637,7 @@
     "kind": "pro_forma_static_holdings",
     "note": "Starting portfolio (share counts as of the Oct-2026 snapshot) held constant over the past year. Context for risk/return only; NOT simulated trading results.",
     "start": "2026-06-12",
-    "end": "2026-12-11",
+    "end": "2026-12-14",
     "dates": [
       "2026-06-12",
       "2026-06-15",
@@ -719,7 +769,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14"
     ],
     "tradable_chf": [
       181736.13,
@@ -852,7 +903,8 @@
       132117.7,
       136375.53,
       131268.63,
-      136690.28
+      136690.28,
+      142483.45
     ],
     "total_chf": [
       331244.4,
@@ -985,7 +1037,8 @@
       228232.81,
       236820.58,
       226936.44,
-      238366.18
+      238366.18,
+      251023.68
     ],
     "benchmarks_chf": {
       "sp500": [
@@ -1119,7 +1172,8 @@
         190259.98,
         191060.61,
         184972.92,
-        188017.37
+        188017.37,
+        189301.08
       ],
       "global_equities": [
         181736.13,
@@ -1252,7 +1306,8 @@
         186996.2,
         188944.57,
         186645.07,
-        186707.4
+        186707.4,
+        186835.47
       ],
       "nasdaq100": [
         181736.13,
@@ -1385,7 +1440,8 @@
         175473.64,
         177251.15,
         171012.1,
-        175564.65
+        175564.65,
+        177532.05
       ],
       "smi": [
         181736.13,
@@ -1518,118 +1574,151 @@
         200581.49,
         200577.51,
         197780.54,
-        197125.09
+        197125.09,
+        196975.41
       ]
     },
     "metrics": {
       "starting_portfolio_tradable": {
-        "observations": 131,
+        "observations": 132,
         "start": "2026-06-12",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "total_return_pct": -24.786,
-        "calendar_days": 182,
-        "cagr_pct": -43.54,
-        "volatility_ann_pct": 73.992,
-        "sharpe": -0.375,
+        "total_return_pct": -21.599,
+        "calendar_days": 185,
+        "cagr_pct": -38.147,
+        "volatility_ann_pct": 73.953,
+        "sharpe": -0.262,
         "max_drawdown_pct": -44.65,
-        "positive_day_rate_pct": 51.5
+        "positive_day_rate_pct": 51.9
       },
       "starting_portfolio_total": {
-        "observations": 131,
+        "observations": 132,
         "start": "2026-06-12",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "total_return_pct": -28.039,
-        "calendar_days": 182,
-        "cagr_pct": -48.333,
-        "volatility_ann_pct": 87.745,
-        "sharpe": -0.286,
+        "total_return_pct": -24.218,
+        "calendar_days": 185,
+        "cagr_pct": -42.161,
+        "volatility_ann_pct": 87.728,
+        "sharpe": -0.167,
         "max_drawdown_pct": -49.766,
-        "positive_day_rate_pct": 52.3
+        "positive_day_rate_pct": 52.7
       },
       "sp500": {
-        "observations": 131,
+        "observations": 132,
         "start": "2026-06-12",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "total_return_pct": 3.456,
-        "calendar_days": 182,
-        "cagr_pct": 7.057,
-        "volatility_ann_pct": 17.479,
-        "sharpe": 0.464,
+        "total_return_pct": 4.163,
+        "calendar_days": 185,
+        "cagr_pct": 8.385,
+        "volatility_ann_pct": 17.435,
+        "sharpe": 0.537,
         "max_drawdown_pct": -10.425,
-        "positive_day_rate_pct": 53.1
+        "positive_day_rate_pct": 53.4
       },
       "global_equities": {
-        "observations": 131,
+        "observations": 132,
         "start": "2026-06-12",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "total_return_pct": 2.735,
-        "calendar_days": 182,
-        "cagr_pct": 5.565,
-        "volatility_ann_pct": 15.403,
-        "sharpe": 0.416,
+        "total_return_pct": 2.806,
+        "calendar_days": 185,
+        "cagr_pct": 5.615,
+        "volatility_ann_pct": 15.343,
+        "sharpe": 0.423,
         "max_drawdown_pct": -10.539,
-        "positive_day_rate_pct": 56.2
+        "positive_day_rate_pct": 56.5
       },
       "nasdaq100": {
-        "observations": 131,
+        "observations": 132,
         "start": "2026-06-12",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "total_return_pct": -3.396,
-        "calendar_days": 182,
-        "cagr_pct": -6.699,
-        "volatility_ann_pct": 27.647,
-        "sharpe": -0.104,
+        "total_return_pct": -2.313,
+        "calendar_days": 185,
+        "cagr_pct": -4.516,
+        "volatility_ann_pct": 27.585,
+        "sharpe": -0.026,
         "max_drawdown_pct": -18.694,
-        "positive_day_rate_pct": 49.2
+        "positive_day_rate_pct": 49.6
       },
       "smi": {
-        "observations": 131,
+        "observations": 132,
         "start": "2026-06-12",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "simulated": true,
-        "total_return_pct": 8.468,
-        "calendar_days": 182,
-        "cagr_pct": 17.718,
-        "volatility_ann_pct": 11.234,
-        "sharpe": 1.459,
+        "total_return_pct": 8.385,
+        "calendar_days": 185,
+        "cagr_pct": 17.231,
+        "volatility_ann_pct": 11.192,
+        "sharpe": 1.44,
         "max_drawdown_pct": -6.908,
-        "positive_day_rate_pct": 55.4
+        "positive_day_rate_pct": 55.0
       }
     },
     "alpha_vs": {
       "sp500": {
-        "excess_total_return_pct": -28.243,
-        "alpha_ann_pct": -49.48,
-        "beta": 2.684,
-        "observations": 130
+        "excess_total_return_pct": -25.761,
+        "alpha_ann_pct": -44.575,
+        "beta": 2.694,
+        "observations": 131
       },
       "global_equities": {
-        "excess_total_return_pct": -27.522,
-        "alpha_ann_pct": -44.541,
-        "beta": 2.624,
-        "observations": 130
+        "excess_total_return_pct": -24.405,
+        "alpha_ann_pct": -36.404,
+        "beta": 2.625,
+        "observations": 131
       },
       "nasdaq100": {
-        "excess_total_return_pct": -21.391,
-        "alpha_ann_pct": -21.675,
-        "beta": 2.092,
-        "observations": 130
+        "excess_total_return_pct": -19.285,
+        "alpha_ann_pct": -17.863,
+        "beta": 2.098,
+        "observations": 131
       },
       "smi": {
-        "excess_total_return_pct": -33.254,
-        "alpha_ann_pct": -11.074,
-        "beta": -1.016,
-        "observations": 130
+        "excess_total_return_pct": -29.984,
+        "alpha_ann_pct": -2.838,
+        "beta": -1.025,
+        "observations": 131
       }
     }
   },
-  "trades": [],
-  "trade_count": 0,
+  "trades": [
+    {
+      "id": "SIM-000001",
+      "timestamp": "2026-12-14T16:15:28+01:00",
+      "book": "Semtech",
+      "symbol": "SMTC",
+      "side": "sell",
+      "quantity": 200,
+      "fill_price": 110.9995,
+      "currency": "USD",
+      "fx_rate_to_chf": 0.8664199709892273,
+      "gross_chf": 19234.4367,
+      "commission_chf": 100.1722,
+      "slippage_bps": 5,
+      "rationale": "SIMULATED: Trim ~24% of vested SMTC into a +7% intraday spike (104.20 -> ~111.6 USD) on AI-photonics momentum. Vested SMTC is ~57% of tradable NAV on top of 1,128 locked unvested RSUs in the same name, while ^GSPC and ^NDX sit below their 200d SMAs (risk-off regime). Locking in strength and raising CHF cash improves risk-adjusted return; locked RSUs untouched.",
+      "simulated": true,
+      "position_id": "SMTC",
+      "price_date": "2026-12-14",
+      "reference_price": 111.05500030517578,
+      "fee_breakdown": {
+        "broker_commission_chf": 4,
+        "fx_conversion_chf": 96.1722,
+        "stamp_duty_chf": 0.0
+      },
+      "net_cash_chf": 19134.2645,
+      "realized_pnl_chf": 3795.5116,
+      "strategy": "concentration-trim",
+      "risk_checks": {
+        "order_chf": 19234.44,
+        "order_pct_nav": 13.5
+      }
+    }
+  ],
+  "trade_count": 1,
   "config_summary": {
     "costs": {
       "default_book_profile": "degiro_like",
@@ -1764,31 +1853,57 @@
     },
     "start_capital_chf": 136690.3,
     "execution": {
-      "signal_timing": "signal at day t close, executed at day t+1 close (strictly causal)",
-      "fees": "CHF 2 per order + 0.25% AutoFX on non-CHF instruments",
+      "signal_timing": "signal at US close of day t; each order fills at its own exchange's t+1 close (deferred to that exchange's next trading day if closed) - strictly causal",
+      "fees": "Degiro CH schedule 29-10-2026 per exchange (commission + handling; e.g. US/TSX EUR 2, EU venues EUR 4.90, SIX CHF 6, Tokyo/HK/SGX/ASX EUR 6, UCITS ETPs EUR 3 / CHF 1+EUR 2) + 0.25% AutoFX + transaction taxes (UK 0.5%, FR 0.3/0.4%, IT 0.1%, ES 0.2%, IE 1% on buys; BE 0.35%, HK 0.1-0.13% both sides; GR 0.1% sells)",
       "slippage_bps": {
-        "US stocks": 5,
-        "EU/UK/CH stocks": 8,
+        "NYSE/Nasdaq": 5,
+        "TSX": 8,
+        "Xetra": 8,
+        "Boerse Frankfurt": 20,
+        "Euronext Paris": 8,
+        "Euronext Amsterdam": 8,
+        "Euronext Brussels": 10,
+        "Euronext Lisbon": 12,
+        "Euronext Dublin": 12,
+        "Euronext Milan": 8,
+        "Euronext Athens": 15,
+        "London Stock Exchange": 8,
+        "SIX Swiss Exchange": 8,
+        "Bolsa de Madrid": 8,
+        "Nasdaq Stockholm": 10,
+        "Nasdaq Copenhagen": 10,
+        "Nasdaq Helsinki": 10,
+        "Oslo Bors": 10,
+        "Vienna Stock Exchange": 15,
+        "Warsaw Stock Exchange": 15,
+        "Prague Stock Exchange": 20,
+        "Tokyo Stock Exchange": 10,
+        "Hong Kong Stock Exchange": 15,
+        "Singapore Exchange": 15,
+        "Australian Securities Exchange": 10,
         "QQQ3.L": 12,
         "LQQ.PA": 12,
         "ZGLD.SW": 5
       },
+      "board_lots": "Tokyo 100, Singapore 100, Hong Kong per stock (approx.), others 1",
       "shares": "whole shares",
       "cash_rate": "0% on CHF cash",
       "cash_buffer_pct": 0.4,
       "drift_threshold_pct_nav": 3.0
     },
     "caveats": [
-      "None of the 3 pre-specified strategies reached a 10x return multiple vs the S&P 500 in CHF over 2016-12-12..2026-12-11; best was S2 at ~7.0x return multiple / ~4.7x ending wealth.",
-      "Survivorship/hindsight bias: the stock universe is today's list of well-known large caps listed before 2016 (it includes laggards and blow-ups, but not delisted/acquired names); real-time results would likely be worse.",
-      "Parameters were chosen ex ante but the strategy families were designed knowing that tech/semis and Nasdaq led the decade; in-sample result.",
-      "Leveraged daily ETPs (QQQ3.L 3x, LQQ.PA 2x) suffer volatility decay in choppy markets and can lose most of their value in a crash; the WisdomTree 3x product carries issuer/termination risk. Drawdowns of 48-56% occurred even with trend filters.",
-      "^GSPC benchmark is a price index (no dividends, ~1.5-2%/yr understatement), while strategies use adjusted (total-return) prices - this flatters the comparison. CHF cash earns 0%.",
-      "Fills at the t+1 close with fixed slippage; EU instruments forward-filled on US-calendar days; taxes, Degiro exchange connectivity fees and spread widening in stress are not modelled.",
+      "Best pre-specified strategy on the expanded universe: S2_leveraged_trend at 6.99x the S&P 500 total return (4.74x ending wealth); none of the fixed rule sets is guaranteed to reach 10x.",
+      "Survivorship/hindsight bias: the universe (365 names on 24 Degiro exchanges) is built from TODAY's large caps that were listed before 2016-12-01; delisted, acquired or collapsed companies are missing, so real-time results would likely be worse.",
+      "Parameters were fixed before the expansion (no re-tuning); the strategy families were designed knowing that tech/semis and the Nasdaq led 2016-2026 (in-sample).",
+      "Leveraged daily ETPs (QQQ3.L 3x, LQQ.PA 2x) suffer volatility decay and can lose most of their value in a crash; the WisdomTree 3x product carries issuer/termination risk.",
+      "^GSPC benchmark is a price index (no dividends, ~1.5-2%/yr understatement) while strategies use adjusted (total-return) prices; foreign dividend withholding taxes are not modelled. CHF cash earns 0%.",
+      "Fills at each exchange's own close with fixed slippage (5-20 bps by venue); Asian/peripheral-European spreads can be much wider in stress. Hong Kong board lots are approximations; Tokyo uses 100-share units for the whole period (pre-2018 some names traded in 1,000-share units).",
+      "Degiro connectivity fees (max EUR 2.50 per exchange per year) are not modelled; transaction taxes use today's rates except the dated FR/ES/HK changes.",
+      "Yahoo Finance data for some foreign listings contains bad ticks; isolated one-day spikes were cleaned (0 series touched).",
       "Results are hypothetical and simulated; past performance does not predict future returns."
     ],
     "sensitivity": {
-      "note": "Parameter variants run AFTER the rules were pre-specified, for transparency only. The live strategies use the pre-specified parameters (top_n=3, sleeve_n=2). Choosing the best variant in hindsight would be overfitting.",
+      "note": "Parameter variants on the EXPANDED universe, run AFTER the rules were pre-specified, for transparency only. The live strategies use the pre-specified parameters (top_n=3, sleeve_n=2). Choosing the best variant in hindsight would be overfitting.",
       "columns": [
         "variant",
         "total_return_pct",
@@ -1798,6 +1913,88 @@
         "sharpe"
       ],
       "rows": [
+        [
+          "S1 top_n=1",
+          174.94,
+          1.054,
+          1.033,
+          -76.52,
+          0.464
+        ],
+        [
+          "S1 top_n=2",
+          138.78,
+          0.836,
+          0.898,
+          -65.82,
+          0.418
+        ],
+        [
+          "S1 top_n=3 (live)",
+          397.93,
+          2.397,
+          1.872,
+          -55.34,
+          0.631
+        ],
+        [
+          "S1 top_n=5",
+          505.2,
+          3.043,
+          2.275,
+          -50.91,
+          0.738
+        ],
+        [
+          "S1 skip last month (12-1/6-1)",
+          154.14,
+          0.928,
+          0.955,
+          -60.43,
+          0.442
+        ],
+        [
+          "S1 lookbacks 3/6m",
+          905.8,
+          5.456,
+          3.781,
+          -46.1,
+          0.814
+        ],
+        [
+          "S3 sleeve_n=1",
+          399.63,
+          2.407,
+          1.878,
+          -51.04,
+          0.602
+        ],
+        [
+          "S3 sleeve_n=2 (live)",
+          390.01,
+          2.349,
+          1.842,
+          -48.97,
+          0.628
+        ],
+        [
+          "S3 sleeve_n=3",
+          423.99,
+          2.554,
+          1.97,
+          -48.39,
+          0.662
+        ],
+        [
+          "S3 core 70%/sleeve 30%",
+          724.83,
+          4.366,
+          3.1,
+          -55.46,
+          0.735
+        ]
+      ],
+      "previous_rows_95_names": [
         [
           "S1 top_n=1",
           1760.73,
@@ -1879,24 +2076,6 @@
           0.787
         ]
       ]
-    },
-    "live_start_date": "2026-12-14",
-    "live_last_run": null,
-    "indicators_last_close": {
-      "^GSPC": {
-        "close": 7066.1699,
-        "sma200": 7374.051
-      },
-      "^NDX": {
-        "close": 26312.8496,
-        "sma50": 28306.026,
-        "sma200": 28197.974,
-        "vol20_annual": 0.414
-      },
-      "ZGLD.SW": {
-        "close": 947.0,
-        "sma200": 1033.4825
-      }
     },
     "backtest_benchmarks": {
       "sp500": {
@@ -3482,9 +3661,765 @@
         ]
       }
     },
+    "live_start_date": "2026-12-14",
+    "live_last_run": "2026-12-14T16:14:50+01:00",
+    "indicators_last_close": {
+      "^GSPC": {
+        "close": 7066.1699,
+        "sma200": 7374.051
+      },
+      "^NDX": {
+        "close": 26312.8496,
+        "sma50": 28306.026,
+        "sma200": 28197.974,
+        "vol20_annual": 0.414
+      },
+      "ZGLD.SW": {
+        "close": 947.0,
+        "sma200": 1033.4825
+      },
+      "shadow_rankings": {
+        "S1_top3_if_regime_on": [
+          {
+            "symbol": "GMAB.CO",
+            "exchange": "Nasdaq Copenhagen",
+            "blended_momentum_pct": 118.6
+          },
+          {
+            "symbol": "MU",
+            "exchange": "NYSE/Nasdaq",
+            "blended_momentum_pct": 96.1
+          },
+          {
+            "symbol": "6098.T",
+            "exchange": "Tokyo Stock Exchange",
+            "blended_momentum_pct": 84.2
+          }
+        ],
+        "S3_sleeve_top2_if_regime_on": [
+          {
+            "symbol": "UCB.BR",
+            "exchange": "Euronext Brussels",
+            "rel_strength_63d_pct": 42.7
+          },
+          {
+            "symbol": "REGN",
+            "exchange": "NYSE/Nasdaq",
+            "rel_strength_63d_pct": 40.8
+          }
+        ]
+      },
+      "universe_size": 365,
+      "universe_by_region": {
+        "us": 114,
+        "europe": 168,
+        "asia": 83
+      }
+    },
+    "universe": {
+      "size": 365,
+      "size_previous": 94,
+      "by_exchange": {
+        "NYSE/Nasdaq": 93,
+        "Tokyo Stock Exchange": 33,
+        "London Stock Exchange": 22,
+        "Xetra": 21,
+        "Euronext Paris": 21,
+        "TSX": 21,
+        "SIX Swiss Exchange": 20,
+        "Hong Kong Stock Exchange": 20,
+        "Australian Securities Exchange": 20,
+        "Nasdaq Stockholm": 10,
+        "Singapore Exchange": 10,
+        "Euronext Milan": 9,
+        "Bolsa de Madrid": 9,
+        "Nasdaq Copenhagen": 9,
+        "Euronext Amsterdam": 8,
+        "Oslo Bors": 7,
+        "Nasdaq Helsinki": 6,
+        "Warsaw Stock Exchange": 6,
+        "Euronext Brussels": 4,
+        "Vienna Stock Exchange": 4,
+        "Euronext Athens": 4,
+        "Euronext Dublin": 3,
+        "Euronext Lisbon": 3,
+        "Prague Stock Exchange": 2
+      },
+      "by_region": {
+        "us": 114,
+        "europe": 168,
+        "asia": 83
+      },
+      "rule": "liquid large caps on Degiro buy-enabled exchanges with Yahoo history before 2016-12-01; one listing per company",
+      "excluded": [
+        "MONET.PR: first Yahoo bar 2017-01-16 (listed after 2016-12-01)",
+        "ALPHA.AT: first Yahoo bar 2025-07-02 (listed after 2016-12-01)"
+      ],
+      "missing": [
+        "WBA: Yahoo fetch failed for WBA: HTTP Error 404: Not Found",
+        "ROG.SW: Yahoo fetch failed for ROG.SW: HTTP Error 404: Not Found",
+        "OPAP.AT: Yahoo fetch failed for OPAP.AT: HTTP Error 404: Not Found"
+      ]
+    },
+    "degiro_exchanges": {
+      "source_urls": [
+        "https://www.degiro.ch/data/pdf/ch-en/CH-EN_Feeschedule.pdf",
+        "https://www.degiro.ch/en/products-and-markets",
+        "https://www.degiro.ch/en/fees"
+      ],
+      "used": [
+        {
+          "exchange": "NYSE/Nasdaq",
+          "country": "US",
+          "region": "us",
+          "yahoo_suffix": [
+            ""
+          ],
+          "timezone": "America/New_York",
+          "hours_local": [
+            "09:30-16:00"
+          ],
+          "hours_cet_today": [
+            "15:30-22:00"
+          ],
+          "fee_per_order": "EUR 1.00 + EUR 1.00 handling",
+          "slippage_bps": 5,
+          "board_lot": 1
+        },
+        {
+          "exchange": "TSX",
+          "country": "Canada",
+          "region": "us",
+          "yahoo_suffix": [
+            ".TO"
+          ],
+          "timezone": "America/Toronto",
+          "hours_local": [
+            "09:30-16:00"
+          ],
+          "hours_cet_today": [
+            "15:30-22:00"
+          ],
+          "fee_per_order": "EUR 1.00 + EUR 1.00 handling",
+          "slippage_bps": 8,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Xetra",
+          "country": "Germany",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".DE"
+          ],
+          "timezone": "Europe/Berlin",
+          "hours_local": [
+            "09:00-17:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 8,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Boerse Frankfurt",
+          "country": "Germany",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".F"
+          ],
+          "timezone": "Europe/Berlin",
+          "hours_local": [
+            "08:00-22:00"
+          ],
+          "hours_cet_today": [
+            "08:00-22:00"
+          ],
+          "fee_per_order": "EUR 5.00 + EUR 1.00 handling",
+          "slippage_bps": 20,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Euronext Paris",
+          "country": "France",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".PA"
+          ],
+          "timezone": "Europe/Paris",
+          "hours_local": [
+            "09:00-17:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 8,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Euronext Amsterdam",
+          "country": "Netherlands",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".AS"
+          ],
+          "timezone": "Europe/Amsterdam",
+          "hours_local": [
+            "09:00-17:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 8,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Euronext Brussels",
+          "country": "Belgium",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".BR"
+          ],
+          "timezone": "Europe/Brussels",
+          "hours_local": [
+            "09:00-17:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 10,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Euronext Lisbon",
+          "country": "Portugal",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".LS"
+          ],
+          "timezone": "Europe/Lisbon",
+          "hours_local": [
+            "08:00-16:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 12,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Euronext Dublin",
+          "country": "Ireland",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".IR"
+          ],
+          "timezone": "Europe/Dublin",
+          "hours_local": [
+            "08:00-16:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 12,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Euronext Milan",
+          "country": "Italy",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".MI"
+          ],
+          "timezone": "Europe/Rome",
+          "hours_local": [
+            "09:00-17:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 8,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Euronext Athens",
+          "country": "Greece",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".AT"
+          ],
+          "timezone": "Europe/Athens",
+          "hours_local": [
+            "10:00-17:20"
+          ],
+          "hours_cet_today": [
+            "09:00-16:20"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 15,
+          "board_lot": 1
+        },
+        {
+          "exchange": "London Stock Exchange",
+          "country": "UK",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".L"
+          ],
+          "timezone": "Europe/London",
+          "hours_local": [
+            "08:00-16:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 8,
+          "board_lot": 1
+        },
+        {
+          "exchange": "SIX Swiss Exchange",
+          "country": "Switzerland",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".SW"
+          ],
+          "timezone": "Europe/Zurich",
+          "hours_local": [
+            "09:00-17:20"
+          ],
+          "hours_cet_today": [
+            "09:00-17:20"
+          ],
+          "fee_per_order": "CHF 5.00 + CHF 1.00 handling",
+          "slippage_bps": 8,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Bolsa de Madrid",
+          "country": "Spain",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".MC"
+          ],
+          "timezone": "Europe/Madrid",
+          "hours_local": [
+            "09:00-17:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 8,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Nasdaq Stockholm",
+          "country": "Sweden",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".ST"
+          ],
+          "timezone": "Europe/Stockholm",
+          "hours_local": [
+            "09:00-17:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 10,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Nasdaq Copenhagen",
+          "country": "Denmark",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".CO"
+          ],
+          "timezone": "Europe/Copenhagen",
+          "hours_local": [
+            "09:00-17:00"
+          ],
+          "hours_cet_today": [
+            "09:00-17:00"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 10,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Nasdaq Helsinki",
+          "country": "Finland",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".HE"
+          ],
+          "timezone": "Europe/Helsinki",
+          "hours_local": [
+            "10:00-18:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 10,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Oslo Bors",
+          "country": "Norway",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".OL"
+          ],
+          "timezone": "Europe/Oslo",
+          "hours_local": [
+            "09:00-16:20"
+          ],
+          "hours_cet_today": [
+            "09:00-16:20"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 10,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Vienna Stock Exchange",
+          "country": "Austria",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".VI"
+          ],
+          "timezone": "Europe/Vienna",
+          "hours_local": [
+            "09:00-17:30"
+          ],
+          "hours_cet_today": [
+            "09:00-17:30"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 15,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Warsaw Stock Exchange",
+          "country": "Poland",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".WA"
+          ],
+          "timezone": "Europe/Warsaw",
+          "hours_local": [
+            "09:00-16:50"
+          ],
+          "hours_cet_today": [
+            "09:00-16:50"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 15,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Prague Stock Exchange",
+          "country": "Czechia",
+          "region": "europe",
+          "yahoo_suffix": [
+            ".PR"
+          ],
+          "timezone": "Europe/Prague",
+          "hours_local": [
+            "09:00-16:20"
+          ],
+          "hours_cet_today": [
+            "09:00-16:20"
+          ],
+          "fee_per_order": "EUR 3.90 + EUR 1.00 handling",
+          "slippage_bps": 20,
+          "board_lot": 1
+        },
+        {
+          "exchange": "Tokyo Stock Exchange",
+          "country": "Japan",
+          "region": "asia",
+          "yahoo_suffix": [
+            ".T"
+          ],
+          "timezone": "Asia/Tokyo",
+          "hours_local": [
+            "09:00-11:30",
+            "12:30-15:30"
+          ],
+          "hours_cet_today": [
+            "01:00-03:30",
+            "04:30-07:30"
+          ],
+          "fee_per_order": "EUR 5.00 + EUR 1.00 handling",
+          "slippage_bps": 10,
+          "board_lot": 100
+        },
+        {
+          "exchange": "Hong Kong Stock Exchange",
+          "country": "Hong Kong",
+          "region": "asia",
+          "yahoo_suffix": [
+            ".HK"
+          ],
+          "timezone": "Asia/Hong_Kong",
+          "hours_local": [
+            "09:30-12:00",
+            "13:00-16:00"
+          ],
+          "hours_cet_today": [
+            "02:30-05:00",
+            "06:00-09:00"
+          ],
+          "fee_per_order": "EUR 5.00 + EUR 1.00 handling",
+          "slippage_bps": 15,
+          "board_lot": "per stock (approx.)"
+        },
+        {
+          "exchange": "Singapore Exchange",
+          "country": "Singapore",
+          "region": "asia",
+          "yahoo_suffix": [
+            ".SI"
+          ],
+          "timezone": "Asia/Singapore",
+          "hours_local": [
+            "09:00-17:00"
+          ],
+          "hours_cet_today": [
+            "02:00-10:00"
+          ],
+          "fee_per_order": "EUR 5.00 + EUR 1.00 handling",
+          "slippage_bps": 15,
+          "board_lot": 100
+        },
+        {
+          "exchange": "Australian Securities Exchange",
+          "country": "Australia",
+          "region": "asia",
+          "yahoo_suffix": [
+            ".AX"
+          ],
+          "timezone": "Australia/Sydney",
+          "hours_local": [
+            "10:00-16:00"
+          ],
+          "hours_cet_today": [
+            "00:00-06:00"
+          ],
+          "fee_per_order": "EUR 5.00 + EUR 1.00 handling",
+          "slippage_bps": 10,
+          "board_lot": 1
+        }
+      ],
+      "excluded": {
+        "Budapest Stock Exchange": "sell-to-close only on Degiro",
+        "Istanbul Stock Exchange": "sell-to-close only on Degiro",
+        "Canadian Securities Exchange / TSX Venture": "CSE sell-to-close only; TSXV small caps not used",
+        "Tradegate": "secondary venue (ETF Core Selection), not used",
+        "Taiwan / Korea / India / China A": "not offered by Degiro"
+      }
+    },
+    "sessions": {
+      "asia": {
+        "label": "Asia-Pacific session",
+        "regions": [
+          "asia"
+        ],
+        "run_cet": "02:45 CET (03:45 CEST in summer) = 01:45 UTC",
+        "note": "Tokyo 10:45 JST, Hong Kong 09:45 HKT, Singapore 09:45 SGT, Sydney 12:45 AEDT all open; Tokyo lunch 03:30-04:30 CET, HK lunch 05:00-06:00 CET"
+      },
+      "europe": {
+        "label": "European session",
+        "regions": [
+          "europe"
+        ],
+        "run_cet": "09:30 CET/CEST",
+        "note": "all Degiro European venues open (LSE 08:30 London, Athens 10:30 local, Helsinki 10:30 local)"
+      },
+      "us": {
+        "label": "North American session",
+        "regions": [
+          "us"
+        ],
+        "run_cet": "16:00 CET/CEST",
+        "note": "NYSE/Nasdaq/TSX open 15:30 CET; European venues still open until ~17:30 CET, so deferred EU orders can also fill"
+      }
+    },
+    "session_runs": [
+      {
+        "session": "us",
+        "at": "2026-12-14T16:14:50+01:00",
+        "forced": false,
+        "signal_date": "2026-12-11",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": "no orders (holdings match latest targets)",
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
+        }
+      }
+    ],
+    "comparison_vs_previous": {
+      "previous_generated_at": "2026-12-12T21:34:33+01:00",
+      "previous_universe_size": 94,
+      "columns": {
+        "previous_run_95_names_flat_fees": "2026-12-12 run: 95 US/EU names, CHF 2 flat per order + 0.25% AutoFX",
+        "old_universe_degiro_fees": "same 95 names re-run with the new Degiro per-exchange fees, taxes and holiday-aware fills (isolates the cost-model change)",
+        "expanded_universe_degiro_fees": "LIVE RULES: expanded global universe + Degiro per-exchange fees/taxes"
+      },
+      "strategies": {
+        "S1_momentum_leaders": {
+          "previous_run_95_names_flat_fees": {
+            "total_return_pct": 713.15,
+            "return_multiple_vs_sp500": 4.295,
+            "ending_wealth_multiple_vs_sp500": 3.057,
+            "wealth_multiple": 8.132,
+            "final_chf": 1108142.33,
+            "cagr_pct": 23.33,
+            "max_drawdown_pct": -48.44,
+            "sharpe": 0.739,
+            "volatility_pct": 38.53,
+            "alpha_vs_sp500_annual_pct": 18.41,
+            "trade_count": 444,
+            "trade_win_rate_pct": 59.3,
+            "monthly_win_rate_pct": 57.5,
+            "total_fees_chf": 178907.98
+          },
+          "expanded_universe_degiro_fees": {
+            "total_return_pct": 397.93,
+            "return_multiple_vs_sp500": 2.397,
+            "ending_wealth_multiple_vs_sp500": 1.872,
+            "wealth_multiple": 4.979,
+            "final_chf": 677232.15,
+            "cagr_pct": 17.42,
+            "max_drawdown_pct": -55.34,
+            "sharpe": 0.631,
+            "volatility_pct": 35.63,
+            "alpha_vs_sp500_annual_pct": 15.6,
+            "trade_count": 458,
+            "trade_win_rate_pct": 62.0,
+            "monthly_win_rate_pct": 55.8,
+            "total_fees_chf": 100216.43
+          },
+          "old_universe_degiro_fees": {
+            "total_return_pct": 698.22,
+            "return_multiple_vs_sp500": 4.205,
+            "ending_wealth_multiple_vs_sp500": 3.0,
+            "wealth_multiple": 7.982,
+            "final_chf": 1087782.34,
+            "cagr_pct": 23.1,
+            "max_drawdown_pct": -48.43,
+            "sharpe": 0.734,
+            "volatility_pct": 38.52,
+            "alpha_vs_sp500_annual_pct": 18.21,
+            "trade_count": 444,
+            "trade_win_rate_pct": 59.3,
+            "monthly_win_rate_pct": 57.5,
+            "total_fees_chf": 177189.75
+          }
+        },
+        "S2_leveraged_trend": {
+          "previous_run_95_names_flat_fees": {
+            "total_return_pct": 1160.91,
+            "return_multiple_vs_sp500": 6.992,
+            "ending_wealth_multiple_vs_sp500": 4.74,
+            "wealth_multiple": 12.609,
+            "final_chf": 1717184.53,
+            "cagr_pct": 28.86,
+            "max_drawdown_pct": -55.96,
+            "sharpe": 0.79,
+            "volatility_pct": 45.32,
+            "alpha_vs_sp500_annual_pct": 25.76,
+            "trade_count": 130,
+            "trade_win_rate_pct": 60.0,
+            "monthly_win_rate_pct": 58.3,
+            "total_fees_chf": 201789.16
+          },
+          "expanded_universe_degiro_fees": {
+            "total_return_pct": 1160.6,
+            "return_multiple_vs_sp500": 6.99,
+            "ending_wealth_multiple_vs_sp500": 4.738,
+            "wealth_multiple": 12.606,
+            "final_chf": 1716743.46,
+            "cagr_pct": 28.86,
+            "max_drawdown_pct": -55.96,
+            "sharpe": 0.79,
+            "volatility_pct": 45.32,
+            "alpha_vs_sp500_annual_pct": 25.75,
+            "trade_count": 130,
+            "trade_win_rate_pct": 60.0,
+            "monthly_win_rate_pct": 58.3,
+            "total_fees_chf": 201890.25
+          },
+          "note": "S2 trades only QQQ3.L / LQQ.PA / ZGLD.SW - universe expansion does not affect it; change vs previous run = Degiro per-exchange fees + holiday-aware fills"
+        },
+        "S3_breakout_hybrid": {
+          "previous_run_95_names_flat_fees": {
+            "total_return_pct": 600.21,
+            "return_multiple_vs_sp500": 3.615,
+            "ending_wealth_multiple_vs_sp500": 2.632,
+            "wealth_multiple": 7.002,
+            "final_chf": 953896.54,
+            "cagr_pct": 21.49,
+            "max_drawdown_pct": -48.14,
+            "sharpe": 0.737,
+            "volatility_pct": 34.68,
+            "alpha_vs_sp500_annual_pct": 15.7,
+            "trade_count": 1014,
+            "trade_win_rate_pct": 62.5,
+            "monthly_win_rate_pct": 60.8,
+            "total_fees_chf": 216728.02
+          },
+          "expanded_universe_degiro_fees": {
+            "total_return_pct": 390.01,
+            "return_multiple_vs_sp500": 2.349,
+            "ending_wealth_multiple_vs_sp500": 1.842,
+            "wealth_multiple": 4.9,
+            "final_chf": 666642.58,
+            "cagr_pct": 17.23,
+            "max_drawdown_pct": -48.97,
+            "sharpe": 0.628,
+            "volatility_pct": 35.41,
+            "alpha_vs_sp500_annual_pct": 13.72,
+            "trade_count": 1029,
+            "trade_win_rate_pct": 61.0,
+            "monthly_win_rate_pct": 64.2,
+            "total_fees_chf": 197886.2
+          },
+          "old_universe_degiro_fees": {
+            "total_return_pct": 599.01,
+            "return_multiple_vs_sp500": 3.608,
+            "ending_wealth_multiple_vs_sp500": 2.628,
+            "wealth_multiple": 6.99,
+            "final_chf": 952251.04,
+            "cagr_pct": 21.47,
+            "max_drawdown_pct": -48.14,
+            "sharpe": 0.737,
+            "volatility_pct": 34.72,
+            "alpha_vs_sp500_annual_pct": 15.68,
+            "trade_count": 1010,
+            "trade_win_rate_pct": 61.9,
+            "monthly_win_rate_pct": 60.8,
+            "total_fees_chf": 225551.39
+          }
+        }
+      }
+    },
     "strategies": {
       "S1_momentum_leaders": {
-        "label": "S1 - Concentrated Momentum Leaders (Degiro US/EU stocks)",
+        "label": "S1 - Concentrated Momentum Leaders (Degiro global stocks: US/CA/EU/Asia-Pacific)",
         "short": "Momentum Leaders",
         "params": {
           "top_n": 3,
@@ -3502,531 +4437,542 @@
           "start": "2016-12-12",
           "end": "2026-12-11",
           "years": 10.0,
-          "start_chf": 136276.94,
-          "final_chf": 1108142.33,
-          "total_return_pct": 713.15,
-          "wealth_multiple": 8.132,
-          "cagr_pct": 23.33,
-          "volatility_pct": 38.53,
-          "sharpe": 0.739,
-          "sortino": 1.064,
-          "max_drawdown_pct": -48.44,
-          "max_drawdown_trough_date": "2026-12-10",
-          "monthly_win_rate_pct": 57.5,
-          "best_month_pct": 41.06,
-          "worst_month_pct": -31.68,
+          "start_chf": 136008.51,
+          "final_chf": 677232.15,
+          "total_return_pct": 397.93,
+          "wealth_multiple": 4.979,
+          "cagr_pct": 17.42,
+          "volatility_pct": 35.63,
+          "sharpe": 0.631,
+          "sortino": 0.897,
+          "max_drawdown_pct": -55.34,
+          "max_drawdown_trough_date": "2020-03-16",
+          "monthly_win_rate_pct": 55.8,
+          "best_month_pct": 31.83,
+          "worst_month_pct": -32.85,
           "calendar_year_returns_pct": {
-            "2016": 8.96,
-            "2017": 54.5,
-            "2018": 21.03,
-            "2019": 50.28,
-            "2020": 104.35,
-            "2021": -0.17,
-            "2022": -27.47,
-            "2023": 17.38,
-            "2024": 73.52,
-            "2025": -25.05,
-            "2026": 17.58
+            "2016": -5.62,
+            "2017": 53.19,
+            "2018": -26.03,
+            "2019": 21.33,
+            "2020": 37.76,
+            "2021": -3.32,
+            "2022": -23.3,
+            "2023": 41.79,
+            "2024": 141.42,
+            "2025": 16.31,
+            "2026": -5.66
           },
-          "trade_count": 444,
-          "round_trips_closed": 236,
-          "trade_win_rate_pct": 59.3,
-          "beta_vs_sp500": 0.853,
-          "alpha_vs_sp500_annual_pct": 18.41,
-          "return_multiple_vs_sp500": 4.295,
-          "ending_wealth_multiple_vs_sp500": 3.057,
-          "excess_cagr_vs_sp500_pct": 13.05,
-          "total_fees_chf": 178907.98,
-          "final_holdings": {}
+          "trade_count": 458,
+          "round_trips_closed": 245,
+          "trade_win_rate_pct": 62.0,
+          "beta_vs_sp500": 0.583,
+          "alpha_vs_sp500_annual_pct": 15.6,
+          "return_multiple_vs_sp500": 2.397,
+          "ending_wealth_multiple_vs_sp500": 1.872,
+          "excess_cagr_vs_sp500_pct": 7.14,
+          "total_fees_chf": 100216.43,
+          "fees_breakdown_chf": {
+            "degiro_commission_handling_chf": 1956.98,
+            "autofx_chf": 85206.58,
+            "transaction_tax_chf": 13052.87
+          },
+          "deferred_order_events": 32,
+          "final_holdings": {},
+          "trades_by_region": {
+            "us": 155,
+            "asia": 121,
+            "europe": 182
+          }
         },
         "backtest_equity_curve_monthly": [
           [
             "2016-12-12",
-            136276.94
+            136008.51
           ],
           [
             "2016-12-30",
-            148490.46
+            128362.5
           ],
           [
             "2017-01-31",
-            145094.61
+            132218.71
           ],
           [
             "2017-02-28",
-            159501.31
+            147902.83
           ],
           [
             "2017-03-31",
-            172142.27
+            151112.87
           ],
           [
             "2017-04-28",
-            162493.75
+            142106.6
           ],
           [
             "2017-05-31",
-            181051.45
+            142085.31
           ],
           [
             "2017-06-30",
-            172612.74
+            151966.28
           ],
           [
             "2017-07-31",
-            184766.02
+            162835.58
           ],
           [
             "2017-08-31",
-            208582.41
+            188085.77
           ],
           [
             "2017-09-29",
-            223749.2
+            208792.62
           ],
           [
             "2017-10-31",
-            233655.3
+            220493.73
           ],
           [
             "2017-11-30",
-            235739.74
+            217415.96
           ],
           [
             "2017-12-29",
-            229417.29
+            196644.08
           ],
           [
             "2018-01-31",
-            266852.29
+            226609.49
           ],
           [
             "2018-02-28",
-            274166.58
+            235932.25
           ],
           [
             "2018-03-29",
-            270215.81
+            230830.81
           ],
           [
             "2018-04-30",
-            283975.75
+            220824.6
           ],
           [
             "2018-05-31",
-            323239.09
+            233259.56
           ],
           [
             "2018-06-29",
-            340860.59
+            225427.33
           ],
           [
             "2018-07-31",
-            325417.92
+            211759.34
           ],
           [
             "2018-08-31",
-            343036.73
+            208423.03
           ],
           [
             "2018-09-28",
-            357171.23
+            196402.43
           ],
           [
             "2018-10-31",
-            288949.12
+            156011.69
           ],
           [
             "2018-11-30",
-            279113.97
+            150651.41
           ],
           [
             "2018-12-31",
-            277653.96
+            145463.18
           ],
           [
             "2019-01-31",
-            290761.86
+            149839.6
           ],
           [
             "2019-02-28",
-            301628.31
+            150850.99
           ],
           [
             "2019-03-29",
-            314777.8
+            147084.95
           ],
           [
             "2019-04-30",
-            342096.34
+            152711.93
           ],
           [
             "2019-05-31",
-            347490.78
+            160305.68
           ],
           [
             "2019-06-28",
-            360949.17
+            170236.22
           ],
           [
             "2019-07-31",
-            376835.59
+            178148.02
           ],
           [
             "2019-08-30",
-            385644.02
+            193079.17
           ],
           [
             "2019-09-30",
-            354353.29
+            165621.28
           ],
           [
             "2019-10-31",
-            376827.78
+            162177.4
           ],
           [
             "2019-11-29",
-            383951.21
+            172691.76
           ],
           [
             "2019-12-31",
-            417255.24
+            176487.41
           ],
           [
             "2020-01-31",
-            440231.7
+            172626.87
           ],
           [
             "2020-02-28",
-            415458.75
+            132998.44
           ],
           [
             "2020-03-31",
-            358260.35
+            120264.96
           ],
           [
             "2020-04-30",
-            378418.86
+            127020.06
           ],
           [
             "2020-05-29",
-            392800.34
+            129945.84
           ],
           [
             "2020-06-30",
-            464523.11
+            146712.01
           ],
           [
             "2020-07-31",
-            525326.61
+            158019.81
           ],
           [
             "2020-08-31",
-            704132.18
+            188529.42
           ],
           [
             "2020-09-30",
-            669356.08
+            173193.13
           ],
           [
             "2020-10-30",
-            608091.25
+            175607.7
           ],
           [
             "2020-11-30",
-            781796.42
+            220944.77
           ],
           [
             "2020-12-31",
-            852660.62
+            243130.88
           ],
           [
             "2021-01-29",
-            903144.63
+            263498.23
           ],
           [
             "2021-02-26",
-            915894.7
+            264312.0
           ],
           [
             "2021-03-31",
-            836936.61
+            257505.81
           ],
           [
             "2021-04-30",
-            802976.31
+            293769.26
           ],
           [
             "2021-05-28",
-            785077.31
+            269181.51
           ],
           [
             "2021-06-30",
-            839849.4
+            264302.95
           ],
           [
             "2021-07-30",
-            804831.12
+            266442.26
           ],
           [
             "2021-08-31",
-            788582.03
+            272131.45
           ],
           [
             "2021-09-30",
-            747899.85
+            272551.23
           ],
           [
             "2021-10-29",
-            817995.12
+            258621.53
           ],
           [
             "2021-11-30",
-            920662.01
+            252923.37
           ],
           [
             "2021-12-31",
-            851228.2
+            235070.14
           ],
           [
             "2022-01-31",
-            771966.91
+            199032.57
           ],
           [
             "2022-02-28",
-            689535.01
+            182064.93
           ],
           [
             "2022-03-31",
-            720518.72
+            186752.53
           ],
           [
             "2022-04-29",
-            680006.23
+            199702.16
           ],
           [
             "2022-05-31",
-            646809.44
+            189956.06
           ],
           [
             "2022-06-30",
-            633433.44
+            186029.06
           ],
           [
             "2022-07-29",
-            637490.54
+            187217.75
           ],
           [
             "2022-08-31",
-            637490.54
+            187217.75
           ],
           [
             "2022-09-30",
-            637490.54
+            187217.75
           ],
           [
             "2022-10-31",
-            637490.54
+            187217.75
           ],
           [
             "2022-11-30",
-            637490.54
+            187217.75
           ],
           [
             "2022-12-30",
-            617373.54
+            180300.54
           ],
           [
             "2023-01-31",
-            604804.49
+            187511.93
           ],
           [
             "2023-02-28",
-            592344.75
+            214205.21
           ],
           [
             "2023-03-31",
-            644637.78
+            230145.56
           ],
           [
             "2023-04-28",
-            653458.7
+            236453.76
           ],
           [
             "2023-05-31",
-            733399.75
+            260203.16
           ],
           [
             "2023-06-30",
-            797067.53
+            283274.22
           ],
           [
             "2023-07-31",
-            826437.18
+            302274.73
           ],
           [
             "2023-08-31",
-            834715.58
+            296002.38
           ],
           [
             "2023-09-29",
-            764368.29
+            275463.69
           ],
           [
             "2023-10-31",
-            721878.91
+            246323.32
           ],
           [
             "2023-11-30",
-            722769.61
+            244289.24
           ],
           [
             "2023-12-29",
-            724653.91
+            255647.63
           ],
           [
             "2024-01-31",
-            866880.04
+            297837.12
           ],
           [
             "2024-02-29",
-            1087010.08
+            378775.14
           ],
           [
             "2024-03-28",
-            1148122.89
+            413433.01
           ],
           [
             "2024-04-30",
-            1093051.98
+            383954.18
           ],
           [
             "2024-05-31",
-            1195494.07
+            461908.8
           ],
           [
             "2024-06-28",
-            1205357.13
+            483243.49
           ],
           [
             "2024-07-31",
-            1172374.38
+            450555.85
           ],
           [
             "2024-08-30",
-            1176604.45
+            472393.44
           ],
           [
             "2024-09-30",
-            1192517.18
+            478612.56
           ],
           [
             "2024-10-31",
-            1219773.52
+            512275.15
           ],
           [
             "2024-11-29",
-            1197697.42
+            610112.54
           ],
           [
             "2024-12-31",
-            1257393.12
+            617184.98
           ],
           [
             "2025-01-31",
-            1105349.17
+            731301.97
           ],
           [
             "2025-02-28",
-            973274.07
+            728472.54
           ],
           [
             "2025-03-31",
-            929824.55
+            629366.38
           ],
           [
             "2025-04-30",
-            919609.55
+            622454.38
           ],
           [
             "2025-05-30",
-            875226.57
+            679787.44
           ],
           [
             "2025-06-30",
-            909750.08
+            647344.65
           ],
           [
             "2025-07-31",
-            865640.5
+            669221.84
           ],
           [
             "2025-08-29",
-            883252.47
+            643438.48
           ],
           [
             "2025-09-30",
-            942156.66
+            795870.02
           ],
           [
             "2025-10-31",
-            961694.08
+            854578.46
           ],
           [
             "2025-11-28",
-            896161.94
+            737194.71
           ],
           [
             "2025-12-31",
-            942469.16
+            717852.38
           ],
           [
             "2026-01-30",
-            1218087.11
+            803355.08
           ],
           [
             "2026-02-27",
-            1202198.53
+            828494.78
           ],
           [
             "2026-03-31",
-            1128392.81
+            731098.73
           ],
           [
             "2026-04-30",
-            1215934.79
+            851512.56
           ],
           [
             "2026-05-29",
-            1715181.73
+            1122545.39
           ],
           [
             "2026-06-30",
-            2106438.07
+            1346608.29
           ],
           [
             "2026-07-31",
-            1439138.19
+            904275.37
           ],
           [
             "2026-08-31",
-            1504244.38
+            947709.0
           ],
           [
             "2026-09-30",
-            1922058.17
+            1167382.42
           ],
           [
             "2026-10-30",
-            1397487.38
+            871290.7
           ],
           [
             "2026-11-30",
-            1144256.41
+            724310.11
           ],
           [
             "2026-12-11",
-            1108142.33
+            677232.15
           ]
         ],
         "instruments_used": [
@@ -4034,327 +4980,579 @@
             "symbol": "NVDA",
             "name": "NVIDIA Corporation",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
-            "trades": 48
+            "trades": 26
           },
           {
-            "symbol": "SHOP",
-            "name": "Shopify Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "CLS.TO",
+            "name": "Celestica Inc.",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
             "type": "stock",
-            "trades": 41
+            "trades": 25
           },
           {
             "symbol": "AMD",
             "name": "Advanced Micro Devices, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
-            "trades": 37
-          },
-          {
-            "symbol": "TSLA",
-            "name": "Tesla, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 25
-          },
-          {
-            "symbol": "MU",
-            "name": "Micron Technology, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 24
+            "trades": 22
           },
           {
             "symbol": "ZGLD.SW",
             "name": "Swisscanto (CH) Gold ETF (physical, CHF)",
             "exchange": "Swiss",
+            "degiro_exchange": "SIX Swiss Exchange",
+            "region": "europe",
             "currency": "CHF",
             "type": "UCITS ETP/ETF",
             "trades": 22
           },
           {
-            "symbol": "NFLX",
-            "name": "Netflix, Inc.",
+            "symbol": "TSLA",
+            "name": "Tesla, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
+            "type": "stock",
+            "trades": 19
+          },
+          {
+            "symbol": "6920.T",
+            "name": "Lasertec Corporation",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
             "type": "stock",
             "trades": 18
           },
           {
-            "symbol": "LRCX",
-            "name": "Lam Research Corporation",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "RHM.DE",
+            "name": "Rheinmetall AG",
+            "exchange": "XETRA",
+            "degiro_exchange": "Xetra",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 18
+          },
+          {
+            "symbol": "TPEIR.AT",
+            "name": "Piraeus Bank S.A.",
+            "exchange": "Athens",
+            "degiro_exchange": "Euronext Athens",
+            "region": "europe",
+            "currency": "EUR",
             "type": "stock",
             "trades": 17
           },
           {
-            "symbol": "ANET",
-            "name": "Arista Networks, Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
+            "symbol": "EVO.ST",
+            "name": "Evolution AB (publ)",
+            "exchange": "Stockholm",
+            "degiro_exchange": "Nasdaq Stockholm",
+            "region": "europe",
+            "currency": "SEK",
+            "type": "stock",
+            "trades": 17
+          },
+          {
+            "symbol": "RR.L",
+            "name": "Rolls-Royce Holdings plc",
+            "exchange": "LSE",
+            "degiro_exchange": "London Stock Exchange",
+            "region": "europe",
+            "currency": "GBP",
             "type": "stock",
             "trades": 16
           },
           {
-            "symbol": "TEVA",
-            "name": "Teva Pharmaceutical Industries Limited",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 15
-          },
-          {
-            "symbol": "AVGO",
-            "name": "Broadcom Inc.",
+            "symbol": "SHOP",
+            "name": "Shopify Inc.",
             "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 15
-          },
-          {
-            "symbol": "GE",
-            "name": "GE Aerospace",
-            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 14
           },
           {
-            "symbol": "AMAT",
-            "name": "Applied Materials, Inc.",
+            "symbol": "ARGX.BR",
+            "name": "argenx SE",
+            "exchange": "Brussels",
+            "degiro_exchange": "Euronext Brussels",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 14
+          },
+          {
+            "symbol": "PME.AX",
+            "name": "Pro Medicus Limited",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
+            "type": "stock",
+            "trades": 13
+          },
+          {
+            "symbol": "0175.HK",
+            "name": "Geely Automobile Holdings Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 12
+          },
+          {
+            "symbol": "6857.T",
+            "name": "Advantest Corporation",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 12
+          },
+          {
+            "symbol": "VER.VI",
+            "name": "VERBUND AG",
+            "exchange": "Vienna",
+            "degiro_exchange": "Vienna Stock Exchange",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "0981.HK",
+            "name": "Semiconductor Manufacturing International Corporation",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "MU",
+            "name": "Micron Technology, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 11
+          },
+          {
+            "symbol": "1211.HK",
+            "name": "BYD Company Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 10
+          },
+          {
+            "symbol": "FMG.AX",
+            "name": "Fortescue Ltd",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
+            "type": "stock",
+            "trades": 9
+          },
+          {
+            "symbol": "CDR.WA",
+            "name": "CD Projekt Red S.A.",
+            "exchange": "Warsaw",
+            "degiro_exchange": "Warsaw Stock Exchange",
+            "region": "europe",
+            "currency": "PLN",
+            "type": "stock",
+            "trades": 9
+          },
+          {
+            "symbol": "PPC.AT",
+            "name": "Public Power Corporation S.A.",
+            "exchange": "Athens",
+            "degiro_exchange": "Euronext Athens",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "2382.HK",
+            "name": "Sunny Optical Technology (Group) Company Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "BIRG.IR",
+            "name": "Bank of Ireland Group plc",
+            "exchange": "Irish",
+            "degiro_exchange": "Euronext Dublin",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "CNQ.TO",
+            "name": "Canadian Natural Resources Limited",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "7011.T",
+            "name": "Mitsubishi Heavy Industries, Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "ASM.AS",
+            "name": "ASM International NV",
+            "exchange": "Amsterdam",
+            "degiro_exchange": "Euronext Amsterdam",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "UCG.MI",
+            "name": "UniCredit S.p.A.",
+            "exchange": "Milan",
+            "degiro_exchange": "Euronext Milan",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "KOG.OL",
+            "name": "Kongsberg Gruppen ASA",
+            "exchange": "Oslo",
+            "degiro_exchange": "Oslo Bors",
+            "region": "europe",
+            "currency": "NOK",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "AAL.L",
+            "name": "Anglo American plc",
+            "exchange": "LSE",
+            "degiro_exchange": "London Stock Exchange",
+            "region": "europe",
+            "currency": "GBP",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "0992.HK",
+            "name": "Lenovo Group Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 4
           },
           {
             "symbol": "F",
             "name": "Ford Motor Company",
             "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
-            "trades": 11
+            "trades": 4
           },
           {
-            "symbol": "BHC",
-            "name": "Bausch Health Companies Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
+            "symbol": "LDO.MI",
+            "name": "Leonardo S.p.a.",
+            "exchange": "Milan",
+            "degiro_exchange": "Euronext Milan",
+            "region": "europe",
+            "currency": "EUR",
             "type": "stock",
-            "trades": 9
+            "trades": 4
           },
           {
-            "symbol": "MELI",
-            "name": "MercadoLibre, Inc.",
+            "symbol": "LRCX",
+            "name": "Lam Research Corporation",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
-            "trades": 9
-          },
-          {
-            "symbol": "META",
-            "name": "Meta Platforms, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 9
-          },
-          {
-            "symbol": "NOW",
-            "name": "ServiceNow, Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 8
-          },
-          {
-            "symbol": "LLY",
-            "name": "Eli Lilly and Company",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 7
-          },
-          {
-            "symbol": "XOM",
-            "name": "ExxonMobil Holdings Corporation",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 7
-          },
-          {
-            "symbol": "GILD",
-            "name": "Gilead Sciences, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 7
+            "trades": 4
           },
           {
             "symbol": "INTC",
             "name": "Intel Corporation",
             "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 7
-          },
-          {
-            "symbol": "MRK",
-            "name": "Merck & Co., Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 6
-          },
-          {
-            "symbol": "BABA",
-            "name": "Alibaba Group Holding Limited",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 6
-          },
-          {
-            "symbol": "AMZN",
-            "name": "Amazon.com, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 5
-          },
-          {
-            "symbol": "BA",
-            "name": "The Boeing Company",
-            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "ADBE",
-            "name": "Adobe Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "6098.T",
+            "name": "Recruit Holdings Co., Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "ASML.AS",
-            "name": "ASML Holding N.V.",
-            "exchange": "Amsterdam",
+            "symbol": "GMAB.CO",
+            "name": "Genmab A/S",
+            "exchange": "Copenhagen",
+            "degiro_exchange": "Nasdaq Copenhagen",
+            "region": "europe",
+            "currency": "DKK",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "STMPA.PA",
+            "name": "STMicroelectronics N.V.",
+            "exchange": "Paris",
+            "degiro_exchange": "Euronext Paris",
+            "region": "europe",
             "currency": "EUR",
             "type": "stock",
-            "trades": 4
+            "trades": 3
+          },
+          {
+            "symbol": "NFLX",
+            "name": "Netflix, Inc.",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "META",
+            "name": "Meta Platforms, Inc.",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "7735.T",
+            "name": "SCREEN Holdings Co., Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "GLE.PA",
+            "name": "Société Générale Société anonyme",
+            "exchange": "Paris",
+            "degiro_exchange": "Euronext Paris",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "ABX.TO",
+            "name": "Barrick Mining Corporation",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "6981.T",
+            "name": "Murata Manufacturing Co., Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "ANET",
+            "name": "Arista Networks, Inc.",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "BESI.AS",
+            "name": "BE Semiconductor Industries N.V.",
+            "exchange": "Amsterdam",
+            "degiro_exchange": "Euronext Amsterdam",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "NESTE.HE",
+            "name": "Neste Oyj",
+            "exchange": "Helsinki",
+            "degiro_exchange": "Nasdaq Helsinki",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "BHC",
+            "name": "Bausch Health Companies Inc.",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "2020.HK",
+            "name": "ANTA Sports Products Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "NHY.OL",
+            "name": "Norsk Hydro ASA",
+            "exchange": "Oslo",
+            "degiro_exchange": "Oslo Bors",
+            "region": "europe",
+            "currency": "NOK",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "SU.TO",
+            "name": "Suncor Energy Inc.",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
+            "type": "stock",
+            "trades": 2
           },
           {
             "symbol": "CVX",
             "name": "Chevron Corporation",
             "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 4
-          },
-          {
-            "symbol": "RMS.PA",
-            "name": "Hermès International Société en commandite par actions",
-            "exchange": "Paris",
-            "currency": "EUR",
-            "type": "stock",
-            "trades": 4
-          },
-          {
-            "symbol": "T",
-            "name": "AT&T Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 4
-          },
-          {
-            "symbol": "ORCL",
-            "name": "Oracle Corporation",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 4
-          },
-          {
-            "symbol": "BAYN.DE",
-            "name": "Bayer Aktiengesellschaft",
-            "exchange": "XETRA",
-            "currency": "EUR",
-            "type": "stock",
-            "trades": 4
-          },
-          {
-            "symbol": "BIDU",
-            "name": "Baidu, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 3
-          },
-          {
-            "symbol": "NVO",
-            "name": "Novo Nordisk A/S",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 3
-          },
-          {
-            "symbol": "COST",
-            "name": "Costco Wholesale Corporation",
-            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "KLAC",
-            "name": "KLA Corporation",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "EQNR.OL",
+            "name": "Equinor ASA",
+            "exchange": "Oslo",
+            "degiro_exchange": "Oslo Bors",
+            "region": "europe",
+            "currency": "NOK",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "CFR.SW",
-            "name": "Compagnie Financière Richemont SA",
-            "exchange": "Swiss",
-            "currency": "CHF",
-            "type": "stock",
-            "trades": 2
-          },
-          {
-            "symbol": "VRTX",
-            "name": "Vertex Pharmaceuticals Incorporated",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 2
-          },
-          {
-            "symbol": "TSM",
-            "name": "Taiwan Semiconductor Manufacturing Company Limited",
+            "symbol": "XOM",
+            "name": "ExxonMobil Holdings Corporation",
             "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "IBM",
-            "name": "International Business Machines Corporation",
-            "exchange": "NYSE",
-            "currency": "USD",
+            "symbol": "WDS.AX",
+            "name": "Woodside Energy Group Ltd",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "9984.T",
+            "name": "SoftBank Group Corp.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "KGH.WA",
+            "name": "KGHM Polska Miedz S.A.",
+            "exchange": "Warsaw",
+            "degiro_exchange": "Warsaw Stock Exchange",
+            "region": "europe",
+            "currency": "PLN",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "CSL.AX",
+            "name": "CSL Limited",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
             "type": "stock",
             "trades": 2
           }
@@ -4364,73 +5562,73 @@
             "date": "2026-04-08",
             "targets": {
               "MU": 0.3333,
-              "LRCX": 0.3333,
-              "AMAT": 0.3333
+              "CLS.TO": 0.3333,
+              "LRCX": 0.3333
             },
-            "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: MU +296%, LRCX +176%, AMAT +127%"
+            "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: MU +296%, CLS.TO +188%, LRCX +176%"
           },
           {
             "date": "2026-04-30",
             "targets": {
               "MU": 0.3333,
               "INTC": 0.3333,
-              "LRCX": 0.3333
+              "6857.T": 0.3333
             },
-            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +335%, INTC +232%, LRCX +156%"
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +335%, INTC +232%, 6857.T +188%"
           },
           {
             "date": "2026-05-29",
             "targets": {
               "MU": 0.3333,
               "INTC": 0.3333,
-              "AMD": 0.3333
+              "6981.T": 0.3333
             },
-            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +586%, INTC +320%, AMD +237%"
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +586%, INTC +320%, 6981.T +252%"
           },
           {
             "date": "2026-06-30",
             "targets": {
               "MU": 0.3333,
               "INTC": 0.3333,
-              "LRCX": 0.3333
+              "6981.T": 0.3333
             },
-            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +576%, INTC +409%, LRCX +251%"
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +576%, INTC +409%, 6981.T +318%"
           },
           {
             "date": "2026-07-31",
             "targets": {
               "MU": 0.3333,
               "INTC": 0.3333,
-              "AMD": 0.3333
+              "6981.T": 0.3333
             },
-            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +355%, INTC +217%, AMD +131%"
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +355%, INTC +217%, 6981.T +182%"
           },
           {
             "date": "2026-08-31",
             "targets": {
               "MU": 0.3333,
-              "INTC": 0.3333,
-              "AMD": 0.3333
+              "0992.HK": 0.3333,
+              "INTC": 0.3333
             },
-            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +419%, INTC +184%, AMD +165%"
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +419%, 0992.HK +205%, INTC +184%"
           },
           {
             "date": "2026-09-30",
             "targets": {
               "MU": 0.3333,
-              "AMD": 0.3333,
-              "INTC": 0.3333
+              "0992.HK": 0.3333,
+              "AMD": 0.3333
             },
-            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +406%, AMD +256%, INTC +225%"
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +406%, 0992.HK +259%, AMD +256%"
           },
           {
             "date": "2026-10-30",
             "targets": {
               "MU": 0.3333,
-              "AMD": 0.3333,
-              "TEVA": 0.3333
+              "6098.T": 0.3333,
+              "GMAB.CO": 0.3333
             },
-            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +189%, AMD +73%, TEVA +72%"
+            "reason": "monthly momentum rotation: top-3 blended 6/12m momentum: MU +189%, 6098.T +164%, GMAB.CO +121%"
           },
           {
             "date": "2026-11-19",
@@ -4445,11 +5643,11 @@
           {
             "date": "2026-12-01",
             "targets": {
-              "BAYN.DE": 0.3333,
-              "AMD": 0.3333,
-              "BHC": 0.3333
+              "GMAB.CO": 0.3333,
+              "6098.T": 0.3333,
+              "CSL.AX": 0.3333
             },
-            "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: BAYN.DE +67%, AMD +59%, BHC +58%"
+            "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: GMAB.CO +123%, 6098.T +96%, CSL.AX +71%"
           },
           {
             "date": "2026-12-10",
@@ -4458,7 +5656,7 @@
           }
         ],
         "live": {
-          "status": "cash - awaiting first open-hours run",
+          "status": "cash - awaiting first signal",
           "cash_chf": 136690.3,
           "nav_chf": 136690.3,
           "positions": {},
@@ -4467,11 +5665,68 @@
               "date": "2026-12-11",
               "nav_chf": 136690.3,
               "note": "baseline (cash)"
+            },
+            {
+              "date": "2026-12-14",
+              "nav_chf": 136690.3,
+              "note": "us session run"
             }
           ],
           "trades": [],
-          "return_since_start_pct": null,
-          "last_rebalance": null
+          "return_since_start_pct": 0.0,
+          "last_rebalance": null,
+          "pending_plan": null,
+          "last_completed_plan": null
+        },
+        "comparison_vs_previous": {
+          "previous_run_95_names_flat_fees": {
+            "total_return_pct": 713.15,
+            "return_multiple_vs_sp500": 4.295,
+            "ending_wealth_multiple_vs_sp500": 3.057,
+            "wealth_multiple": 8.132,
+            "final_chf": 1108142.33,
+            "cagr_pct": 23.33,
+            "max_drawdown_pct": -48.44,
+            "sharpe": 0.739,
+            "volatility_pct": 38.53,
+            "alpha_vs_sp500_annual_pct": 18.41,
+            "trade_count": 444,
+            "trade_win_rate_pct": 59.3,
+            "monthly_win_rate_pct": 57.5,
+            "total_fees_chf": 178907.98
+          },
+          "expanded_universe_degiro_fees": {
+            "total_return_pct": 397.93,
+            "return_multiple_vs_sp500": 2.397,
+            "ending_wealth_multiple_vs_sp500": 1.872,
+            "wealth_multiple": 4.979,
+            "final_chf": 677232.15,
+            "cagr_pct": 17.42,
+            "max_drawdown_pct": -55.34,
+            "sharpe": 0.631,
+            "volatility_pct": 35.63,
+            "alpha_vs_sp500_annual_pct": 15.6,
+            "trade_count": 458,
+            "trade_win_rate_pct": 62.0,
+            "monthly_win_rate_pct": 55.8,
+            "total_fees_chf": 100216.43
+          },
+          "old_universe_degiro_fees": {
+            "total_return_pct": 698.22,
+            "return_multiple_vs_sp500": 4.205,
+            "ending_wealth_multiple_vs_sp500": 3.0,
+            "wealth_multiple": 7.982,
+            "final_chf": 1087782.34,
+            "cagr_pct": 23.1,
+            "max_drawdown_pct": -48.43,
+            "sharpe": 0.734,
+            "volatility_pct": 38.52,
+            "alpha_vs_sp500_annual_pct": 18.21,
+            "trade_count": 444,
+            "trade_win_rate_pct": 59.3,
+            "monthly_win_rate_pct": 57.5,
+            "total_fees_chf": 177189.75
+          }
         },
         "next_signal": {
           "signal_date": "2026-12-11",
@@ -4500,14 +5755,14 @@
           "start": "2016-12-12",
           "end": "2026-12-11",
           "years": 10.0,
-          "start_chf": 136186.06,
-          "final_chf": 1717184.53,
-          "total_return_pct": 1160.91,
-          "wealth_multiple": 12.609,
+          "start_chf": 136184.84,
+          "final_chf": 1716743.46,
+          "total_return_pct": 1160.6,
+          "wealth_multiple": 12.606,
           "cagr_pct": 28.86,
           "volatility_pct": 45.32,
           "sharpe": 0.79,
-          "sortino": 1.098,
+          "sortino": 1.097,
           "max_drawdown_pct": -55.96,
           "max_drawdown_trough_date": "2023-03-13",
           "monthly_win_rate_pct": 58.3,
@@ -4516,515 +5771,524 @@
           "calendar_year_returns_pct": {
             "2016": 3.53,
             "2017": 105.76,
-            "2018": -5.62,
-            "2019": 65.7,
-            "2020": 29.41,
+            "2018": -5.63,
+            "2019": 65.69,
+            "2020": 29.39,
             "2021": 68.75,
             "2022": -48.3,
-            "2023": 117.12,
+            "2023": 117.11,
             "2024": 71.26,
-            "2025": 4.82,
+            "2025": 4.81,
             "2026": -13.98
           },
           "trade_count": 130,
           "round_trips_closed": 65,
           "trade_win_rate_pct": 60.0,
           "beta_vs_sp500": 0.852,
-          "alpha_vs_sp500_annual_pct": 25.76,
-          "return_multiple_vs_sp500": 6.992,
-          "ending_wealth_multiple_vs_sp500": 4.74,
+          "alpha_vs_sp500_annual_pct": 25.75,
+          "return_multiple_vs_sp500": 6.99,
+          "ending_wealth_multiple_vs_sp500": 4.738,
           "excess_cagr_vs_sp500_pct": 18.58,
-          "total_fees_chf": 201789.16,
-          "final_holdings": {}
+          "total_fees_chf": 201890.25,
+          "fees_breakdown_chf": {
+            "degiro_commission_handling_chf": 404.76,
+            "autofx_chf": 201485.54,
+            "transaction_tax_chf": 0.0
+          },
+          "deferred_order_events": 0,
+          "final_holdings": {},
+          "trades_by_region": {
+            "europe": 130
+          }
         },
         "backtest_equity_curve_monthly": [
           [
             "2016-12-12",
-            136186.06
+            136184.84
           ],
           [
             "2016-12-30",
-            140988.25
+            140987.03
           ],
           [
             "2017-01-31",
-            151279.08
+            151277.86
           ],
           [
             "2017-02-28",
-            177321.04
+            177319.82
           ],
           [
             "2017-03-31",
-            185248.25
+            185247.03
           ],
           [
             "2017-04-28",
-            197589.48
+            197588.26
           ],
           [
             "2017-05-31",
-            213273.68
+            213272.46
           ],
           [
             "2017-06-30",
-            195084.54
+            195083.32
           ],
           [
             "2017-07-31",
-            221261.57
+            221260.35
           ],
           [
             "2017-08-31",
-            228421.93
+            228420.7
           ],
           [
             "2017-09-29",
-            229528.32
+            229527.1
           ],
           [
             "2017-10-31",
-            267736.66
+            267735.43
           ],
           [
             "2017-11-30",
-            278798.58
+            278797.36
           ],
           [
             "2017-12-29",
-            290102.98
+            290101.76
           ],
           [
             "2018-01-31",
-            342035.92
+            342034.69
           ],
           [
             "2018-02-28",
-            302083.93
+            302079.65
           ],
           [
             "2018-03-29",
-            246213.46
+            246202.88
           ],
           [
             "2018-04-30",
-            263075.46
+            263061.31
           ],
           [
             "2018-05-31",
-            298845.57
+            298831.42
           ],
           [
             "2018-06-29",
-            312905.35
+            312891.2
           ],
           [
             "2018-07-31",
-            327221.05
+            327206.9
           ],
           [
             "2018-08-31",
-            377636.49
+            377622.34
           ],
           [
             "2018-09-28",
-            376590.99
+            376576.84
           ],
           [
             "2018-10-31",
-            293795.43
+            293777.8
           ],
           [
             "2018-11-30",
-            271511.79
+            271492.61
           ],
           [
             "2018-12-31",
-            273788.81
+            273768.37
           ],
           [
             "2019-01-31",
-            286852.81
+            286832.37
           ],
           [
             "2019-02-28",
-            295207.52
+            295184.04
           ],
           [
             "2019-03-29",
-            322900.47
+            322873.8
           ],
           [
             "2019-04-30",
-            381761.27
+            381727.82
           ],
           [
             "2019-05-31",
-            297826.81
+            297803.02
           ],
           [
             "2019-06-28",
-            334315.09
+            334281.86
           ],
           [
             "2019-07-31",
-            380358.18
+            380319.46
           ],
           [
             "2019-08-30",
-            332178.37
+            332142.81
           ],
           [
             "2019-09-30",
-            333347.63
+            333304.3
           ],
           [
             "2019-10-31",
-            370949.99
+            370902.1
           ],
           [
             "2019-11-29",
-            424894.31
+            424839.89
           ],
           [
             "2019-12-31",
-            453656.71
+            453598.81
           ],
           [
             "2020-01-31",
-            500233.44
+            500169.89
           ],
           [
             "2020-02-28",
-            384028.46
+            383976.61
           ],
           [
             "2020-03-31",
-            368992.07
+            368929.19
           ],
           [
             "2020-04-30",
-            389684.58
+            389621.7
           ],
           [
             "2020-05-29",
-            399908.63
+            399833.91
           ],
           [
             "2020-06-30",
-            460354.33
+            460268.89
           ],
           [
             "2020-07-31",
-            488960.55
+            488865.19
           ],
           [
             "2020-08-31",
-            657143.41
+            657023.98
           ],
           [
             "2020-09-30",
-            508290.97
+            508190.31
           ],
           [
             "2020-10-30",
-            448679.5
+            448582.61
           ],
           [
             "2020-11-30",
-            530114.47
+            530000.2
           ],
           [
             "2020-12-31",
-            587060.47
+            586932.15
           ],
           [
             "2021-01-29",
-            604066.21
+            603934.53
           ],
           [
             "2021-02-26",
-            600894.24
+            600763.18
           ],
           [
             "2021-03-31",
-            618610.63
+            618472.67
           ],
           [
             "2021-04-30",
-            666196.65
+            666045.69
           ],
           [
             "2021-05-28",
-            631072.38
+            630928.93
           ],
           [
             "2021-06-30",
-            772289.83
+            772116.21
           ],
           [
             "2021-07-30",
-            816358.6
+            816175.57
           ],
           [
             "2021-08-31",
-            929746.67
+            929539.41
           ],
           [
             "2021-09-30",
-            817116.93
+            816933.74
           ],
           [
             "2021-10-29",
-            946004.4
+            945793.67
           ],
           [
             "2021-11-30",
-            1028800.67
+            1028572.25
           ],
           [
             "2021-12-31",
-            990681.87
+            990456.73
           ],
           [
             "2022-01-31",
-            605634.43
+            605493.87
           ],
           [
             "2022-02-28",
-            591891.32
+            591749.63
           ],
           [
             "2022-03-31",
-            592735.61
+            592594.59
           ],
           [
             "2022-04-29",
-            554793.65
+            554642.32
           ],
           [
             "2022-05-31",
-            527684.76
+            527560.73
           ],
           [
             "2022-06-30",
-            516761.76
+            516648.73
           ],
           [
             "2022-07-29",
-            512212.97
+            512093.64
           ],
           [
             "2022-08-31",
-            512212.97
+            512093.64
           ],
           [
             "2022-09-30",
-            512212.97
+            512093.64
           ],
           [
             "2022-10-31",
-            512212.97
+            512093.64
           ],
           [
             "2022-11-30",
-            512212.97
+            512093.64
           ],
           [
             "2022-12-30",
-            512212.97
+            512093.64
           ],
           [
             "2023-01-31",
-            519904.63
+            519781.92
           ],
           [
             "2023-02-28",
-            532068.6
+            531943.05
           ],
           [
             "2023-03-31",
-            637444.42
+            637292.04
           ],
           [
             "2023-04-28",
-            625394.28
+            625244.74
           ],
           [
             "2023-05-31",
-            792680.44
+            792491.46
           ],
           [
             "2023-06-30",
-            934434.22
+            934211.83
           ],
           [
             "2023-07-31",
-            1003338.19
+            1003099.56
           ],
           [
             "2023-08-31",
-            958821.58
+            958593.43
           ],
           [
             "2023-09-29",
-            847018.12
+            846816.33
           ],
           [
             "2023-10-31",
-            741740.7
+            741563.73
           ],
           [
             "2023-11-30",
-            963546.14
+            963316.88
           ],
           [
             "2023-12-29",
-            1112093.11
+            1111828.83
           ],
           [
             "2024-01-31",
-            1186461.43
+            1186179.62
           ],
           [
             "2024-02-29",
-            1339631.27
+            1339313.35
           ],
           [
             "2024-03-28",
-            1439160.32
+            1438818.94
           ],
           [
             "2024-04-30",
-            1291604.6
+            1291298.0
           ],
           [
             "2024-05-31",
-            1385866.18
+            1385537.37
           ],
           [
             "2024-06-28",
-            1745453.63
+            1745040.04
           ],
           [
             "2024-07-31",
-            1537979.18
+            1537614.5
           ],
           [
             "2024-08-30",
-            1444230.49
+            1443886.28
           ],
           [
             "2024-09-30",
-            1559014.12
+            1558641.26
           ],
           [
             "2024-10-31",
-            1556081.27
+            1555709.1
           ],
           [
             "2024-11-29",
-            1798763.41
+            1798334.02
           ],
           [
             "2024-12-31",
-            1904570.62
+            1904116.29
           ],
           [
             "2025-01-31",
-            2010484.73
+            2010005.43
           ],
           [
             "2025-02-28",
-            1649466.35
+            1649072.16
           ],
           [
             "2025-03-31",
-            1413836.88
+            1413464.75
           ],
           [
             "2025-04-30",
-            1398293.88
+            1397930.75
           ],
           [
             "2025-05-30",
-            1357439.88
+            1357083.18
           ],
           [
             "2025-06-30",
-            1548795.06
+            1548390.21
           ],
           [
             "2025-07-31",
-            1742180.22
+            1741726.71
           ],
           [
             "2025-08-29",
-            1694877.8
+            1694436.19
           ],
           [
             "2025-09-30",
-            1912944.99
+            1912448.51
           ],
           [
             "2025-10-31",
-            2204274.02
+            2203704.23
           ],
           [
             "2025-11-28",
-            2039053.76
+            2038525.55
           ],
           [
             "2025-12-31",
-            1996302.81
+            1995785.35
           ],
           [
             "2026-01-30",
-            1960680.72
+            1960172.22
           ],
           [
             "2026-02-27",
-            1782089.58
+            1781626.02
           ],
           [
             "2026-03-31",
-            1508430.65
+            1508045.04
           ],
           [
             "2026-04-30",
-            1953594.84
+            1953086.46
           ],
           [
             "2026-05-29",
-            2648909.86
+            2648197.75
           ],
           [
             "2026-06-30",
-            2553911.69
+            2553228.46
           ],
           [
             "2026-07-31",
-            2069481.45
+            2068888.09
           ],
           [
             "2026-08-31",
-            2357840.86
+            2357211.52
           ],
           [
             "2026-09-30",
-            2616259.17
+            2615553.59
           ],
           [
             "2026-10-30",
-            2032334.73
+            2031801.42
           ],
           [
             "2026-11-30",
-            1717184.53
+            1716743.46
           ],
           [
             "2026-12-11",
-            1717184.53
+            1716743.46
           ]
         ],
         "instruments_used": [
@@ -5032,6 +6296,8 @@
             "symbol": "LQQ.PA",
             "name": "Amundi Nasdaq-100 Daily (2x) Leveraged UCITS ETF",
             "exchange": "Paris",
+            "degiro_exchange": "Euronext Paris",
+            "region": "europe",
             "currency": "EUR",
             "type": "UCITS ETP/ETF",
             "trades": 52
@@ -5040,6 +6306,8 @@
             "symbol": "QQQ3.L",
             "name": "WisdomTree NASDAQ 100 3x Daily Leveraged",
             "exchange": "LSE",
+            "degiro_exchange": "London Stock Exchange",
+            "region": "europe",
             "currency": "USD",
             "type": "UCITS ETP/ETF",
             "trades": 46
@@ -5048,6 +6316,8 @@
             "symbol": "ZGLD.SW",
             "name": "Swisscanto (CH) Gold ETF (physical, CHF)",
             "exchange": "Swiss",
+            "degiro_exchange": "SIX Swiss Exchange",
+            "region": "europe",
             "currency": "CHF",
             "type": "UCITS ETP/ETF",
             "trades": 32
@@ -5138,7 +6408,7 @@
           }
         ],
         "live": {
-          "status": "cash - awaiting first open-hours run",
+          "status": "cash - awaiting first signal",
           "cash_chf": 136690.3,
           "nav_chf": 136690.3,
           "positions": {},
@@ -5147,11 +6417,53 @@
               "date": "2026-12-11",
               "nav_chf": 136690.3,
               "note": "baseline (cash)"
+            },
+            {
+              "date": "2026-12-14",
+              "nav_chf": 136690.3,
+              "note": "us session run"
             }
           ],
           "trades": [],
-          "return_since_start_pct": null,
-          "last_rebalance": null
+          "return_since_start_pct": 0.0,
+          "last_rebalance": null,
+          "pending_plan": null,
+          "last_completed_plan": null
+        },
+        "comparison_vs_previous": {
+          "previous_run_95_names_flat_fees": {
+            "total_return_pct": 1160.91,
+            "return_multiple_vs_sp500": 6.992,
+            "ending_wealth_multiple_vs_sp500": 4.74,
+            "wealth_multiple": 12.609,
+            "final_chf": 1717184.53,
+            "cagr_pct": 28.86,
+            "max_drawdown_pct": -55.96,
+            "sharpe": 0.79,
+            "volatility_pct": 45.32,
+            "alpha_vs_sp500_annual_pct": 25.76,
+            "trade_count": 130,
+            "trade_win_rate_pct": 60.0,
+            "monthly_win_rate_pct": 58.3,
+            "total_fees_chf": 201789.16
+          },
+          "expanded_universe_degiro_fees": {
+            "total_return_pct": 1160.6,
+            "return_multiple_vs_sp500": 6.99,
+            "ending_wealth_multiple_vs_sp500": 4.738,
+            "wealth_multiple": 12.606,
+            "final_chf": 1716743.46,
+            "cagr_pct": 28.86,
+            "max_drawdown_pct": -55.96,
+            "sharpe": 0.79,
+            "volatility_pct": 45.32,
+            "alpha_vs_sp500_annual_pct": 25.75,
+            "trade_count": 130,
+            "trade_win_rate_pct": 60.0,
+            "monthly_win_rate_pct": 58.3,
+            "total_fees_chf": 201890.25
+          },
+          "note": "S2 trades only QQQ3.L / LQQ.PA / ZGLD.SW - universe expansion does not affect it; change vs previous run = Degiro per-exchange fees + holiday-aware fills"
         },
         "next_signal": {
           "signal_date": "2026-12-11",
@@ -5184,531 +6496,542 @@
           "start": "2016-12-12",
           "end": "2026-12-11",
           "years": 10.0,
-          "start_chf": 136229.49,
-          "final_chf": 953896.54,
-          "total_return_pct": 600.21,
-          "wealth_multiple": 7.002,
-          "cagr_pct": 21.49,
-          "volatility_pct": 34.68,
-          "sharpe": 0.737,
-          "sortino": 1.032,
-          "max_drawdown_pct": -48.14,
+          "start_chf": 136046.34,
+          "final_chf": 666642.58,
+          "total_return_pct": 390.01,
+          "wealth_multiple": 4.9,
+          "cagr_pct": 17.23,
+          "volatility_pct": 35.41,
+          "sharpe": 0.628,
+          "sortino": 0.875,
+          "max_drawdown_pct": -48.97,
           "max_drawdown_trough_date": "2020-03-16",
-          "monthly_win_rate_pct": 60.8,
-          "best_month_pct": 27.99,
-          "worst_month_pct": -23.98,
+          "monthly_win_rate_pct": 64.2,
+          "best_month_pct": 31.21,
+          "worst_month_pct": -29.94,
           "calendar_year_returns_pct": {
-            "2016": 8.4,
-            "2017": 44.81,
-            "2018": 5.21,
-            "2019": 41.22,
-            "2020": 34.93,
-            "2021": 30.7,
-            "2022": -35.09,
-            "2023": 54.07,
-            "2024": 58.84,
-            "2025": -0.77,
-            "2026": 7.99
+            "2016": 0.71,
+            "2017": 23.64,
+            "2018": 0.21,
+            "2019": 40.27,
+            "2020": 46.69,
+            "2021": 28.4,
+            "2022": -38.76,
+            "2023": 77.6,
+            "2024": 29.11,
+            "2025": 41.08,
+            "2026": -24.97
           },
-          "trade_count": 1014,
-          "round_trips_closed": 557,
-          "trade_win_rate_pct": 62.5,
-          "beta_vs_sp500": 0.838,
-          "alpha_vs_sp500_annual_pct": 15.7,
-          "return_multiple_vs_sp500": 3.615,
-          "ending_wealth_multiple_vs_sp500": 2.632,
-          "excess_cagr_vs_sp500_pct": 11.21,
-          "total_fees_chf": 216728.02,
-          "final_holdings": {}
+          "trade_count": 1029,
+          "round_trips_closed": 556,
+          "trade_win_rate_pct": 61.0,
+          "beta_vs_sp500": 0.724,
+          "alpha_vs_sp500_annual_pct": 13.72,
+          "return_multiple_vs_sp500": 2.349,
+          "ending_wealth_multiple_vs_sp500": 1.842,
+          "excess_cagr_vs_sp500_pct": 6.95,
+          "total_fees_chf": 197886.2,
+          "fees_breakdown_chf": {
+            "degiro_commission_handling_chf": 4177.39,
+            "autofx_chf": 174133.01,
+            "transaction_tax_chf": 19576.01
+          },
+          "deferred_order_events": 27,
+          "final_holdings": {},
+          "trades_by_region": {
+            "europe": 527,
+            "us": 259,
+            "asia": 243
+          }
         },
         "backtest_equity_curve_monthly": [
           [
             "2016-12-12",
-            136229.49
+            136046.34
           ],
           [
             "2016-12-30",
-            147679.32
+            137018.36
           ],
           [
             "2017-01-31",
-            150286.67
+            139233.06
           ],
           [
             "2017-02-28",
-            159038.48
+            149217.35
           ],
           [
             "2017-03-31",
-            164521.2
+            151147.46
           ],
           [
             "2017-04-28",
-            175999.67
+            151399.95
           ],
           [
             "2017-05-31",
-            191279.1
+            159713.03
           ],
           [
             "2017-06-30",
-            177849.74
+            131410.06
           ],
           [
             "2017-07-31",
-            190187.11
+            142073.49
           ],
           [
             "2017-08-31",
-            196503.09
+            148023.28
           ],
           [
             "2017-09-29",
-            197647.03
+            149497.77
           ],
           [
             "2017-10-31",
-            210396.28
+            162116.31
           ],
           [
             "2017-11-30",
-            210983.79
+            163969.11
           ],
           [
             "2017-12-29",
-            213854.67
+            169404.68
           ],
           [
             "2018-01-31",
-            228573.43
+            189224.19
           ],
           [
             "2018-02-28",
-            228741.01
+            182845.61
           ],
           [
             "2018-03-29",
-            205648.79
+            158469.78
           ],
           [
             "2018-04-30",
-            211819.96
+            168740.93
           ],
           [
             "2018-05-31",
-            230095.84
+            173661.35
           ],
           [
             "2018-06-29",
-            232843.78
+            174691.58
           ],
           [
             "2018-07-31",
-            232873.79
+            182975.94
           ],
           [
             "2018-08-31",
-            273553.42
+            210088.36
           ],
           [
             "2018-09-28",
-            291323.61
+            219735.15
           ],
           [
             "2018-10-31",
-            233209.61
+            172690.57
           ],
           [
             "2018-11-30",
-            223993.31
+            169162.0
           ],
           [
             "2018-12-31",
-            225000.51
+            169757.69
           ],
           [
             "2019-01-31",
-            235746.1
+            177853.69
           ],
           [
             "2019-02-28",
-            242784.33
+            178299.91
           ],
           [
             "2019-03-29",
-            254408.42
+            189917.45
           ],
           [
             "2019-04-30",
-            274017.98
+            207349.34
           ],
           [
             "2019-05-31",
-            234039.18
+            172690.01
           ],
           [
             "2019-06-28",
-            249424.69
+            187691.83
           ],
           [
             "2019-07-31",
-            268026.16
+            206354.06
           ],
           [
             "2019-08-30",
-            265847.32
+            186865.66
           ],
           [
             "2019-09-30",
-            267277.86
+            185613.46
           ],
           [
             "2019-10-31",
-            286717.77
+            201833.99
           ],
           [
             "2019-11-29",
-            306226.97
+            219545.07
           ],
           [
             "2019-12-31",
-            317748.74
+            238124.16
           ],
           [
             "2020-01-31",
-            359134.37
+            261220.1
           ],
           [
             "2020-02-28",
-            299109.39
+            219093.0
           ],
           [
             "2020-03-31",
-            230577.29
+            166280.79
           ],
           [
             "2020-04-30",
-            273457.27
+            197186.87
           ],
           [
             "2020-05-29",
-            282284.07
+            206220.27
           ],
           [
             "2020-06-30",
-            325805.83
+            219189.28
           ],
           [
             "2020-07-31",
-            346751.51
+            239172.2
           ],
           [
             "2020-08-31",
-            434158.66
+            299842.19
           ],
           [
             "2020-09-30",
-            356431.8
+            249427.1
           ],
           [
             "2020-10-30",
-            331723.58
+            253281.51
           ],
           [
             "2020-11-30",
-            392475.45
+            332332.02
           ],
           [
             "2020-12-31",
-            428743.57
+            349294.74
           ],
           [
             "2021-01-29",
-            459391.46
+            354604.11
           ],
           [
             "2021-02-26",
-            459043.11
+            356266.04
           ],
           [
             "2021-03-31",
-            487215.83
+            381215.2
           ],
           [
             "2021-04-30",
-            499165.13
+            427145.75
           ],
           [
             "2021-05-28",
-            468210.92
+            399683.28
           ],
           [
             "2021-06-30",
-            532823.36
+            461205.76
           ],
           [
             "2021-07-30",
-            533609.9
+            469608.8
           ],
           [
             "2021-08-31",
-            592204.11
+            490887.24
           ],
           [
             "2021-09-30",
-            520508.63
+            433789.61
           ],
           [
             "2021-10-29",
-            545724.36
+            438145.41
           ],
           [
             "2021-11-30",
-            555747.37
+            444812.99
           ],
           [
             "2021-12-31",
-            560374.29
+            448499.28
           ],
           [
             "2022-01-31",
-            426001.22
+            340951.37
           ],
           [
             "2022-02-28",
-            398466.72
+            299122.81
           ],
           [
             "2022-03-31",
-            397830.56
+            303055.13
           ],
           [
             "2022-04-29",
-            397756.66
+            296824.6
           ],
           [
             "2022-05-31",
-            378373.67
+            282355.61
           ],
           [
             "2022-06-30",
-            370563.67
+            276525.61
           ],
           [
             "2022-07-29",
-            365053.9
+            272413.47
           ],
           [
             "2022-08-31",
-            365053.9
+            272413.47
           ],
           [
             "2022-09-30",
-            365053.9
+            272413.47
           ],
           [
             "2022-10-31",
-            365053.9
+            272413.47
           ],
           [
             "2022-11-30",
-            365053.9
+            272413.47
           ],
           [
             "2022-12-30",
-            363730.35
+            274683.08
           ],
           [
             "2023-01-31",
-            371992.28
+            280954.65
           ],
           [
             "2023-02-28",
-            366498.19
+            299054.99
           ],
           [
             "2023-03-31",
-            401311.55
+            322101.07
           ],
           [
             "2023-04-28",
-            392808.03
+            300957.32
           ],
           [
             "2023-05-31",
-            485393.34
+            359182.65
           ],
           [
             "2023-06-30",
-            549770.23
+            403861.54
           ],
           [
             "2023-07-31",
-            580229.66
+            426714.89
           ],
           [
             "2023-08-31",
-            558644.15
+            421271.13
           ],
           [
             "2023-09-29",
-            514015.35
+            405236.22
           ],
           [
             "2023-10-31",
-            456908.53
+            357959.88
           ],
           [
             "2023-11-30",
-            514682.52
+            433700.68
           ],
           [
             "2023-12-29",
-            560417.52
+            487823.51
           ],
           [
             "2024-01-31",
-            608878.96
+            515099.33
           ],
           [
             "2024-02-29",
-            713277.82
+            604890.18
           ],
           [
             "2024-03-28",
-            755126.77
+            641712.78
           ],
           [
             "2024-04-30",
-            698401.76
+            586383.07
           ],
           [
             "2024-05-31",
-            725925.82
+            567771.49
           ],
           [
             "2024-06-28",
-            792567.77
+            580542.76
           ],
           [
             "2024-07-31",
-            747593.79
+            532158.07
           ],
           [
             "2024-08-30",
-            710481.65
+            508742.98
           ],
           [
             "2024-09-30",
-            718993.94
+            504550.74
           ],
           [
             "2024-10-31",
-            714708.87
+            524889.2
           ],
           [
             "2024-11-29",
-            822149.63
+            562184.25
           ],
           [
             "2024-12-31",
-            890164.19
+            629808.08
           ],
           [
             "2025-01-31",
-            917844.57
+            693727.04
           ],
           [
             "2025-02-28",
-            842749.92
+            659977.87
           ],
           [
             "2025-03-31",
-            760164.58
+            594739.62
           ],
           [
             "2025-04-30",
-            751830.58
+            588223.62
           ],
           [
             "2025-05-30",
-            742409.91
+            608726.86
           ],
           [
             "2025-06-30",
-            764247.92
+            616200.81
           ],
           [
             "2025-07-31",
-            858805.16
+            712198.82
           ],
           [
             "2025-08-29",
-            801152.49
+            677808.56
           ],
           [
             "2025-09-30",
-            855777.11
+            783805.46
           ],
           [
             "2025-10-31",
-            968664.06
+            936659.46
           ],
           [
             "2025-11-28",
-            903344.63
+            888387.95
           ],
           [
             "2025-12-31",
-            883335.16
+            888545.13
           ],
           [
             "2026-01-30",
-            970516.94
+            999689.27
           ],
           [
             "2026-02-27",
-            889030.21
+            883495.23
           ],
           [
             "2026-03-31",
-            841485.14
+            767181.92
           ],
           [
             "2026-04-30",
-            1076992.77
+            924516.92
           ],
           [
             "2026-05-29",
-            1368664.02
+            1177600.23
           ],
           [
             "2026-06-30",
-            1421187.64
+            1228888.05
           ],
           [
             "2026-07-31",
-            1180531.29
+            860986.17
           ],
           [
             "2026-08-31",
-            1288870.81
+            1002196.13
           ],
           [
             "2026-09-30",
-            1331139.4
+            1011062.88
           ],
           [
             "2026-10-30",
-            1135974.71
+            835257.83
           ],
           [
             "2026-11-30",
-            955453.94
+            684215.41
           ],
           [
             "2026-12-11",
-            953896.54
+            666642.58
           ]
         ],
         "instruments_used": [
@@ -5716,70 +7039,68 @@
             "symbol": "QQQ3.L",
             "name": "WisdomTree NASDAQ 100 3x Daily Leveraged",
             "exchange": "LSE",
+            "degiro_exchange": "London Stock Exchange",
+            "region": "europe",
             "currency": "USD",
             "type": "UCITS ETP/ETF",
-            "trades": 206
+            "trades": 205
           },
           {
             "symbol": "ZGLD.SW",
             "name": "Swisscanto (CH) Gold ETF (physical, CHF)",
             "exchange": "Swiss",
+            "degiro_exchange": "SIX Swiss Exchange",
+            "region": "europe",
             "currency": "CHF",
             "type": "UCITS ETP/ETF",
             "trades": 58
           },
           {
-            "symbol": "SHOP",
-            "name": "Shopify Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 47
-          },
-          {
-            "symbol": "NVDA",
-            "name": "NVIDIA Corporation",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 39
-          },
-          {
-            "symbol": "MELI",
-            "name": "MercadoLibre, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "6920.T",
+            "name": "Lasertec Corporation",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
             "type": "stock",
             "trades": 31
           },
           {
-            "symbol": "MU",
-            "name": "Micron Technology, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "PME.AX",
+            "name": "Pro Medicus Limited",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
             "type": "stock",
-            "trades": 30
+            "trades": 24
           },
           {
             "symbol": "AMD",
             "name": "Advanced Micro Devices, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
-            "trades": 29
+            "trades": 23
           },
           {
-            "symbol": "ANET",
-            "name": "Arista Networks, Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
+            "symbol": "CLS.TO",
+            "name": "Celestica Inc.",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
             "type": "stock",
-            "trades": 27
+            "trades": 22
           },
           {
-            "symbol": "LLY",
-            "name": "Eli Lilly and Company",
-            "exchange": "NYSE",
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 20
@@ -5788,447 +7109,769 @@
             "symbol": "LQQ.PA",
             "name": "Amundi Nasdaq-100 Daily (2x) Leveraged UCITS ETF",
             "exchange": "Paris",
+            "degiro_exchange": "Euronext Paris",
+            "region": "europe",
             "currency": "EUR",
             "type": "UCITS ETP/ETF",
             "trades": 20
           },
           {
-            "symbol": "AVGO",
-            "name": "Broadcom Inc.",
+            "symbol": "RHM.DE",
+            "name": "Rheinmetall AG",
+            "exchange": "XETRA",
+            "degiro_exchange": "Xetra",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 20
+          },
+          {
+            "symbol": "SHOP",
+            "name": "Shopify Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
+            "trades": 19
+          },
+          {
+            "symbol": "MU",
+            "name": "Micron Technology, Inc.",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 19
+          },
+          {
+            "symbol": "2382.HK",
+            "name": "Sunny Optical Technology (Group) Company Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
             "trades": 18
+          },
+          {
+            "symbol": "6857.T",
+            "name": "Advantest Corporation",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 15
+          },
+          {
+            "symbol": "KGH.WA",
+            "name": "KGHM Polska Miedz S.A.",
+            "exchange": "Warsaw",
+            "degiro_exchange": "Warsaw Stock Exchange",
+            "region": "europe",
+            "currency": "PLN",
+            "type": "stock",
+            "trades": 14
+          },
+          {
+            "symbol": "CDR.WA",
+            "name": "CD Projekt Red S.A.",
+            "exchange": "Warsaw",
+            "degiro_exchange": "Warsaw Stock Exchange",
+            "region": "europe",
+            "currency": "PLN",
+            "type": "stock",
+            "trades": 14
           },
           {
             "symbol": "TSLA",
             "name": "Tesla, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
-            "trades": 18
+            "trades": 13
+          },
+          {
+            "symbol": "RR.L",
+            "name": "Rolls-Royce Holdings plc",
+            "exchange": "LSE",
+            "degiro_exchange": "London Stock Exchange",
+            "region": "europe",
+            "currency": "GBP",
+            "type": "stock",
+            "trades": 13
+          },
+          {
+            "symbol": "1211.HK",
+            "name": "BYD Company Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 12
+          },
+          {
+            "symbol": "KOG.OL",
+            "name": "Kongsberg Gruppen ASA",
+            "exchange": "Oslo",
+            "degiro_exchange": "Oslo Bors",
+            "region": "europe",
+            "currency": "NOK",
+            "type": "stock",
+            "trades": 12
+          },
+          {
+            "symbol": "LLY",
+            "name": "Eli Lilly and Company",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 12
+          },
+          {
+            "symbol": "0175.HK",
+            "name": "Geely Automobile Holdings Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 11
+          },
+          {
+            "symbol": "6098.T",
+            "name": "Recruit Holdings Co., Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 11
           },
           {
             "symbol": "BHC",
             "name": "Bausch Health Companies Inc.",
             "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 17
-          },
-          {
-            "symbol": "LRCX",
-            "name": "Lam Research Corporation",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 16
-          },
-          {
-            "symbol": "NFLX",
-            "name": "Netflix, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 16
-          },
-          {
-            "symbol": "QCOM",
-            "name": "QUALCOMM Incorporated",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 16
-          },
-          {
-            "symbol": "GE",
-            "name": "GE Aerospace",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 16
-          },
-          {
-            "symbol": "CFR.SW",
-            "name": "Compagnie Financière Richemont SA",
-            "exchange": "Swiss",
-            "currency": "CHF",
-            "type": "stock",
-            "trades": 16
-          },
-          {
-            "symbol": "NOW",
-            "name": "ServiceNow, Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 15
-          },
-          {
-            "symbol": "ABBV",
-            "name": "AbbVie Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 15
-          },
-          {
-            "symbol": "VRTX",
-            "name": "Vertex Pharmaceuticals Incorporated",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 14
-          },
-          {
-            "symbol": "INTC",
-            "name": "Intel Corporation",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 14
-          },
-          {
-            "symbol": "BABA",
-            "name": "Alibaba Group Holding Limited",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 12
-          },
-          {
-            "symbol": "BA",
-            "name": "The Boeing Company",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 12
-          },
-          {
-            "symbol": "META",
-            "name": "Meta Platforms, Inc.",
-            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 11
           },
           {
-            "symbol": "TSM",
-            "name": "Taiwan Semiconductor Manufacturing Company Limited",
-            "exchange": "NYSE",
-            "currency": "USD",
+            "symbol": "EVO.ST",
+            "name": "Evolution AB (publ)",
+            "exchange": "Stockholm",
+            "degiro_exchange": "Nasdaq Stockholm",
+            "region": "europe",
+            "currency": "SEK",
             "type": "stock",
             "trades": 11
           },
           {
-            "symbol": "AMAT",
-            "name": "Applied Materials, Inc.",
+            "symbol": "FMG.AX",
+            "name": "Fortescue Ltd",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
+            "type": "stock",
+            "trades": 10
+          },
+          {
+            "symbol": "MELI",
+            "name": "MercadoLibre, Inc.",
             "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 11
-          },
-          {
-            "symbol": "ORCL",
-            "name": "Oracle Corporation",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 11
-          },
-          {
-            "symbol": "XOM",
-            "name": "ExxonMobil Holdings Corporation",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 11
-          },
-          {
-            "symbol": "GILD",
-            "name": "Gilead Sciences, Inc.",
-            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 10
           },
           {
-            "symbol": "BIDU",
-            "name": "Baidu, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "0992.HK",
+            "name": "Lenovo Group Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 10
+          },
+          {
+            "symbol": "LPP.WA",
+            "name": "LPP SA",
+            "exchange": "Warsaw",
+            "degiro_exchange": "Warsaw Stock Exchange",
+            "region": "europe",
+            "currency": "PLN",
             "type": "stock",
             "trades": 9
           },
           {
-            "symbol": "AMGN",
-            "name": "Amgen Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "PNDORA.CO",
+            "name": "Pandora A/S",
+            "exchange": "Copenhagen",
+            "degiro_exchange": "Nasdaq Copenhagen",
+            "region": "europe",
+            "currency": "DKK",
             "type": "stock",
             "trades": 9
           },
           {
-            "symbol": "PYPL",
-            "name": "PayPal Holdings, Inc.",
+            "symbol": "7735.T",
+            "name": "SCREEN Holdings Co., Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 9
+          },
+          {
+            "symbol": "VRTX",
+            "name": "Vertex Pharmaceuticals Incorporated",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 8
+          },
+          {
+            "symbol": "2020.HK",
+            "name": "ANTA Sports Products Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "ARGX.BR",
+            "name": "argenx SE",
+            "exchange": "Brussels",
+            "degiro_exchange": "Euronext Brussels",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "0981.HK",
+            "name": "Semiconductor Manufacturing International Corporation",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "INTC",
+            "name": "Intel Corporation",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 8
+          },
+          {
+            "symbol": "PPC.AT",
+            "name": "Public Power Corporation S.A.",
+            "exchange": "Athens",
+            "degiro_exchange": "Euronext Athens",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "SRT3.DE",
+            "name": "Sartorius Aktiengesellschaft",
+            "exchange": "XETRA",
+            "degiro_exchange": "Xetra",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "QCOM",
+            "name": "QUALCOMM Incorporated",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "6723.T",
+            "name": "Renesas Electronics Corporation",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "WDS.AX",
+            "name": "Woodside Energy Group Ltd",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "CSL.AX",
+            "name": "CSL Limited",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
+            "type": "stock",
+            "trades": 7
+          },
+          {
+            "symbol": "STMPA.PA",
+            "name": "STMicroelectronics N.V.",
+            "exchange": "Paris",
+            "degiro_exchange": "Euronext Paris",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "TPEIR.AT",
+            "name": "Piraeus Bank S.A.",
+            "exchange": "Athens",
+            "degiro_exchange": "Euronext Athens",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 6
+          },
+          {
+            "symbol": "BIRG.IR",
+            "name": "Bank of Ireland Group plc",
+            "exchange": "Irish",
+            "degiro_exchange": "Euronext Dublin",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 6
           },
           {
             "symbol": "F",
             "name": "Ford Motor Company",
             "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 8
-          },
-          {
-            "symbol": "GOOGL",
-            "name": "Alphabet Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 8
-          },
-          {
-            "symbol": "CVX",
-            "name": "Chevron Corporation",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 8
-          },
-          {
-            "symbol": "CAT",
-            "name": "Caterpillar Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 7
-          },
-          {
-            "symbol": "UNH",
-            "name": "UnitedHealth Group Incorporated",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 7
-          },
-          {
-            "symbol": "HSBA.L",
-            "name": "HSBC Holdings plc",
-            "exchange": "LSE",
-            "currency": "GBP",
-            "type": "stock",
-            "trades": 7
-          },
-          {
-            "symbol": "CRM",
-            "name": "Salesforce, Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 7
-          },
-          {
-            "symbol": "TEVA",
-            "name": "Teva Pharmaceutical Industries Limited",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 7
-          },
-          {
-            "symbol": "RIO.L",
-            "name": "Rio Tinto Group",
-            "exchange": "LSE",
-            "currency": "GBP",
-            "type": "stock",
-            "trades": 6
-          },
-          {
-            "symbol": "RMS.PA",
-            "name": "Hermès International Société en commandite par actions",
-            "exchange": "Paris",
-            "currency": "EUR",
-            "type": "stock",
-            "trades": 6
-          },
-          {
-            "symbol": "NKE",
-            "name": "NIKE, Inc.",
-            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 6
           },
           {
-            "symbol": "SIE.DE",
-            "name": "Siemens Aktiengesellschaft",
+            "symbol": "CBK.DE",
+            "name": "Commerzbank AG",
             "exchange": "XETRA",
+            "degiro_exchange": "Xetra",
+            "region": "europe",
             "currency": "EUR",
             "type": "stock",
             "trades": 6
           },
           {
-            "symbol": "REGN",
-            "name": "Regeneron Pharmaceuticals, Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "7011.T",
+            "name": "Mitsubishi Heavy Industries, Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
             "type": "stock",
             "trades": 6
           },
           {
-            "symbol": "NVO",
-            "name": "Novo Nordisk A/S",
+            "symbol": "ANET",
+            "name": "Arista Networks, Inc.",
             "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
-            "trades": 6
+            "trades": 5
           },
           {
-            "symbol": "BAYN.DE",
-            "name": "Bayer Aktiengesellschaft",
-            "exchange": "XETRA",
+            "symbol": "NFLX",
+            "name": "Netflix, Inc.",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "SBUX",
+            "name": "Starbucks Corporation",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 5
+          },
+          {
+            "symbol": "UCG.MI",
+            "name": "UniCredit S.p.A.",
+            "exchange": "Milan",
+            "degiro_exchange": "Euronext Milan",
+            "region": "europe",
             "currency": "EUR",
             "type": "stock",
-            "trades": 6
+            "trades": 5
           },
           {
-            "symbol": "WMT",
-            "name": "Walmart Inc.",
+            "symbol": "GILD",
+            "name": "Gilead Sciences, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 5
           },
           {
-            "symbol": "KLAC",
-            "name": "KLA Corporation",
-            "exchange": "NasdaqGS",
+            "symbol": "GE",
+            "name": "GE Aerospace",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 5
           },
           {
-            "symbol": "AAPL",
-            "name": "Apple Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 5
-          },
-          {
-            "symbol": "MSFT",
-            "name": "Microsoft Corporation",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 5
-          },
-          {
-            "symbol": "VOW3.DE",
-            "name": "Volkswagen AG",
-            "exchange": "XETRA",
+            "symbol": "ETE.AT",
+            "name": "National Bank of Greece S.A.",
+            "exchange": "Athens",
+            "degiro_exchange": "Euronext Athens",
+            "region": "europe",
             "currency": "EUR",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "MC.PA",
-            "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
-            "exchange": "Paris",
+            "symbol": "8035.T",
+            "name": "Tokyo Electron Limited",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "9983.T",
+            "name": "Fast Retailing Co., Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "MONC.MI",
+            "name": "Moncler S.p.A.",
+            "exchange": "Milan",
+            "degiro_exchange": "Euronext Milan",
+            "region": "europe",
             "currency": "EUR",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "MRK",
-            "name": "Merck & Co., Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
+            "symbol": "XRO.AX",
+            "name": "Xero Limited",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "ULVR.L",
-            "name": "Unilever PLC",
-            "exchange": "LSE",
-            "currency": "GBP",
+            "symbol": "NST.AX",
+            "name": "Northern Star Resources Limited",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "DIS",
-            "name": "The Walt Disney Company",
-            "exchange": "NYSE",
-            "currency": "USD",
+            "symbol": "ABX.TO",
+            "name": "Barrick Mining Corporation",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "ABBN.SW",
-            "name": "ABB Ltd",
-            "exchange": "Swiss",
-            "currency": "CHF",
-            "type": "stock",
-            "trades": 4
-          },
-          {
-            "symbol": "ISRG",
-            "name": "Intuitive Surgical, Inc.",
+            "symbol": "BIDU",
+            "name": "Baidu, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "BKNG",
-            "name": "Booking Holdings Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "NHY.OL",
+            "name": "Norsk Hydro ASA",
+            "exchange": "Oslo",
+            "degiro_exchange": "Oslo Bors",
+            "region": "europe",
+            "currency": "NOK",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "CVS",
-            "name": "CVS Health Corporation",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 4
-          },
-          {
-            "symbol": "ASML.AS",
-            "name": "ASML Holding N.V.",
+            "symbol": "BESI.AS",
+            "name": "BE Semiconductor Industries N.V.",
             "exchange": "Amsterdam",
+            "degiro_exchange": "Euronext Amsterdam",
+            "region": "europe",
             "currency": "EUR",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "UBSG.SW",
-            "name": "UBS Group AG",
+            "symbol": "SOON.SW",
+            "name": "Sonova Holding AG",
             "exchange": "Swiss",
+            "degiro_exchange": "SIX Swiss Exchange",
+            "region": "europe",
             "currency": "CHF",
             "type": "stock",
             "trades": 4
           },
           {
-            "symbol": "TTE.PA",
-            "name": "TotalEnergies SE",
+            "symbol": "EQNR.OL",
+            "name": "Equinor ASA",
+            "exchange": "Oslo",
+            "degiro_exchange": "Oslo Bors",
+            "region": "europe",
+            "currency": "NOK",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "HO.PA",
+            "name": "Thales S.A.",
             "exchange": "Paris",
+            "degiro_exchange": "Euronext Paris",
+            "region": "europe",
             "currency": "EUR",
             "type": "stock",
             "trades": 4
+          },
+          {
+            "symbol": "ALL.AX",
+            "name": "Aristocrat Leisure Limited",
+            "exchange": "ASX",
+            "degiro_exchange": "Australian Securities Exchange",
+            "region": "asia",
+            "currency": "AUD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "GLE.PA",
+            "name": "Société Générale Société anonyme",
+            "exchange": "Paris",
+            "degiro_exchange": "Euronext Paris",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "ORCL",
+            "name": "Oracle Corporation",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "9984.T",
+            "name": "SoftBank Group Corp.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "NOKIA.HE",
+            "name": "Nokia Oyj",
+            "exchange": "Helsinki",
+            "degiro_exchange": "Nasdaq Helsinki",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 4
+          },
+          {
+            "symbol": "EUROB.AT",
+            "name": "Eurobank S.A.",
+            "exchange": "Athens",
+            "degiro_exchange": "Euronext Athens",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "RYA.IR",
+            "name": "Ryanair Holdings plc",
+            "exchange": "Irish",
+            "degiro_exchange": "Euronext Dublin",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "VWS.CO",
+            "name": "Vestas Wind Systems A/S",
+            "exchange": "Copenhagen",
+            "degiro_exchange": "Nasdaq Copenhagen",
+            "region": "europe",
+            "currency": "DKK",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "CABK.MC",
+            "name": "CaixaBank, S.A.",
+            "exchange": "MCE",
+            "degiro_exchange": "Bolsa de Madrid",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "PZU.WA",
+            "name": "Powszechny Zaklad Ubezpieczen SA",
+            "exchange": "Warsaw",
+            "degiro_exchange": "Warsaw Stock Exchange",
+            "region": "europe",
+            "currency": "PLN",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "PYPL",
+            "name": "PayPal Holdings, Inc.",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "DOL.TO",
+            "name": "Dollarama Inc.",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "6981.T",
+            "name": "Murata Manufacturing Co., Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 3
+          },
+          {
+            "symbol": "GLEN.L",
+            "name": "Glencore plc",
+            "exchange": "LSE",
+            "degiro_exchange": "London Stock Exchange",
+            "region": "europe",
+            "currency": "GBP",
+            "type": "stock",
+            "trades": 2
           },
           {
             "symbol": "GS",
             "name": "The Goldman Sachs Group, Inc.",
             "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "BAC",
+            "name": "Bank of America Corporation",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "RACE.MI",
+            "name": "Ferrari N.V.",
+            "exchange": "Milan",
+            "degiro_exchange": "Euronext Milan",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "4568.T",
+            "name": "Daiichi Sankyo Company, Limited",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
             "type": "stock",
             "trades": 2
           },
@@ -6236,15 +7879,39 @@
             "symbol": "AMZN",
             "name": "Amazon.com, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "ADBE",
-            "name": "Adobe Inc.",
+            "symbol": "KER.PA",
+            "name": "Kering SA",
+            "exchange": "Paris",
+            "degiro_exchange": "Euronext Paris",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "META",
+            "name": "Meta Platforms, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "VER.VI",
+            "name": "VERBUND AG",
+            "exchange": "Vienna",
+            "degiro_exchange": "Vienna Stock Exchange",
+            "region": "europe",
+            "currency": "EUR",
             "type": "stock",
             "trades": 2
           },
@@ -6252,103 +7919,409 @@
             "symbol": "PFE",
             "name": "Pfizer Inc.",
             "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "MCD",
-            "name": "McDonald's Corporation",
+            "symbol": "MRK",
+            "name": "Merck & Co., Inc.",
             "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "SAP.DE",
-            "name": "SAP SE",
-            "exchange": "XETRA",
-            "currency": "EUR",
+            "symbol": "0016.HK",
+            "name": "Sun Hung Kai Properties Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "T",
-            "name": "AT&T Inc.",
-            "exchange": "NYSE",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 2
-          },
-          {
-            "symbol": "INTU",
-            "name": "Intuit Inc.",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
-            "type": "stock",
-            "trades": 2
-          },
-          {
-            "symbol": "SHEL.L",
-            "name": "Shell plc",
+            "symbol": "LSEG.L",
+            "name": "London Stock Exchange Group plc",
             "exchange": "LSE",
+            "degiro_exchange": "London Stock Exchange",
+            "region": "europe",
             "currency": "GBP",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "BP.L",
-            "name": "BP p.l.c.",
-            "exchange": "LSE",
-            "currency": "GBP",
-            "type": "stock",
-            "trades": 2
-          },
-          {
-            "symbol": "IBM",
-            "name": "International Business Machines Corporation",
-            "exchange": "NYSE",
+            "symbol": "REGN",
+            "name": "Regeneron Pharmaceuticals, Inc.",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "ALV.DE",
-            "name": "Allianz SE",
-            "exchange": "XETRA",
+            "symbol": "IBE.MC",
+            "name": "Iberdrola, S.A.",
+            "exchange": "MCE",
+            "degiro_exchange": "Bolsa de Madrid",
+            "region": "europe",
             "currency": "EUR",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "VZ",
-            "name": "Verizon Communications Inc.",
+            "symbol": "TSM",
+            "name": "Taiwan Semiconductor Manufacturing Company Limited",
             "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "CSCO",
-            "name": "Cisco Systems, Inc.",
+            "symbol": "AMAT",
+            "name": "Applied Materials, Inc.",
             "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "TXN",
-            "name": "Texas Instruments Incorporated",
-            "exchange": "NasdaqGS",
-            "currency": "USD",
+            "symbol": "KNIN.SW",
+            "name": "Kuehne + Nagel International AG",
+            "exchange": "Swiss",
+            "degiro_exchange": "SIX Swiss Exchange",
+            "region": "europe",
+            "currency": "CHF",
             "type": "stock",
             "trades": 2
           },
           {
-            "symbol": "MA",
-            "name": "Mastercard Incorporated",
+            "symbol": "ASM.AS",
+            "name": "ASM International NV",
+            "exchange": "Amsterdam",
+            "degiro_exchange": "Euronext Amsterdam",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "6367.T",
+            "name": "Daikin Industries,Ltd.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "SU.TO",
+            "name": "Suncor Energy Inc.",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "CFR.SW",
+            "name": "Compagnie Financière Richemont SA",
+            "exchange": "Swiss",
+            "degiro_exchange": "SIX Swiss Exchange",
+            "region": "europe",
+            "currency": "CHF",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "ABBV",
+            "name": "AbbVie Inc.",
             "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
             "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "CNQ.TO",
+            "name": "Canadian Natural Resources Limited",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "8306.T",
+            "name": "Mitsubishi UFJ Financial Group, Inc.",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "2318.HK",
+            "name": "Ping An Insurance (Group) Company of China, Ltd.",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "CEZ.PR",
+            "name": "CEZ, a. s.",
+            "exchange": "Prague",
+            "degiro_exchange": "Prague Stock Exchange",
+            "region": "europe",
+            "currency": "CZK",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "BN4.SI",
+            "name": "Keppel Ltd.",
+            "exchange": "SES",
+            "degiro_exchange": "Singapore Exchange",
+            "region": "asia",
+            "currency": "SGD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "6146.T",
+            "name": "Disco Corporation",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "NVO",
+            "name": "Novo Nordisk A/S",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "LOGN.SW",
+            "name": "Logitech International S.A.",
+            "exchange": "Swiss",
+            "degiro_exchange": "SIX Swiss Exchange",
+            "region": "europe",
+            "currency": "CHF",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "PKO.WA",
+            "name": "Powszechna Kasa Oszczednosci Bank Polski Spólka Akcyjna",
+            "exchange": "Warsaw",
+            "degiro_exchange": "Warsaw Stock Exchange",
+            "region": "europe",
+            "currency": "PLN",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "0857.HK",
+            "name": "PetroChina Company Limited",
+            "exchange": "HKSE",
+            "degiro_exchange": "Hong Kong Stock Exchange",
+            "region": "asia",
+            "currency": "HKD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "UCB.BR",
+            "name": "UCB SA",
+            "exchange": "Brussels",
+            "degiro_exchange": "Euronext Brussels",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "AAL.L",
+            "name": "Anglo American plc",
+            "exchange": "LSE",
+            "degiro_exchange": "London Stock Exchange",
+            "region": "europe",
+            "currency": "GBP",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "WRT1V.HE",
+            "name": "Wärtsilä Oyj Abp",
+            "exchange": "Helsinki",
+            "degiro_exchange": "Nasdaq Helsinki",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "AVGO",
+            "name": "Broadcom Inc.",
+            "exchange": "NasdaqGS",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "GALP.LS",
+            "name": "Galp Energia, SGPS, S.A.",
+            "exchange": "Lisbon",
+            "degiro_exchange": "Euronext Lisbon",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "6702.T",
+            "name": "Fujitsu Limited",
+            "exchange": "Tokyo",
+            "degiro_exchange": "Tokyo Stock Exchange",
+            "region": "asia",
+            "currency": "JPY",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "BABA",
+            "name": "Alibaba Group Holding Limited",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "S63.SI",
+            "name": "Singapore Technologies Engineering Ltd",
+            "exchange": "SES",
+            "degiro_exchange": "Singapore Exchange",
+            "region": "asia",
+            "currency": "SGD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "LDO.MI",
+            "name": "Leonardo S.p.a.",
+            "exchange": "Milan",
+            "degiro_exchange": "Euronext Milan",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "BAYN.DE",
+            "name": "Bayer Aktiengesellschaft",
+            "exchange": "XETRA",
+            "degiro_exchange": "Xetra",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "TEVA",
+            "name": "Teva Pharmaceutical Industries Limited",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "LMT",
+            "name": "Lockheed Martin Corporation",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "CRM",
+            "name": "Salesforce, Inc.",
+            "exchange": "NYSE",
+            "degiro_exchange": "NYSE/Nasdaq",
+            "region": "us",
+            "currency": "USD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "O39.SI",
+            "name": "Oversea-Chinese Banking Corporation Limited",
+            "exchange": "SES",
+            "degiro_exchange": "Singapore Exchange",
+            "region": "asia",
+            "currency": "SGD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "WPM.TO",
+            "name": "Wheaton Precious Metals Corp.",
+            "exchange": "Toronto",
+            "degiro_exchange": "TSX",
+            "region": "us",
+            "currency": "CAD",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "REP.MC",
+            "name": "Repsol, S.A.",
+            "exchange": "MCE",
+            "degiro_exchange": "Bolsa de Madrid",
+            "region": "europe",
+            "currency": "EUR",
+            "type": "stock",
+            "trades": 2
+          },
+          {
+            "symbol": "GMAB.CO",
+            "name": "Genmab A/S",
+            "exchange": "Copenhagen",
+            "degiro_exchange": "Nasdaq Copenhagen",
+            "region": "europe",
+            "currency": "DKK",
             "type": "stock",
             "trades": 2
           }
@@ -6358,61 +8331,61 @@
             "date": "2026-09-25",
             "targets": {
               "QQQ3.L": 0.5,
-              "MSFT": 0.25,
-              "META": 0.25
+              "0992.HK": 0.25,
+              "REP.MC": 0.25
             },
-            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: MSFT RS +34%, META RS +32%"
+            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: 0992.HK RS +57%, REP.MC RS +44%"
           },
           {
             "date": "2026-10-09",
             "targets": {
               "QQQ3.L": 0.5,
-              "MSFT": 0.25,
-              "SHOP": 0.25
+              "CSL.AX": 0.25,
+              "6857.T": 0.25
             },
-            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: MSFT RS +34%, SHOP RS +34%"
+            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: CSL.AX RS +51%, 6857.T RS +46%"
           },
           {
             "date": "2026-10-23",
             "targets": {
               "QQQ3.L": 0.5,
-              "CRM": 0.25,
-              "MSFT": 0.25
+              "CSL.AX": 0.25,
+              "6098.T": 0.25
             },
-            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: CRM RS +41%, MSFT RS +32%"
+            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: CSL.AX RS +69%, 6098.T RS +57%"
           },
           {
             "date": "2026-11-05",
             "targets": {
-              "CRM": 0.25,
-              "MSFT": 0.25
+              "CSL.AX": 0.25,
+              "6098.T": 0.25
             },
-            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: CRM RS +41%, MSFT RS +32%"
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: CSL.AX RS +69%, 6098.T RS +57%"
           },
           {
             "date": "2026-11-06",
             "targets": {
-              "GILD": 0.25,
-              "ABBV": 0.25
+              "CSL.AX": 0.25,
+              "GILD": 0.25
             },
-            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: GILD RS +31%, ABBV RS +23%"
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: CSL.AX RS +55%, GILD RS +31%"
           },
           {
             "date": "2026-11-11",
             "targets": {
               "QQQ3.L": 0.5,
-              "GILD": 0.25,
-              "ABBV": 0.25
+              "CSL.AX": 0.25,
+              "GILD": 0.25
             },
-            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: GILD RS +31%, ABBV RS +23%"
+            "reason": "core 3x QQQ3.L (^NDX>200d & 50d>200d); sleeve breakout leaders: CSL.AX RS +55%, GILD RS +31%"
           },
           {
             "date": "2026-11-16",
             "targets": {
-              "GILD": 0.25,
-              "ABBV": 0.25
+              "CSL.AX": 0.25,
+              "GILD": 0.25
             },
-            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: GILD RS +31%, ABBV RS +23%"
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: CSL.AX RS +55%, GILD RS +31%"
           },
           {
             "date": "2026-11-19",
@@ -6427,18 +8400,18 @@
           {
             "date": "2026-12-01",
             "targets": {
-              "BHC": 0.25,
-              "DIS": 0.25
+              "GMAB.CO": 0.25,
+              "BHC": 0.25
             },
-            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: BHC RS +33%, DIS RS +27%"
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: GMAB.CO RS +78%, BHC RS +33%"
           },
           {
             "date": "2026-12-07",
             "targets": {
               "BHC": 0.25,
-              "REGN": 0.25
+              "LPP.WA": 0.25
             },
-            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: BHC RS +50%, REGN RS +36%"
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: BHC RS +50%, LPP.WA RS +50%"
           },
           {
             "date": "2026-12-10",
@@ -6447,7 +8420,7 @@
           }
         ],
         "live": {
-          "status": "cash - awaiting first open-hours run",
+          "status": "cash - awaiting first signal",
           "cash_chf": 136690.3,
           "nav_chf": 136690.3,
           "positions": {},
@@ -6456,11 +8429,68 @@
               "date": "2026-12-11",
               "nav_chf": 136690.3,
               "note": "baseline (cash)"
+            },
+            {
+              "date": "2026-12-14",
+              "nav_chf": 136690.3,
+              "note": "us session run"
             }
           ],
           "trades": [],
-          "return_since_start_pct": null,
-          "last_rebalance": null
+          "return_since_start_pct": 0.0,
+          "last_rebalance": null,
+          "pending_plan": null,
+          "last_completed_plan": null
+        },
+        "comparison_vs_previous": {
+          "previous_run_95_names_flat_fees": {
+            "total_return_pct": 600.21,
+            "return_multiple_vs_sp500": 3.615,
+            "ending_wealth_multiple_vs_sp500": 2.632,
+            "wealth_multiple": 7.002,
+            "final_chf": 953896.54,
+            "cagr_pct": 21.49,
+            "max_drawdown_pct": -48.14,
+            "sharpe": 0.737,
+            "volatility_pct": 34.68,
+            "alpha_vs_sp500_annual_pct": 15.7,
+            "trade_count": 1014,
+            "trade_win_rate_pct": 62.5,
+            "monthly_win_rate_pct": 60.8,
+            "total_fees_chf": 216728.02
+          },
+          "expanded_universe_degiro_fees": {
+            "total_return_pct": 390.01,
+            "return_multiple_vs_sp500": 2.349,
+            "ending_wealth_multiple_vs_sp500": 1.842,
+            "wealth_multiple": 4.9,
+            "final_chf": 666642.58,
+            "cagr_pct": 17.23,
+            "max_drawdown_pct": -48.97,
+            "sharpe": 0.628,
+            "volatility_pct": 35.41,
+            "alpha_vs_sp500_annual_pct": 13.72,
+            "trade_count": 1029,
+            "trade_win_rate_pct": 61.0,
+            "monthly_win_rate_pct": 64.2,
+            "total_fees_chf": 197886.2
+          },
+          "old_universe_degiro_fees": {
+            "total_return_pct": 599.01,
+            "return_multiple_vs_sp500": 3.608,
+            "ending_wealth_multiple_vs_sp500": 2.628,
+            "wealth_multiple": 6.99,
+            "final_chf": 952251.04,
+            "cagr_pct": 21.47,
+            "max_drawdown_pct": -48.14,
+            "sharpe": 0.737,
+            "volatility_pct": 34.72,
+            "alpha_vs_sp500_annual_pct": 15.68,
+            "trade_count": 1010,
+            "trade_win_rate_pct": 61.9,
+            "monthly_win_rate_pct": 60.8,
+            "total_fees_chf": 225551.39
+          }
         },
         "next_signal": {
           "signal_date": "2026-12-11",

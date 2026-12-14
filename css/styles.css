@@ -466,6 +466,7 @@ footer p { margin: 0; }
 .strategy-live h3 { font-size: 1rem; }
 #alt-caveats { margin: 8px 0 0; padding-left: 1.2rem; display: grid; gap: 8px; }
 #guardrail-chip { align-self: flex-end; }
+#updated.last-updated { color: var(--text); font-weight: 700; }
 
 @media (max-width: 1100px) {
   .kpi-grid.perf { grid-template-columns: repeat(3, 1fr); }

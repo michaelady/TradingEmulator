@@ -211,6 +211,9 @@
         <label class="field">Book
           <select id="trade-book"><option value="all">All books</option></select>
         </label>
+        <label class="field">Strategy
+          <select id="trade-strategy"><option value="all">All strategies</option></select>
+        </label>
         <label class="field">Symbol
           <select id="trade-symbol"><option value="all">All symbols</option></select>
         </label>
@@ -235,7 +238,7 @@
         <p>The engine has not recorded a paper fill. When fills are added to <code>data/dashboard.json</code> they will show up here. Nothing in this log is a live order.</p>
       </div>
       <p class="empty" id="trades-none" hidden>No simulated trades match this filter.</p>
-      <div class="table-wrap" id="trades-wrap" hidden>
+      <div class="table-wrap limit-scroll" id="trades-wrap" hidden>
         <table>
           <thead>
             <tr>
@@ -243,12 +246,14 @@
               <th scope="col" class="left">Book</th>
               <th scope="col" class="left">Symbol</th>
               <th scope="col" class="left">Side</th>
-              <th scope="col">Quantity</th>
+              <th scope="col">Qty</th>
               <th scope="col">Fill price</th>
-              <th scope="col">Ccy</th>
-              <th scope="col">FX rate</th>
+              <th scope="col">FX</th>
+              <th scope="col">Gross CHF</th>
               <th scope="col">Fees CHF</th>
-              <th scope="col">Slippage bps</th>
+              <th scope="col">Net CHF</th>
+              <th scope="col">Realized P&amp;L</th>
+              <th scope="col" class="left">Strategy</th>
               <th scope="col" class="left">Rationale</th>
             </tr>
           </thead>
@@ -388,6 +393,8 @@
       <p class="empty" id="alt-missing" hidden>This simulated payload has no alternative_strategies block.</p>
       <div id="alt-body" class="stack">
         <p class="lede" id="alt-lead"></p>
+        <div id="alt-universe" class="stack"></div>
+        <div id="alt-sessions" class="stack"></div>
         <div class="toolbar">
           <div class="series-toggles" id="alt-toggles"></div>
           <div class="seg" id="alt-unit" role="group" aria-label="Alternative strategy chart units">
@@ -424,6 +431,7 @@
             <tbody id="alt-metrics"></tbody>
           </table>
         </div>
+        <div id="alt-compare" class="stack"></div>
         <div>
           <h3 id="alt-live-title">Live simulation</h3>
           <p class="note" id="alt-live-note"></p>
@@ -444,6 +452,7 @@
               <tbody id="alt-sens-body"></tbody>
             </table>
           </div>
+          <div id="alt-sens-prev"></div>
         </article>
       </div>
     </section>

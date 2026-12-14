@@ -1,4 +1,4 @@
-import { formatDate, formatNumber, formatPct, formatSigned, toneClass } from "./format.js";
+import { formatDate, formatNumber, formatPct, formatSigned, formatTimestamp, toneClass } from "./format.js";
 import { clear, el } from "./dom.js";
 import { currentTheme, lineConfig, mountChart } from "./charts.js";
 
@@ -117,6 +117,7 @@ function metricRow(row) {
 }
 
 function indicatorCard(symbol, info) {
+  if (!info || typeof info !== "object" || info.close == null) return null;
   const close = Number(info.close);
   const lines = [`Close ${formatNumber(close, 2)}`];
   if (info.sma200 != null) {
@@ -145,6 +146,13 @@ function liveCard(id, strategy, pack) {
     el("p", { class: "sub", text: `Monday target ${formatDate(signal.execute_on || pack.live_start_date)} · ${targetsText(signal.targets)}` }),
     el("p", { text: signal.reason || "No Monday signal in the payload." }),
   ];
+  const pending = live.pending_plan;
+  if (pending && typeof pending === "object") {
+    const count = Array.isArray(pending.orders) ? pending.orders.length : null;
+    kids.push(el("p", { class: "sub", text: count == null ? "Pending simulated orders are stored." : `${count} pending simulated order${count === 1 ? "" : "s"}.` }));
+  } else {
+    kids.push(el("p", { class: "sub", text: "No pending simulated orders." }));
+  }
   if (trades.length === 0) {
     kids.push(el("p", { class: "sub", text: "No simulated trades logged yet." }));
   } else {
@@ -192,6 +200,243 @@ function sensitivityTable(sensitivity) {
   }
 }
 
+const COMPARE_KEYS = [
+  ["previous_run_95_names_flat_fees", "Previous ~95 names"],
+  ["old_universe_degiro_fees", "Old universe, Degiro fees"],
+  ["expanded_universe_degiro_fees", "Expanded universe"],
+];
+
+function metricCell(block, key, digits, suffix = "") {
+  if (!block || block[key] == null || block[key] === "") return "—";
+  const n = Number(block[key]);
+  if (!Number.isFinite(n)) return String(block[key]);
+  return `${formatNumber(n, digits)}${suffix}`;
+}
+
+function renderUniverse(pack) {
+  const host = document.getElementById("alt-universe");
+  if (!host) return;
+  clear(host);
+  const universe = pack.universe;
+  const venues = pack.degiro_exchanges?.used;
+  if (!universe && !Array.isArray(venues)) return;
+  const size = universe?.size ?? pack.indicators_last_close?.universe_size;
+  const previous = universe?.size_previous;
+  const region = universe?.by_region || pack.indicators_last_close?.universe_by_region || {};
+  const regionText = Object.entries(region).map(([name, count]) => `${name} ${count}`).join(" · ");
+  const cards = [];
+  if (size != null) {
+    cards.push(el("article", { class: "kpi" }, [
+      el("p", { class: "kpi-label", text: "Simulated universe" }),
+      el("p", { class: "kpi-value", text: formatNumber(size, 0) }),
+      el("p", { class: "kpi-sub", text: previous == null ? "Names across Degiro venues" : `Was ${formatNumber(previous, 0)} names · Simulated` }),
+    ]));
+  }
+  if (regionText) {
+    cards.push(el("article", { class: "kpi" }, [
+      el("p", { class: "kpi-label", text: "By region" }),
+      el("p", { class: "kpi-value", text: regionText }),
+      el("p", { class: "kpi-sub", text: "Counts from the latest simulated snapshot" }),
+    ]));
+  }
+  const kids = [el("h3", { text: "Exchange universe" })];
+  if (cards.length) kids.push(el("div", { class: "kpi-grid" }, cards));
+  if (universe?.rule) kids.push(el("p", { class: "sub", text: universe.rule }));
+  const byExchange = universe?.by_exchange && typeof universe.by_exchange === "object" ? universe.by_exchange : null;
+  if (byExchange) {
+    const body = el("tbody");
+    for (const [name, count] of Object.entries(byExchange)) {
+      body.append(el("tr", {}, [
+        el("td", { class: "left", text: name }),
+        el("td", { class: "num", text: formatNumber(count, 0) }),
+      ]));
+    }
+    kids.push(el("div", { class: "table-wrap limit-scroll" }, [
+      el("table", {}, [
+        el("thead", {}, [el("tr", {}, [el("th", { class: "left", text: "Venue" }), el("th", { text: "Names" })])]),
+        body,
+      ]),
+    ]));
+  }
+  if (Array.isArray(venues) && venues.length) {
+    const body = el("tbody");
+    for (const venue of venues) {
+      const hours = Array.isArray(venue.hours_cet_today) ? venue.hours_cet_today.join(", ") : (venue.hours_cet_today || "—");
+      body.append(el("tr", {}, [
+        el("td", { class: "left", text: venue.exchange || "—" }),
+        el("td", { class: "left", text: venue.region || "—" }),
+        el("td", { class: "left", text: hours }),
+        el("td", { class: "left", text: venue.fee_per_order || "—" }),
+        el("td", { class: "num", text: venue.slippage_bps == null ? "—" : formatNumber(venue.slippage_bps, 0) }),
+        el("td", { class: "left", text: venue.board_lot == null ? "—" : String(venue.board_lot) }),
+      ]));
+    }
+    kids.push(el("h3", { text: "Degiro venues" }));
+    kids.push(el("div", { class: "table-wrap limit-scroll" }, [
+      el("table", {}, [
+        el("thead", {}, [el("tr", {}, [
+          el("th", { class: "left", text: "Exchange" }),
+          el("th", { class: "left", text: "Region" }),
+          el("th", { class: "left", text: "Hours CET" }),
+          el("th", { class: "left", text: "Fee" }),
+          el("th", { text: "Slippage bps" }),
+          el("th", { class: "left", text: "Board lot" }),
+        ])]),
+        body,
+      ]),
+    ]));
+  }
+  const notes = [];
+  if (Array.isArray(universe?.excluded)) notes.push(...universe.excluded.map((item) => `Excluded: ${item}`));
+  if (Array.isArray(universe?.missing)) notes.push(...universe.missing.map((item) => `Missing: ${item}`));
+  const excludedVenues = pack.degiro_exchanges?.excluded;
+  if (excludedVenues && typeof excludedVenues === "object" && !Array.isArray(excludedVenues)) {
+    for (const [name, why] of Object.entries(excludedVenues)) notes.push(`${name}: ${why}`);
+  }
+  if (notes.length) kids.push(el("ul", { class: "plain", id: "alt-universe-notes" }, notes.map((text) => el("li", { text }))));
+  host.append(el("section", { class: "panel" }, kids));
+}
+
+function renderSessions(pack) {
+  const host = document.getElementById("alt-sessions");
+  if (!host) return;
+  clear(host);
+  const sessions = pack.sessions && typeof pack.sessions === "object" ? pack.sessions : null;
+  const runs = Array.isArray(pack.session_runs) ? pack.session_runs : [];
+  if (!sessions && runs.length === 0) return;
+  const kids = [el("h3", { text: "Session schedule" })];
+  if (sessions) {
+    const grid = el("div", { class: "strategy-live" });
+    for (const [key, session] of Object.entries(sessions)) {
+      if (!session || typeof session !== "object") continue;
+      grid.append(el("article", { class: "panel tight" }, [
+        el("h3", { text: session.label || key }),
+        el("p", { class: "kpi-value", text: session.run_cet || "—" }),
+        el("p", { class: "sub", text: session.note || "" }),
+      ]));
+    }
+    kids.push(grid);
+  }
+  if (runs.length) {
+    const body = el("tbody");
+    for (const run of runs) {
+      const strategies = run.strategies && typeof run.strategies === "object"
+        ? Object.entries(run.strategies).map(([name, note]) => `${name}: ${note}`).join(" · ")
+        : "—";
+      body.append(el("tr", {}, [
+        el("td", { class: "left", text: run.session || "—" }),
+        el("td", { class: "left num", text: run.at ? formatTimestamp(run.at, "Europe/Zurich") : "—" }),
+        el("td", { class: "left", text: run.signal_date || "—" }),
+        el("td", { class: "left wrap", text: strategies }),
+      ]));
+    }
+    kids.push(el("div", { class: "table-wrap" }, [
+      el("table", {}, [
+        el("thead", {}, [el("tr", {}, [
+          el("th", { class: "left", text: "Session" }),
+          el("th", { class: "left", text: "Ran" }),
+          el("th", { class: "left", text: "Signal date" }),
+          el("th", { class: "left", text: "Strategies" }),
+        ])]),
+        body,
+      ]),
+    ]));
+  }
+  host.append(el("section", { class: "panel" }, kids));
+}
+
+function renderComparison(pack) {
+  const host = document.getElementById("alt-compare");
+  if (!host) return;
+  clear(host);
+  const comparison = pack.comparison_vs_previous;
+  const strategies = comparison?.strategies && typeof comparison.strategies === "object" ? comparison.strategies : null;
+  if (!strategies) return;
+  const body = el("tbody");
+  for (const [id, block] of Object.entries(strategies)) {
+    const spec = pack.strategies?.[id] || {};
+    const label = spec.short || id;
+    for (const [key, title] of COMPARE_KEYS) {
+      const row = block?.[key];
+      if (!row || typeof row !== "object") continue;
+      body.append(el("tr", {}, [
+        el("td", { class: "left", text: `${label} · ${title}` }),
+        el("td", { class: "num", text: metricCell(row, "total_return_pct", 2, "%") }),
+        el("td", { class: "num", text: metricCell(row, "return_multiple_vs_sp500", 2, "×") }),
+        el("td", { class: "num", text: metricCell(row, "ending_wealth_multiple_vs_sp500", 2, "×") }),
+        el("td", { class: "num", text: metricCell(row, "final_chf", 0) }),
+        el("td", { class: "num", text: metricCell(row, "sharpe", 2) }),
+        el("td", { class: "num", text: metricCell(row, "max_drawdown_pct", 2, "%") }),
+      ]));
+    }
+    if (typeof block?.note === "string" && block.note) {
+      body.append(el("tr", {}, [el("td", { class: "left wrap", colspan: "7", text: block.note })]));
+    }
+  }
+  const columnNotes = comparison.columns && typeof comparison.columns === "object"
+    ? Object.values(comparison.columns).filter((text) => typeof text === "string")
+    : [];
+  host.append(el("section", { class: "panel" }, [
+    el("h3", { text: "Old universe vs expanded universe" }),
+    el("p", { class: "sub", text: comparison.previous_generated_at
+      ? `Compared with the snapshot from ${formatTimestamp(comparison.previous_generated_at, "Europe/Zurich")}. Simulated.`
+      : "Simulated comparison of the previous and expanded universes." }),
+    columnNotes.length ? el("ul", { class: "plain" }, columnNotes.map((text) => el("li", { text }))) : null,
+    el("div", { class: "table-wrap" }, [
+      el("table", {}, [
+        el("thead", {}, [el("tr", {}, [
+          el("th", { class: "left", text: "Run" }),
+          el("th", { text: "Total return" }),
+          el("th", { text: "Return vs S&P" }),
+          el("th", { text: "Ending wealth vs S&P" }),
+          el("th", { text: "Final CHF" }),
+          el("th", { text: "Sharpe" }),
+          el("th", { text: "Max DD" }),
+        ])]),
+        body,
+      ]),
+    ]),
+  ]));
+}
+
+function renderShadow(rankings) {
+  const host = document.getElementById("alt-indicators");
+  if (!host || !rankings || typeof rankings !== "object") return;
+  const card = el("article", { class: "panel tight" }, [el("h3", { text: "Shadow rankings" })]);
+  let any = false;
+  for (const [name, rows] of Object.entries(rankings)) {
+    if (!Array.isArray(rows) || rows.length === 0) continue;
+    any = true;
+    card.append(el("p", { class: "sub", text: name.replaceAll("_", " ") }));
+    for (const row of rows) {
+      const score = row.blended_momentum_pct ?? row.rel_strength_63d_pct;
+      card.append(el("p", { text: `${row.symbol || "—"} · ${row.exchange || "—"} · ${score == null ? "—" : `${formatNumber(score, 1)}%`}` }));
+    }
+  }
+  if (any) host.append(card);
+}
+
+function renderPreviousSensitivity(sensitivity) {
+  const host = document.getElementById("alt-sens-prev");
+  if (!host) return;
+  clear(host);
+  const rows = sensitivity?.previous_rows_95_names;
+  const columns = sensitivity?.columns;
+  if (!Array.isArray(rows) || !Array.isArray(columns) || rows.length === 0) return;
+  const body = el("tbody");
+  for (const row of rows) {
+    body.append(el("tr", {}, row.map((cell, index) => el("td", { class: index === 0 ? "left" : "num", text: cell == null ? "—" : String(cell) }))));
+  }
+  host.append(el("h3", { text: "Previous ~95-name sensitivity" }));
+  host.append(el("p", { class: "sub", text: "Same variants on the earlier universe. Simulated, and not the live rule set." }));
+  host.append(el("div", { class: "table-wrap" }, [
+    el("table", {}, [
+      el("thead", {}, [el("tr", {}, columns.map((name, index) => el("th", { class: index === 0 ? "left" : "", text: name })))]),
+      body,
+    ]),
+  ]));
+}
+
 export function paintAlternatives(data) {
   const pack = data?.alternative_strategies;
   const missing = document.getElementById("alt-missing");
@@ -199,6 +444,10 @@ export function paintAlternatives(data) {
   if (!pack?.strategies) {
     missing.hidden = false;
     body.hidden = true;
+    for (const id of ["alt-universe", "alt-sessions", "alt-compare", "alt-sens-prev"]) {
+      const node = document.getElementById(id);
+      if (node) clear(node);
+    }
     return null;
   }
   missing.hidden = true;
@@ -215,9 +464,12 @@ export function paintAlternatives(data) {
   ].filter(Boolean).join(" ");
   document.getElementById("alt-caption").textContent = "SIMULATED. Monthly marks. Percent mode rebases each line to its own first point. Benchmarks are the CHF paths stored with this backtest, not the six-month pro-forma overlay.";
   document.getElementById("alt-live-title").textContent = `Live simulation from ${formatDate(pack.live_start_date)}`;
-  document.getElementById("alt-live-note").textContent = pack.live_last_run
-    ? `Last simulated run ${pack.live_last_run}.`
-    : "No open-hours run yet. Each strategy is still the starting cash balance. Monday targets are the signals stored for the next session.";
+  const lastRun = pack.live_last_run ? formatTimestamp(pack.live_last_run, data.timezone || "Europe/Zurich") : "";
+  document.getElementById("alt-live-note").textContent = lastRun && lastRun !== "Invalid Date"
+    ? `Last simulated run ${lastRun}. Simulated — Emulation Only.`
+    : pack.live_last_run
+      ? `Last simulated run ${pack.live_last_run}. Simulated — Emulation Only.`
+      : "No open-hours run yet. Each strategy is still the starting cash balance. Monday targets are the signals stored for the next session.";
 
   const metrics = document.getElementById("alt-metrics");
   clear(metrics);
@@ -226,8 +478,14 @@ export function paintAlternatives(data) {
   const indicators = document.getElementById("alt-indicators");
   clear(indicators);
   for (const [symbol, info] of Object.entries(pack.indicators_last_close || {})) {
-    indicators.append(indicatorCard(symbol, info || {}));
+    const card = indicatorCard(symbol, info);
+    if (card) indicators.append(card);
   }
+  renderUniverse(pack);
+  renderSessions(pack);
+  renderComparison(pack);
+  renderShadow(pack.indicators_last_close?.shadow_rankings);
+  renderPreviousSensitivity(pack.sensitivity);
 
   const live = document.getElementById("alt-live");
   clear(live);
