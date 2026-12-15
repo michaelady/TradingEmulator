@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-14T22:42:53+01:00",
+  "generated_at": "2026-12-15T02:52:18+01:00",
   "as_of": "2026-12-14",
   "inception_date": "2026-12-11",
   "source": {
@@ -3662,50 +3662,50 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-14T16:14:50+01:00",
+    "live_last_run": "2026-12-15T02:52:18+01:00",
     "indicators_last_close": {
       "^GSPC": {
-        "close": 7066.1699,
-        "sma200": 7374.051
+        "close": 6984.5801,
+        "sma200": 7374.5795
       },
       "^NDX": {
-        "close": 26312.8496,
-        "sma50": 28306.026,
-        "sma200": 28197.974,
-        "vol20_annual": 0.414
+        "close": 25951.6309,
+        "sma50": 28208.9,
+        "sma200": 28202.9319,
+        "vol20_annual": 0.4144
       },
       "ZGLD.SW": {
         "close": 947.0,
-        "sma200": 1033.4825
+        "sma200": 1032.2575
       },
       "shadow_rankings": {
         "S1_top3_if_regime_on": [
           {
             "symbol": "GMAB.CO",
             "exchange": "Nasdaq Copenhagen",
-            "blended_momentum_pct": 118.6
+            "blended_momentum_pct": 117.9
           },
           {
             "symbol": "MU",
             "exchange": "NYSE/Nasdaq",
-            "blended_momentum_pct": 96.1
+            "blended_momentum_pct": 95.9
           },
           {
             "symbol": "6098.T",
             "exchange": "Tokyo Stock Exchange",
-            "blended_momentum_pct": 84.2
+            "blended_momentum_pct": 89.6
           }
         ],
         "S3_sleeve_top2_if_regime_on": [
           {
-            "symbol": "UCB.BR",
-            "exchange": "Euronext Brussels",
-            "rel_strength_63d_pct": 42.7
-          },
-          {
             "symbol": "REGN",
             "exchange": "NYSE/Nasdaq",
-            "rel_strength_63d_pct": 40.8
+            "rel_strength_63d_pct": 44.8
+          },
+          {
+            "symbol": "UCB.BR",
+            "exchange": "Euronext Brussels",
+            "rel_strength_63d_pct": 44.1
           }
         ]
       },
@@ -4263,6 +4263,18 @@
         "at": "2026-12-14T16:14:50+01:00",
         "forced": false,
         "signal_date": "2026-12-11",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": "no orders (holdings match latest targets)",
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
+        }
+      },
+      {
+        "session": "asia",
+        "at": "2026-12-15T02:52:18+01:00",
+        "forced": false,
+        "signal_date": "2026-12-14",
         "open_instruments": [],
         "strategies": {
           "S1_momentum_leaders": "no orders (holdings match latest targets)",
@@ -5670,6 +5682,11 @@
               "date": "2026-12-14",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-15",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -5729,8 +5746,8 @@
           }
         },
         "next_signal": {
-          "signal_date": "2026-12-11",
-          "execute_on": "2026-12-14",
+          "signal_date": "2026-12-14",
+          "execute_on": "2026-12-15",
           "targets": {},
           "cash_weight": 1,
           "rebalance_due": false,
@@ -6422,6 +6439,11 @@
               "date": "2026-12-14",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-15",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -6466,8 +6488,8 @@
           "note": "S2 trades only QQQ3.L / LQQ.PA / ZGLD.SW - universe expansion does not affect it; change vs previous run = Degiro per-exchange fees + holiday-aware fills"
         },
         "next_signal": {
-          "signal_date": "2026-12-11",
-          "execute_on": "2026-12-14",
+          "signal_date": "2026-12-14",
+          "execute_on": "2026-12-15",
           "targets": {},
           "cash_weight": 1,
           "rebalance_due": false,
@@ -8434,6 +8456,11 @@
               "date": "2026-12-14",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-15",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -8493,8 +8520,8 @@
           }
         },
         "next_signal": {
-          "signal_date": "2026-12-11",
-          "execute_on": "2026-12-14",
+          "signal_date": "2026-12-14",
+          "execute_on": "2026-12-15",
           "targets": {},
           "cash_weight": 1,
           "rebalance_due": false,
