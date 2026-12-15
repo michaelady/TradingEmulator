@@ -3,8 +3,8 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-15T16:18:57+01:00",
-  "as_of": "2026-12-14",
+  "generated_at": "2026-12-15T22:34:50+01:00",
+  "as_of": "2026-12-15",
   "inception_date": "2026-12-11",
   "source": {
     "primary": "/workspace/invest/yahoo-portfolio-2026-10-27-0806.json",
@@ -27,48 +27,48 @@
     "currency": "CHF",
     "by_book": {
       "Degiro": {
-        "tradable_chf": 30296.96,
+        "tradable_chf": 30565.79,
         "locked_chf": 0,
         "cash_chf": 0.0,
-        "total_chf": 30296.96
+        "total_chf": 30565.79
       },
       "ETFs": {
-        "tradable_chf": 16947.91,
+        "tradable_chf": 16749.83,
         "locked_chf": 0,
         "cash_chf": 0.0,
-        "total_chf": 16947.91
+        "total_chf": 16749.83
       },
       "Semtech": {
-        "tradable_chf": 60310.56,
-        "locked_chf": 104662.02,
+        "tradable_chf": 60431.81,
+        "locked_chf": 104872.44,
         "cash_chf": 19134.26,
-        "total_chf": 184106.84
+        "total_chf": 184438.51
       },
       "True Wealth 3a": {
-        "tradable_chf": 12773.04,
+        "tradable_chf": 12512.64,
         "locked_chf": 0,
         "cash_chf": 0.0,
-        "total_chf": 12773.04
+        "total_chf": 12512.64
       }
     },
-    "tradable_chf": 120328.47,
-    "locked_chf": 104662.02,
+    "tradable_chf": 120260.07,
+    "locked_chf": 104872.44,
     "cash_chf": 19134.26,
-    "tradable_nav_chf": 139462.73,
-    "total_nav_chf": 244124.75
+    "tradable_nav_chf": 139394.33,
+    "total_nav_chf": 244266.77
   },
   "fx_rates_to_chf": {
     "USD": {
-      "rate": 0.8668299913406372,
-      "date": "2026-12-14"
+      "rate": 0.8676000237464905,
+      "date": "2026-12-15"
     },
     "EUR": {
-      "rate": 0.9310600161552429,
-      "date": "2026-12-14"
+      "rate": 0.9340100288391113,
+      "date": "2026-12-15"
     },
     "CHF": {
       "rate": 1.0,
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     }
   },
   "positions": [
@@ -84,16 +84,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 408.5,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 7436.1,
+      "last_price": 415.7900085449219,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 7575.53,
       "cost_basis_chf": 2924.85,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 4511.25,
-      "unrealized_pct": 154.24,
-      "weight_of_tradable_pct": 5.33,
-      "weight_of_total_pct": 3.05,
+      "unrealized_chf": 4650.68,
+      "unrealized_pct": 159.01,
+      "weight_of_tradable_pct": 5.43,
+      "weight_of_total_pct": 3.1,
       "simulated": true
     },
     {
@@ -108,16 +108,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 56.91999816894531,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 7845.05,
+      "last_price": 57.02000045776367,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 7865.82,
       "cost_basis_chf": 8409.13,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -564.08,
-      "unrealized_pct": -6.71,
-      "weight_of_tradable_pct": 5.63,
-      "weight_of_total_pct": 3.21,
+      "unrealized_chf": -543.31,
+      "unrealized_pct": -6.46,
+      "weight_of_tradable_pct": 5.64,
+      "weight_of_total_pct": 3.22,
       "simulated": true
     },
     {
@@ -132,16 +132,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 146.9499969482422,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 8279.74,
+      "last_price": 149.25,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 8416.8,
       "cost_basis_chf": 8091.83,
       "cost_basis_method": "estimated_prior_plus_adds",
-      "unrealized_chf": 187.91,
-      "unrealized_pct": 2.32,
-      "weight_of_tradable_pct": 5.94,
-      "weight_of_total_pct": 3.39,
+      "unrealized_chf": 324.97,
+      "unrealized_pct": 4.02,
+      "weight_of_tradable_pct": 6.04,
+      "weight_of_total_pct": 3.45,
       "simulated": true
     },
     {
@@ -156,16 +156,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 428.19000244140625,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 3340.51,
+      "last_price": 422.2799987792969,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 3297.33,
       "cost_basis_chf": 2744.08,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 596.43,
-      "unrealized_pct": 21.74,
-      "weight_of_tradable_pct": 2.4,
-      "weight_of_total_pct": 1.37,
+      "unrealized_chf": 553.25,
+      "unrealized_pct": 20.16,
+      "weight_of_tradable_pct": 2.37,
+      "weight_of_total_pct": 1.35,
       "simulated": true
     },
     {
@@ -180,16 +180,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 107.04000091552734,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 1670.14,
+      "last_price": 107.16000366210938,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 1673.5,
       "cost_basis_chf": 2009.91,
       "cost_basis_method": "estimated_prior_plus_adds",
-      "unrealized_chf": -339.77,
-      "unrealized_pct": -16.9,
+      "unrealized_chf": -336.41,
+      "unrealized_pct": -16.74,
       "weight_of_tradable_pct": 1.2,
-      "weight_of_total_pct": 0.68,
+      "weight_of_total_pct": 0.69,
       "simulated": true
     },
     {
@@ -204,14 +204,14 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 147.50999450683594,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 511.46,
+      "last_price": 149.16000366210938,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 517.64,
       "cost_basis_chf": 922.16,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -410.7,
-      "unrealized_pct": -44.54,
+      "unrealized_chf": -404.52,
+      "unrealized_pct": -43.87,
       "weight_of_tradable_pct": 0.37,
       "weight_of_total_pct": 0.21,
       "simulated": true
@@ -228,16 +228,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 21.200000762939453,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 183.77,
+      "last_price": 21.09000015258789,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 182.98,
       "cost_basis_chf": 374.5,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -190.73,
-      "unrealized_pct": -50.93,
+      "unrealized_chf": -191.52,
+      "unrealized_pct": -51.14,
       "weight_of_tradable_pct": 0.13,
-      "weight_of_total_pct": 0.08,
+      "weight_of_total_pct": 0.07,
       "simulated": true
     },
     {
@@ -252,14 +252,14 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 150.5,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.9310600161552429,
-      "market_value_chf": 700.62,
+      "last_price": 149.89999389648438,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.9340100288391113,
+      "market_value_chf": 700.04,
       "cost_basis_chf": 474.26,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 226.36,
-      "unrealized_pct": 47.73,
+      "unrealized_chf": 225.78,
+      "unrealized_pct": 47.61,
       "weight_of_tradable_pct": 0.5,
       "weight_of_total_pct": 0.29,
       "simulated": true
@@ -276,14 +276,14 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 1.5800000429153442,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 27.39,
+      "last_price": 1.6100000143051147,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 27.94,
       "cost_basis_chf": 46.68,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -19.29,
-      "unrealized_pct": -41.32,
+      "unrealized_chf": -18.74,
+      "unrealized_pct": -40.15,
       "weight_of_tradable_pct": 0.02,
       "weight_of_total_pct": 0.01,
       "simulated": true
@@ -300,16 +300,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 1.0499999523162842,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 302.18,
+      "last_price": 1.0700000524520874,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 308.21,
       "cost_basis_chf": 667.7,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -365.52,
-      "unrealized_pct": -54.74,
+      "unrealized_chf": -359.49,
+      "unrealized_pct": -53.84,
       "weight_of_tradable_pct": 0.22,
-      "weight_of_total_pct": 0.12,
+      "weight_of_total_pct": 0.13,
       "simulated": true
     },
     {
@@ -324,16 +324,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 164.52000427246094,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.9310600161552429,
-      "market_value_chf": 9497.04,
+      "last_price": 161.9199981689453,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.9340100288391113,
+      "market_value_chf": 9376.56,
       "cost_basis_chf": 9058.69,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 438.35,
-      "unrealized_pct": 4.84,
-      "weight_of_tradable_pct": 6.81,
-      "weight_of_total_pct": 3.89,
+      "unrealized_chf": 317.87,
+      "unrealized_pct": 3.51,
+      "weight_of_tradable_pct": 6.73,
+      "weight_of_total_pct": 3.84,
       "simulated": true
     },
     {
@@ -348,16 +348,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 15.21399974822998,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.9310600161552429,
-      "market_value_chf": 7450.87,
+      "last_price": 15.008000373840332,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.9340100288391113,
+      "market_value_chf": 7373.27,
       "cost_basis_chf": 6518.18,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 932.69,
-      "unrealized_pct": 14.31,
-      "weight_of_tradable_pct": 5.34,
-      "weight_of_total_pct": 3.05,
+      "unrealized_chf": 855.09,
+      "unrealized_pct": 13.12,
+      "weight_of_tradable_pct": 5.29,
+      "weight_of_total_pct": 3.02,
       "simulated": true
     },
     {
@@ -372,16 +372,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 107.04000091552734,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 60310.56,
+      "last_price": 107.16000366210938,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 60431.81,
       "cost_basis_chf": 49850.9471,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": 10459.61,
-      "unrealized_pct": 20.98,
-      "weight_of_tradable_pct": 43.24,
-      "weight_of_total_pct": 24.7,
+      "unrealized_chf": 10580.86,
+      "unrealized_pct": 21.22,
+      "weight_of_tradable_pct": 43.35,
+      "weight_of_total_pct": 24.74,
       "simulated": true
     },
     {
@@ -396,16 +396,16 @@
       "locked": true,
       "tradable": false,
       "lot_type": "unvested_rsu",
-      "last_price": 107.04000091552734,
-      "last_price_date": "2026-12-14",
-      "fx_to_chf": 0.8668299913406372,
-      "market_value_chf": 104662.02,
+      "last_price": 107.16000366210938,
+      "last_price_date": "2026-12-15",
+      "fx_to_chf": 0.8676000237464905,
+      "market_value_chf": 104872.44,
       "cost_basis_chf": 168994.69,
       "cost_basis_method": "yahoo_book_level",
-      "unrealized_chf": -64332.67,
-      "unrealized_pct": -38.07,
+      "unrealized_chf": -64122.25,
+      "unrealized_pct": -37.94,
       "weight_of_tradable_pct": null,
-      "weight_of_total_pct": 42.87,
+      "weight_of_total_pct": 42.93,
       "simulated": true
     },
     {
@@ -420,16 +420,16 @@
       "locked": false,
       "tradable": true,
       "lot_type": "owned",
-      "last_price": 152.05999755859375,
-      "last_price_date": "2026-12-14",
+      "last_price": 148.9600067138672,
+      "last_price_date": "2026-12-15",
       "fx_to_chf": 1.0,
-      "market_value_chf": 12773.04,
+      "market_value_chf": 12512.64,
       "cost_basis_chf": 13244.86,
       "cost_basis_method": "yahoo_snapshot",
-      "unrealized_chf": -471.82,
-      "unrealized_pct": -3.56,
-      "weight_of_tradable_pct": 9.16,
-      "weight_of_total_pct": 5.23,
+      "unrealized_chf": -732.22,
+      "unrealized_pct": -5.53,
+      "weight_of_tradable_pct": 8.98,
+      "weight_of_total_pct": 5.12,
       "simulated": true
     }
   ],
@@ -442,7 +442,7 @@
       "fx_to_chf": 0.8650500178337097,
       "level_chf": 6112.5904,
       "note": "price index (no dividends)",
-      "latest_level_chf": 6054.5134
+      "latest_level_chf": 5980.5589
     },
     "global_equities": {
       "ticker": "VWCE.DE",
@@ -452,7 +452,7 @@
       "fx_to_chf": 0.9309499859809875,
       "level_chf": 153.6067,
       "note": "accumulating ETF (dividends reinvested); EUR->CHF",
-      "latest_level_chf": 153.178
+      "latest_level_chf": 151.2333
     },
     "nasdaq100": {
       "ticker": "^NDX",
@@ -462,7 +462,7 @@
       "fx_to_chf": 0.8650500178337097,
       "level_chf": 22761.931,
       "note": "price index (no dividends)",
-      "latest_level_chf": 22495.9118
+      "latest_level_chf": 22321.2557
     },
     "smi": {
       "ticker": "^SSMI",
@@ -472,7 +472,7 @@
       "fx_to_chf": 1.0,
       "level_chf": 14868.7803,
       "note": "price index (no dividends)",
-      "latest_level_chf": 14834.2598
+      "latest_level_chf": 14753.2197
     }
   },
   "equity_curve": [
@@ -489,28 +489,39 @@
     },
     {
       "date": "2026-12-14",
-      "strategy_tradable_chf": 139463.78,
-      "strategy_total_chf": 244127.02,
-      "locked_chf": 104663.23,
-      "buy_and_hold_chf": 138886.83,
-      "sp500": 135391.58,
-      "global_equities": 136308.77,
-      "nasdaq100": 135092.8,
+      "strategy_tradable_chf": 139011.3,
+      "strategy_total_chf": 243165.01,
+      "locked_chf": 104153.71,
+      "buy_and_hold_chf": 138344.01,
+      "sp500": 134732.45,
+      "global_equities": 136194.58,
+      "nasdaq100": 134435.13,
       "smi": 136372.95
+    },
+    {
+      "date": "2026-12-15",
+      "strategy_tradable_chf": 139391.02,
+      "strategy_total_chf": 244259.83,
+      "locked_chf": 104868.81,
+      "buy_and_hold_chf": 138850.52,
+      "sp500": 133737.8,
+      "global_equities": 134578.22,
+      "nasdaq100": 134043.95,
+      "smi": 135627.94
     }
   ],
   "metrics": {
     "simulated": true,
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "strategy_tradable": {
-      "observations": 2,
+      "observations": 3,
       "start": "2026-12-11",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "simulated": true,
-      "total_return_pct": 2.029,
-      "calendar_days": 3,
+      "total_return_pct": 1.976,
+      "calendar_days": 4,
       "cagr_pct": null,
-      "volatility_ann_pct": null,
+      "volatility_ann_pct": 15.994,
       "sharpe": null,
       "max_drawdown_pct": 0.0,
       "positive_day_rate_pct": 100.0,
@@ -518,14 +529,14 @@
       "win_rate_pct": 100.0
     },
     "strategy_total_incl_locked": {
-      "observations": 2,
+      "observations": 3,
       "start": "2026-12-11",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "simulated": true,
-      "total_return_pct": 2.417,
-      "calendar_days": 3,
+      "total_return_pct": 2.473,
+      "calendar_days": 4,
       "cagr_pct": null,
-      "volatility_ann_pct": null,
+      "volatility_ann_pct": 17.544,
       "sharpe": null,
       "max_drawdown_pct": 0.0,
       "positive_day_rate_pct": 100.0,
@@ -533,102 +544,102 @@
       "win_rate_pct": 100.0
     },
     "buy_and_hold_tradable": {
-      "observations": 2,
+      "observations": 3,
       "start": "2026-12-11",
-      "end": "2026-12-14",
+      "end": "2026-12-15",
       "simulated": true,
-      "total_return_pct": 1.607,
-      "calendar_days": 3,
+      "total_return_pct": 1.58,
+      "calendar_days": 4,
       "cagr_pct": null,
-      "volatility_ann_pct": null,
+      "volatility_ann_pct": 9.471,
       "sharpe": null,
       "max_drawdown_pct": 0.0,
       "positive_day_rate_pct": 100.0
     },
     "benchmarks": {
       "sp500": {
-        "observations": 2,
+        "observations": 3,
         "start": "2026-12-11",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": -0.95,
-        "calendar_days": 3,
+        "total_return_pct": -2.16,
+        "calendar_days": 4,
         "cagr_pct": null,
-        "volatility_ann_pct": null,
+        "volatility_ann_pct": 7.791,
         "sharpe": null,
-        "max_drawdown_pct": -0.95,
+        "max_drawdown_pct": -2.16,
         "positive_day_rate_pct": 0.0
       },
       "global_equities": {
-        "observations": 2,
+        "observations": 3,
         "start": "2026-12-11",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": -0.279,
-        "calendar_days": 3,
+        "total_return_pct": -1.545,
+        "calendar_days": 4,
         "cagr_pct": null,
-        "volatility_ann_pct": null,
+        "volatility_ann_pct": 9.251,
         "sharpe": null,
-        "max_drawdown_pct": -0.279,
+        "max_drawdown_pct": -1.545,
         "positive_day_rate_pct": 0.0
       },
       "nasdaq100": {
-        "observations": 2,
+        "observations": 3,
         "start": "2026-12-11",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": -1.169,
-        "calendar_days": 3,
+        "total_return_pct": -1.936,
+        "calendar_days": 4,
         "cagr_pct": null,
-        "volatility_ann_pct": null,
+        "volatility_ann_pct": 15.253,
         "sharpe": null,
-        "max_drawdown_pct": -1.169,
+        "max_drawdown_pct": -1.936,
         "positive_day_rate_pct": 0.0
       },
       "smi": {
-        "observations": 2,
+        "observations": 3,
         "start": "2026-12-11",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": -0.232,
-        "calendar_days": 3,
+        "total_return_pct": -0.777,
+        "calendar_days": 4,
         "cagr_pct": null,
-        "volatility_ann_pct": null,
+        "volatility_ann_pct": 3.526,
         "sharpe": null,
-        "max_drawdown_pct": -0.232,
+        "max_drawdown_pct": -0.777,
         "positive_day_rate_pct": 0.0
       }
     },
     "alpha_vs": {
       "buy_and_hold": {
-        "excess_total_return_pct": 0.422,
+        "excess_total_return_pct": 0.395,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 1
+        "observations": 2
       },
       "sp500": {
-        "excess_total_return_pct": 2.979,
+        "excess_total_return_pct": 4.136,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 1
+        "observations": 2
       },
       "global_equities": {
-        "excess_total_return_pct": 2.308,
+        "excess_total_return_pct": 3.521,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 1
+        "observations": 2
       },
       "nasdaq100": {
-        "excess_total_return_pct": 3.198,
+        "excess_total_return_pct": 3.912,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 1
+        "observations": 2
       },
       "smi": {
-        "excess_total_return_pct": 2.261,
+        "excess_total_return_pct": 2.753,
         "alpha_ann_pct": null,
         "beta": null,
-        "observations": 1
+        "observations": 2
       }
     }
   },
@@ -637,7 +648,7 @@
     "kind": "pro_forma_static_holdings",
     "note": "Starting portfolio (share counts as of the Oct-2026 snapshot) held constant over the past year. Context for risk/return only; NOT simulated trading results.",
     "start": "2026-06-12",
-    "end": "2026-12-14",
+    "end": "2026-12-15",
     "dates": [
       "2026-06-12",
       "2026-06-15",
@@ -770,7 +781,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "tradable_chf": [
       181736.13,
@@ -904,7 +916,8 @@
       136375.53,
       131268.63,
       136690.28,
-      138886.83
+      138344.01,
+      138850.52
     ],
     "total_chf": [
       331244.4,
@@ -1038,7 +1051,8 @@
       236820.58,
       226936.44,
       238366.18,
-      243550.06
+      242497.71,
+      243719.33
     ],
     "benchmarks_chf": {
       "sp500": [
@@ -1173,7 +1187,8 @@
         191060.61,
         184972.92,
         188017.37,
-        186230.98
+        185324.35,
+        183956.21
       ],
       "global_equities": [
         181736.13,
@@ -1307,7 +1322,8 @@
         188944.57,
         186645.07,
         186707.4,
-        186186.26
+        186030.28,
+        183822.47
       ],
       "nasdaq100": [
         181736.13,
@@ -1441,7 +1457,8 @@
         177251.15,
         171012.1,
         175564.65,
-        173512.82
+        172668.11,
+        172165.68
       ],
       "smi": [
         181736.13,
@@ -1575,113 +1592,114 @@
         200577.51,
         197780.54,
         197125.09,
-        196667.43
+        196667.43,
+        195593.03
       ]
     },
     "metrics": {
       "starting_portfolio_tradable": {
-        "observations": 132,
+        "observations": 133,
         "start": "2026-06-12",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": -23.578,
-        "calendar_days": 185,
-        "cagr_pct": -41.192,
-        "volatility_ann_pct": 73.746,
+        "total_return_pct": -23.598,
+        "calendar_days": 186,
+        "cagr_pct": -41.054,
+        "volatility_ann_pct": 73.451,
         "sharpe": -0.331,
         "max_drawdown_pct": -44.65,
-        "positive_day_rate_pct": 51.9
+        "positive_day_rate_pct": 52.3
       },
       "starting_portfolio_total": {
-        "observations": 132,
+        "observations": 133,
         "start": "2026-06-12",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": -26.474,
-        "calendar_days": 185,
-        "cagr_pct": -45.511,
-        "volatility_ann_pct": 87.464,
-        "sharpe": -0.237,
+        "total_return_pct": -26.423,
+        "calendar_days": 186,
+        "cagr_pct": -45.258,
+        "volatility_ann_pct": 87.113,
+        "sharpe": -0.235,
         "max_drawdown_pct": -49.766,
-        "positive_day_rate_pct": 52.7
+        "positive_day_rate_pct": 53.0
       },
       "sp500": {
-        "observations": 132,
+        "observations": 133,
         "start": "2026-06-12",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": 2.473,
-        "calendar_days": 185,
-        "cagr_pct": 4.942,
-        "volatility_ann_pct": 17.465,
-        "sharpe": 0.356,
+        "total_return_pct": 1.222,
+        "calendar_days": 186,
+        "cagr_pct": 2.413,
+        "volatility_ann_pct": 17.494,
+        "sharpe": 0.22,
         "max_drawdown_pct": -10.425,
-        "positive_day_rate_pct": 52.7
+        "positive_day_rate_pct": 52.3
       },
       "global_equities": {
-        "observations": 132,
+        "observations": 133,
         "start": "2026-06-12",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": 2.449,
-        "calendar_days": 185,
-        "cagr_pct": 4.892,
-        "volatility_ann_pct": 15.349,
-        "sharpe": 0.38,
+        "total_return_pct": 1.148,
+        "calendar_days": 186,
+        "cagr_pct": 2.267,
+        "volatility_ann_pct": 15.385,
+        "sharpe": 0.218,
         "max_drawdown_pct": -10.539,
-        "positive_day_rate_pct": 55.7
+        "positive_day_rate_pct": 55.3
       },
       "nasdaq100": {
-        "observations": 132,
+        "observations": 133,
         "start": "2026-06-12",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": -4.525,
-        "calendar_days": 185,
-        "cagr_pct": -8.737,
-        "volatility_ann_pct": 27.587,
-        "sharpe": -0.185,
+        "total_return_pct": -5.266,
+        "calendar_days": 186,
+        "cagr_pct": -10.079,
+        "volatility_ann_pct": 27.531,
+        "sharpe": -0.238,
         "max_drawdown_pct": -18.694,
-        "positive_day_rate_pct": 48.9
+        "positive_day_rate_pct": 48.5
       },
       "smi": {
-        "observations": 132,
+        "observations": 133,
         "start": "2026-06-12",
-        "end": "2026-12-14",
+        "end": "2026-12-15",
         "simulated": true,
-        "total_return_pct": 8.216,
-        "calendar_days": 185,
-        "cagr_pct": 16.87,
-        "volatility_ann_pct": 11.198,
-        "sharpe": 1.412,
+        "total_return_pct": 7.625,
+        "calendar_days": 186,
+        "cagr_pct": 15.522,
+        "volatility_ann_pct": 11.187,
+        "sharpe": 1.31,
         "max_drawdown_pct": -6.908,
-        "positive_day_rate_pct": 55.0
+        "positive_day_rate_pct": 54.5
       }
     },
     "alpha_vs": {
       "sp500": {
-        "excess_total_return_pct": -26.051,
-        "alpha_ann_pct": -40.939,
-        "beta": 2.657,
-        "observations": 131
+        "excess_total_return_pct": -24.819,
+        "alpha_ann_pct": -34.372,
+        "beta": 2.624,
+        "observations": 132
       },
       "global_equities": {
-        "excess_total_return_pct": -26.026,
-        "alpha_ann_pct": -39.664,
-        "beta": 2.617,
-        "observations": 131
+        "excess_total_return_pct": -24.746,
+        "alpha_ann_pct": -32.953,
+        "beta": 2.581,
+        "observations": 132
       },
       "nasdaq100": {
-        "excess_total_return_pct": -19.053,
-        "alpha_ann_pct": -13.777,
-        "beta": 2.08,
-        "observations": 131
+        "excess_total_return_pct": -18.332,
+        "alpha_ann_pct": -10.72,
+        "beta": 2.072,
+        "observations": 132
       },
       "smi": {
-        "excess_total_return_pct": -31.794,
-        "alpha_ann_pct": -8.25,
-        "beta": -1.022,
-        "observations": 131
+        "excess_total_return_pct": -31.222,
+        "alpha_ann_pct": -9.36,
+        "beta": -1.019,
+        "observations": 132
       }
     }
   },
@@ -5710,7 +5728,7 @@
             {
               "date": "2026-12-15",
               "nav_chf": 136690.3,
-              "note": "us session run"
+              "note": "end-of-day mark"
             }
           ],
           "trades": [],
@@ -6467,7 +6485,7 @@
             {
               "date": "2026-12-15",
               "nav_chf": 136690.3,
-              "note": "us session run"
+              "note": "end-of-day mark"
             }
           ],
           "trades": [],
@@ -8484,7 +8502,7 @@
             {
               "date": "2026-12-15",
               "nav_chf": 136690.3,
-              "note": "us session run"
+              "note": "end-of-day mark"
             }
           ],
           "trades": [],
