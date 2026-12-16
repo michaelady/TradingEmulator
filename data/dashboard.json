@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-16T02:51:04+01:00",
+  "generated_at": "2026-12-16T09:39:09+01:00",
   "as_of": "2026-12-15",
   "inception_date": "2026-12-11",
   "source": {
@@ -3680,7 +3680,7 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-16T02:51:04+01:00",
+    "live_last_run": "2026-12-16T09:39:08+01:00",
     "indicators_last_close": {
       "^GSPC": {
         "close": 6893.46,
@@ -4327,6 +4327,18 @@
       {
         "session": "asia",
         "at": "2026-12-16T02:51:04+01:00",
+        "forced": false,
+        "signal_date": "2026-12-15",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": "no orders (holdings match latest targets)",
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
+        }
+      },
+      {
+        "session": "europe",
+        "at": "2026-12-16T09:39:08+01:00",
         "forced": false,
         "signal_date": "2026-12-15",
         "open_instruments": [],
@@ -5745,7 +5757,7 @@
             {
               "date": "2026-12-16",
               "nav_chf": 136690.3,
-              "note": "asia session run"
+              "note": "europe session run"
             }
           ],
           "trades": [],
@@ -6507,7 +6519,7 @@
             {
               "date": "2026-12-16",
               "nav_chf": 136690.3,
-              "note": "asia session run"
+              "note": "europe session run"
             }
           ],
           "trades": [],
@@ -8529,7 +8541,7 @@
             {
               "date": "2026-12-16",
               "nav_chf": 136690.3,
-              "note": "asia session run"
+              "note": "europe session run"
             }
           ],
           "trades": [],
