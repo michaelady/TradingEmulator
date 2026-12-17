@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-17T09:36:29+01:00",
+  "generated_at": "2026-12-17T16:19:59+01:00",
   "as_of": "2026-12-16",
   "inception_date": "2026-12-11",
   "source": {
@@ -3698,7 +3698,7 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-17T09:36:29+01:00",
+    "live_last_run": "2026-12-17T16:19:59+01:00",
     "indicators_last_close": {
       "^GSPC": {
         "close": 6974.0801,
@@ -4295,18 +4295,6 @@
     },
     "session_runs": [
       {
-        "session": "us",
-        "at": "2026-12-14T16:14:50+01:00",
-        "forced": false,
-        "signal_date": "2026-12-11",
-        "open_instruments": [],
-        "strategies": {
-          "S1_momentum_leaders": "no orders (holdings match latest targets)",
-          "S2_leveraged_trend": "no orders (holdings match latest targets)",
-          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
-        }
-      },
-      {
         "session": "asia",
         "at": "2026-12-15T02:52:18+01:00",
         "forced": false,
@@ -4393,6 +4381,18 @@
       {
         "session": "europe",
         "at": "2026-12-17T09:36:29+01:00",
+        "forced": false,
+        "signal_date": "2026-12-16",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": "no orders (holdings match latest targets)",
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
+        }
+      },
+      {
+        "session": "us",
+        "at": "2026-12-17T16:19:59+01:00",
         "forced": false,
         "signal_date": "2026-12-16",
         "open_instruments": [],
@@ -5816,7 +5816,7 @@
             {
               "date": "2026-12-17",
               "nav_chf": 136690.3,
-              "note": "europe session run"
+              "note": "us session run"
             }
           ],
           "trades": [],
@@ -6583,7 +6583,7 @@
             {
               "date": "2026-12-17",
               "nav_chf": 136690.3,
-              "note": "europe session run"
+              "note": "us session run"
             }
           ],
           "trades": [],
@@ -8610,7 +8610,7 @@
             {
               "date": "2026-12-17",
               "nav_chf": 136690.3,
-              "note": "europe session run"
+              "note": "us session run"
             }
           ],
           "trades": [],
