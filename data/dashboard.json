@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-21T22:37:21+01:00",
+  "generated_at": "2026-12-22T02:49:26+01:00",
   "as_of": "2026-12-21",
   "inception_date": "2026-12-11",
   "source": {
@@ -3752,45 +3752,45 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-21T16:23:25+01:00",
+    "live_last_run": "2026-12-22T02:49:26+01:00",
     "indicators_last_close": {
       "^GSPC": {
-        "close": 7301.3301,
-        "sma200": 7379.4145
+        "close": 7349.1602,
+        "sma200": 7382.4602
       },
       "^NDX": {
-        "close": 27826.7598,
-        "sma50": 27869.4482,
-        "sma200": 28239.8691,
-        "vol20_annual": 0.4365
+        "close": 27897.916,
+        "sma50": 27809.7435,
+        "sma200": 28256.1436,
+        "vol20_annual": 0.3743
       },
       "ZGLD.SW": {
         "close": 944.3,
-        "sma200": 1027.1855
+        "sma200": 1025.98
       },
       "shadow_rankings": {
         "S1_top3_if_regime_on": [
           {
             "symbol": "MU",
             "exchange": "NYSE/Nasdaq",
-            "blended_momentum_pct": 130.8
+            "blended_momentum_pct": 118.4
           },
           {
             "symbol": "GMAB.CO",
             "exchange": "Nasdaq Copenhagen",
-            "blended_momentum_pct": 100.1
+            "blended_momentum_pct": 97.1
           },
           {
             "symbol": "AMD",
             "exchange": "NYSE/Nasdaq",
-            "blended_momentum_pct": 90.9
+            "blended_momentum_pct": 92.1
           }
         ],
         "S3_sleeve_top2_if_regime_on": [
           {
             "symbol": "PME.AX",
             "exchange": "Australian Securities Exchange",
-            "rel_strength_63d_pct": 44.7
+            "rel_strength_63d_pct": 64.7
           },
           {
             "symbol": "WKL.AS",
@@ -4349,18 +4349,6 @@
     },
     "session_runs": [
       {
-        "session": "asia",
-        "at": "2026-12-17T02:51:24+01:00",
-        "forced": false,
-        "signal_date": "2026-12-16",
-        "open_instruments": [],
-        "strategies": {
-          "S1_momentum_leaders": "no orders (holdings match latest targets)",
-          "S2_leveraged_trend": "no orders (holdings match latest targets)",
-          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
-        }
-      },
-      {
         "session": "europe",
         "at": "2026-12-17T09:36:29+01:00",
         "forced": false,
@@ -4449,6 +4437,18 @@
         "at": "2026-12-21T16:23:25+01:00",
         "forced": false,
         "signal_date": "2026-12-18",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": "no orders (holdings match latest targets)",
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
+        }
+      },
+      {
+        "session": "asia",
+        "at": "2026-12-22T02:49:26+01:00",
+        "forced": false,
+        "signal_date": "2026-12-21",
         "open_instruments": [],
         "strategies": {
           "S1_momentum_leaders": "no orders (holdings match latest targets)",
@@ -5881,6 +5881,11 @@
               "date": "2026-12-21",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-22",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -5940,8 +5945,8 @@
           }
         },
         "next_signal": {
-          "signal_date": "2026-12-18",
-          "execute_on": "2026-12-21",
+          "signal_date": "2026-12-21",
+          "execute_on": "2026-12-22",
           "targets": {},
           "cash_weight": 1,
           "rebalance_due": false,
@@ -6658,6 +6663,11 @@
               "date": "2026-12-21",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-22",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -6702,8 +6712,8 @@
           "note": "S2 trades only QQQ3.L / LQQ.PA / ZGLD.SW - universe expansion does not affect it; change vs previous run = Degiro per-exchange fees + holiday-aware fills"
         },
         "next_signal": {
-          "signal_date": "2026-12-18",
-          "execute_on": "2026-12-21",
+          "signal_date": "2026-12-21",
+          "execute_on": "2026-12-22",
           "targets": {},
           "cash_weight": 1,
           "rebalance_due": false,
@@ -8695,6 +8705,11 @@
               "date": "2026-12-21",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-22",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -8754,8 +8769,8 @@
           }
         },
         "next_signal": {
-          "signal_date": "2026-12-18",
-          "execute_on": "2026-12-21",
+          "signal_date": "2026-12-21",
+          "execute_on": "2026-12-22",
           "targets": {},
           "cash_weight": 1,
           "rebalance_due": false,
