@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-23T09:36:41+01:00",
+  "generated_at": "2026-12-23T16:12:57+01:00",
   "as_of": "2026-12-22",
   "inception_date": "2026-12-11",
   "source": {
@@ -3770,7 +3770,7 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-23T09:36:41+01:00",
+    "live_last_run": "2026-12-23T16:12:56+01:00",
     "indicators_last_close": {
       "^GSPC": {
         "close": 7318.0698,
@@ -4367,18 +4367,6 @@
     },
     "session_runs": [
       {
-        "session": "us",
-        "at": "2026-12-18T16:16:08+01:00",
-        "forced": false,
-        "signal_date": "2026-12-17",
-        "open_instruments": [],
-        "strategies": {
-          "S1_momentum_leaders": "no orders (holdings match latest targets)",
-          "S2_leveraged_trend": "no orders (holdings match latest targets)",
-          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
-        }
-      },
-      {
         "session": "asia",
         "at": "2026-12-21T02:58:05+01:00",
         "forced": false,
@@ -4468,6 +4456,21 @@
       {
         "session": "europe",
         "at": "2026-12-23T09:36:41+01:00",
+        "forced": false,
+        "signal_date": "2026-12-22",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": "no orders (holdings match latest targets)",
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": {
+            "fills": [],
+            "deferred": []
+          }
+        }
+      },
+      {
+        "session": "us",
+        "at": "2026-12-23T16:12:56+01:00",
         "forced": false,
         "signal_date": "2026-12-22",
         "open_instruments": [],
@@ -5914,7 +5917,7 @@
             {
               "date": "2026-12-23",
               "nav_chf": 136690.3,
-              "note": "europe session run"
+              "note": "us session run"
             }
           ],
           "trades": [],
@@ -6701,7 +6704,7 @@
             {
               "date": "2026-12-23",
               "nav_chf": 136690.3,
-              "note": "europe session run"
+              "note": "us session run"
             }
           ],
           "trades": [],
@@ -8748,7 +8751,7 @@
             {
               "date": "2026-12-23",
               "nav_chf": 136690.3,
-              "note": "europe session run"
+              "note": "us session run"
             }
           ],
           "trades": [],
@@ -8759,18 +8762,18 @@
             "signal_date": "2026-12-22",
             "targets": {},
             "reason": "bi-weekly drift check; core defensive: CHF cash (gold below 200d SMA); sleeve: ^GSPC below 200d band -> defensive: CHF cash (gold below 200d SMA)",
-            "created_at": "2026-12-23T09:36:41+01:00",
-            "created_session": "europe",
+            "created_at": "2026-12-23T16:12:56+01:00",
+            "created_session": "us",
             "fresh": true,
             "attempts": 1,
             "status": "complete",
             "deferred": [],
             "last_attempt": {
-              "at": "2026-12-23T09:36:41+01:00",
-              "session": "europe",
+              "at": "2026-12-23T16:12:56+01:00",
+              "session": "us",
               "fills": 0
             },
-            "completed_at": "2026-12-23T09:36:41+01:00"
+            "completed_at": "2026-12-23T16:12:56+01:00"
           }
         },
         "comparison_vs_previous": {
