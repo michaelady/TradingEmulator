@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-23T22:41:36+01:00",
+  "generated_at": "2026-12-24T02:51:30+01:00",
   "as_of": "2026-12-23",
   "inception_date": "2026-12-11",
   "source": {
@@ -3788,50 +3788,50 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-23T16:12:56+01:00",
+    "live_last_run": "2026-12-24T02:51:30+01:00",
     "indicators_last_close": {
       "^GSPC": {
-        "close": 7318.0698,
-        "sma200": 7385.0706
+        "close": 7378.4399,
+        "sma200": 7388.0554
       },
       "^NDX": {
-        "close": 27528.2559,
-        "sma50": 27747.0147,
-        "sma200": 28268.9487,
-        "vol20_annual": 0.3022
+        "close": 27865.043,
+        "sma50": 27692.926,
+        "sma200": 28283.4916,
+        "vol20_annual": 0.2933
       },
       "ZGLD.SW": {
-        "close": 944.3,
-        "sma200": 1024.8155
+        "close": 919.3,
+        "sma200": 1023.1831
       },
       "shadow_rankings": {
         "S1_top3_if_regime_on": [
           {
-            "symbol": "MU",
-            "exchange": "NYSE/Nasdaq",
-            "blended_momentum_pct": 104.8
-          },
-          {
             "symbol": "GMAB.CO",
             "exchange": "Nasdaq Copenhagen",
-            "blended_momentum_pct": 98.2
+            "blended_momentum_pct": 96.1
           },
           {
-            "symbol": "AMD",
+            "symbol": "MU",
             "exchange": "NYSE/Nasdaq",
-            "blended_momentum_pct": 80.7
+            "blended_momentum_pct": 86.2
+          },
+          {
+            "symbol": "6098.T",
+            "exchange": "Tokyo Stock Exchange",
+            "blended_momentum_pct": 75.3
           }
         ],
         "S3_sleeve_top2_if_regime_on": [
           {
-            "symbol": "PME.AX",
-            "exchange": "Australian Securities Exchange",
-            "rel_strength_63d_pct": 66.4
+            "symbol": "BHC",
+            "exchange": "NYSE/Nasdaq",
+            "rel_strength_63d_pct": 62.8
           },
           {
             "symbol": "WKL.AS",
             "exchange": "Euronext Amsterdam",
-            "rel_strength_63d_pct": 40.0
+            "rel_strength_63d_pct": 39.1
           }
         ]
       },
@@ -4385,18 +4385,6 @@
     },
     "session_runs": [
       {
-        "session": "asia",
-        "at": "2026-12-21T02:58:05+01:00",
-        "forced": false,
-        "signal_date": "2026-12-18",
-        "open_instruments": [],
-        "strategies": {
-          "S1_momentum_leaders": "no orders (holdings match latest targets)",
-          "S2_leveraged_trend": "no orders (holdings match latest targets)",
-          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
-        }
-      },
-      {
         "session": "europe",
         "at": "2026-12-21T09:35:29+01:00",
         "forced": false,
@@ -4499,6 +4487,18 @@
             "fills": [],
             "deferred": []
           }
+        }
+      },
+      {
+        "session": "asia",
+        "at": "2026-12-24T02:51:30+01:00",
+        "forced": false,
+        "signal_date": "2026-12-23",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": "no orders (holdings match latest targets)",
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
         }
       }
     ],
@@ -5936,6 +5936,11 @@
               "date": "2026-12-23",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-24",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -5995,8 +6000,8 @@
           }
         },
         "next_signal": {
-          "signal_date": "2026-12-22",
-          "execute_on": "2026-12-23",
+          "signal_date": "2026-12-23",
+          "execute_on": "2026-12-24",
           "targets": {},
           "cash_weight": 1,
           "rebalance_due": false,
@@ -6723,6 +6728,11 @@
               "date": "2026-12-23",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-24",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -6767,8 +6777,8 @@
           "note": "S2 trades only QQQ3.L / LQQ.PA / ZGLD.SW - universe expansion does not affect it; change vs previous run = Degiro per-exchange fees + holiday-aware fills"
         },
         "next_signal": {
-          "signal_date": "2026-12-22",
-          "execute_on": "2026-12-23",
+          "signal_date": "2026-12-23",
+          "execute_on": "2026-12-24",
           "targets": {},
           "cash_weight": 1,
           "rebalance_due": false,
@@ -8770,6 +8780,11 @@
               "date": "2026-12-23",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-24",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -8845,11 +8860,11 @@
           }
         },
         "next_signal": {
-          "signal_date": "2026-12-22",
-          "execute_on": "2026-12-23",
+          "signal_date": "2026-12-23",
+          "execute_on": "2026-12-24",
           "targets": {},
           "cash_weight": 1,
-          "rebalance_due": true,
+          "rebalance_due": false,
           "last_signal_change": "2026-12-22",
           "reason": "bi-weekly drift check; core defensive: CHF cash (gold below 200d SMA); sleeve: ^GSPC below 200d band -> defensive: CHF cash (gold below 200d SMA)",
           "regime": {
