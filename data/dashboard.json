@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-25T02:54:32+01:00",
+  "generated_at": "2026-12-25T09:33:56+01:00",
   "as_of": "2026-12-24",
   "inception_date": "2026-12-11",
   "source": {
@@ -3806,7 +3806,7 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-25T02:54:32+01:00",
+    "live_last_run": "2026-12-25T09:33:56+01:00",
     "indicators_last_close": {
       "^GSPC": {
         "close": 7430.9302,
@@ -4403,21 +4403,6 @@
     },
     "session_runs": [
       {
-        "session": "europe",
-        "at": "2026-12-23T09:36:41+01:00",
-        "forced": false,
-        "signal_date": "2026-12-22",
-        "open_instruments": [],
-        "strategies": {
-          "S1_momentum_leaders": "no orders (holdings match latest targets)",
-          "S2_leveraged_trend": "no orders (holdings match latest targets)",
-          "S3_breakout_hybrid": {
-            "fills": [],
-            "deferred": []
-          }
-        }
-      },
-      {
         "session": "us",
         "at": "2026-12-23T16:12:56+01:00",
         "forced": false,
@@ -4547,6 +4532,56 @@
               [
                 "buy",
                 4521,
+                "BHC",
+                "exchange closed / not in this session"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "session": "europe",
+        "at": "2026-12-25T09:33:56+01:00",
+        "forced": false,
+        "signal_date": "2026-12-24",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": {
+            "fills": [],
+            "deferred": [
+              [
+                "buy",
+                99,
+                "GMAB.CO",
+                "exchange closed / not in this session"
+              ],
+              [
+                "buy",
+                69,
+                "MU",
+                "exchange closed / not in this session"
+              ],
+              [
+                "buy",
+                224,
+                "ANET",
+                "exchange closed / not in this session"
+              ]
+            ]
+          },
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": {
+            "fills": [],
+            "deferred": [
+              [
+                "buy",
+                224,
+                "PME.AX",
+                "exchange closed / not in this session"
+              ],
+              [
+                "buy",
+                4529,
                 "BHC",
                 "exchange closed / not in this session"
               ]
@@ -5998,7 +6033,7 @@
             {
               "date": "2026-12-25",
               "nav_chf": 136690.3,
-              "note": "asia session run"
+              "note": "europe session run"
             }
           ],
           "trades": [],
@@ -6015,7 +6050,7 @@
             "created_at": "2026-12-25T02:54:32+01:00",
             "created_session": "asia",
             "fresh": true,
-            "attempts": 1,
+            "attempts": 2,
             "status": "pending - exchange(s) closed",
             "deferred": [
               {
@@ -6029,7 +6064,7 @@
               {
                 "symbol": "MU",
                 "side": "buy",
-                "quantity": 68,
+                "quantity": 69,
                 "exchange": "NYSE/Nasdaq",
                 "reason": "exchange closed / not in this session",
                 "next_session": "us"
@@ -6037,15 +6072,15 @@
               {
                 "symbol": "ANET",
                 "side": "buy",
-                "quantity": 223,
+                "quantity": 224,
                 "exchange": "NYSE/Nasdaq",
                 "reason": "exchange closed / not in this session",
                 "next_session": "us"
               }
             ],
             "last_attempt": {
-              "at": "2026-12-25T02:54:32+01:00",
-              "session": "asia",
+              "at": "2026-12-25T09:33:56+01:00",
+              "session": "europe",
               "fills": 0
             },
             "had_fills": false
@@ -6866,7 +6901,7 @@
             {
               "date": "2026-12-25",
               "nav_chf": 136690.3,
-              "note": "asia session run"
+              "note": "europe session run"
             }
           ],
           "trades": [],
@@ -8923,7 +8958,7 @@
             {
               "date": "2026-12-25",
               "nav_chf": 136690.3,
-              "note": "asia session run"
+              "note": "europe session run"
             }
           ],
           "trades": [],
@@ -8939,7 +8974,7 @@
             "created_at": "2026-12-25T02:54:32+01:00",
             "created_session": "asia",
             "fresh": true,
-            "attempts": 1,
+            "attempts": 2,
             "status": "pending - exchange(s) closed",
             "deferred": [
               {
@@ -8953,15 +8988,15 @@
               {
                 "symbol": "BHC",
                 "side": "buy",
-                "quantity": 4521,
+                "quantity": 4529,
                 "exchange": "NYSE/Nasdaq",
                 "reason": "exchange closed / not in this session",
                 "next_session": "us"
               }
             ],
             "last_attempt": {
-              "at": "2026-12-25T02:54:32+01:00",
-              "session": "asia",
+              "at": "2026-12-25T09:33:56+01:00",
+              "session": "europe",
               "fills": 0
             },
             "had_fills": false
