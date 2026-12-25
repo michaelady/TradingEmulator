@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-24T22:33:44+01:00",
+  "generated_at": "2026-12-25T02:54:32+01:00",
   "as_of": "2026-12-24",
   "inception_date": "2026-12-11",
   "source": {
@@ -3806,50 +3806,50 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-24T16:18:52+01:00",
+    "live_last_run": "2026-12-25T02:54:32+01:00",
     "indicators_last_close": {
       "^GSPC": {
-        "close": 7378.4399,
-        "sma200": 7388.0554
+        "close": 7430.9302,
+        "sma200": 7391.3311
       },
       "^NDX": {
-        "close": 27865.043,
-        "sma50": 27692.926,
-        "sma200": 28283.4916,
-        "vol20_annual": 0.2933
+        "close": 28003.5117,
+        "sma50": 27653.9798,
+        "sma200": 28298.684,
+        "vol20_annual": 0.2912
       },
       "ZGLD.SW": {
-        "close": 919.3,
-        "sma200": 1023.1831
+        "close": 919.4,
+        "sma200": 1021.8056
       },
       "shadow_rankings": {
         "S1_top3_if_regime_on": [
           {
             "symbol": "GMAB.CO",
             "exchange": "Nasdaq Copenhagen",
-            "blended_momentum_pct": 96.1
+            "blended_momentum_pct": 94.7
           },
           {
             "symbol": "MU",
             "exchange": "NYSE/Nasdaq",
-            "blended_momentum_pct": 86.2
+            "blended_momentum_pct": 89.1
           },
           {
-            "symbol": "6098.T",
-            "exchange": "Tokyo Stock Exchange",
-            "blended_momentum_pct": 75.3
+            "symbol": "ANET",
+            "exchange": "NYSE/Nasdaq",
+            "blended_momentum_pct": 75.1
           }
         ],
         "S3_sleeve_top2_if_regime_on": [
           {
-            "symbol": "BHC",
-            "exchange": "NYSE/Nasdaq",
-            "rel_strength_63d_pct": 62.8
+            "symbol": "PME.AX",
+            "exchange": "Australian Securities Exchange",
+            "rel_strength_63d_pct": 61.6
           },
           {
-            "symbol": "WKL.AS",
-            "exchange": "Euronext Amsterdam",
-            "rel_strength_63d_pct": 39.1
+            "symbol": "BHC",
+            "exchange": "NYSE/Nasdaq",
+            "rel_strength_63d_pct": 59.3
           }
         ]
       },
@@ -4403,21 +4403,6 @@
     },
     "session_runs": [
       {
-        "session": "asia",
-        "at": "2026-12-23T02:56:49+01:00",
-        "forced": false,
-        "signal_date": "2026-12-22",
-        "open_instruments": [],
-        "strategies": {
-          "S1_momentum_leaders": "no orders (holdings match latest targets)",
-          "S2_leveraged_trend": "no orders (holdings match latest targets)",
-          "S3_breakout_hybrid": {
-            "fills": [],
-            "deferred": []
-          }
-        }
-      },
-      {
         "session": "europe",
         "at": "2026-12-23T09:36:41+01:00",
         "forced": false,
@@ -4517,6 +4502,56 @@
           "S1_momentum_leaders": "no orders (holdings match latest targets)",
           "S2_leveraged_trend": "no orders (holdings match latest targets)",
           "S3_breakout_hybrid": "no orders (holdings match latest targets)"
+        }
+      },
+      {
+        "session": "asia",
+        "at": "2026-12-25T02:54:32+01:00",
+        "forced": false,
+        "signal_date": "2026-12-24",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": {
+            "fills": [],
+            "deferred": [
+              [
+                "buy",
+                99,
+                "GMAB.CO",
+                "exchange closed / not in this session"
+              ],
+              [
+                "buy",
+                68,
+                "MU",
+                "exchange closed / not in this session"
+              ],
+              [
+                "buy",
+                223,
+                "ANET",
+                "exchange closed / not in this session"
+              ]
+            ]
+          },
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": {
+            "fills": [],
+            "deferred": [
+              [
+                "buy",
+                224,
+                "PME.AX",
+                "exchange closed / not in this session"
+              ],
+              [
+                "buy",
+                4521,
+                "BHC",
+                "exchange closed / not in this session"
+              ]
+            ]
+          }
         }
       }
     ],
@@ -5905,7 +5940,7 @@
           }
         ],
         "live": {
-          "status": "cash - awaiting first signal",
+          "status": "defensive cash (orders pending)",
           "cash_chf": 136690.3,
           "nav_chf": 136690.3,
           "positions": {},
@@ -5959,12 +5994,62 @@
               "date": "2026-12-24",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-25",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
           "return_since_start_pct": 0.0,
           "last_rebalance": null,
-          "pending_plan": null,
+          "pending_plan": {
+            "signal_date": "2026-12-24",
+            "targets": {
+              "GMAB.CO": 0.3333,
+              "MU": 0.3333,
+              "ANET": 0.3333
+            },
+            "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: GMAB.CO +95%, MU +89%, ANET +75%",
+            "created_at": "2026-12-25T02:54:32+01:00",
+            "created_session": "asia",
+            "fresh": true,
+            "attempts": 1,
+            "status": "pending - exchange(s) closed",
+            "deferred": [
+              {
+                "symbol": "GMAB.CO",
+                "side": "buy",
+                "quantity": 99,
+                "exchange": "Nasdaq Copenhagen",
+                "reason": "exchange closed / not in this session",
+                "next_session": "europe"
+              },
+              {
+                "symbol": "MU",
+                "side": "buy",
+                "quantity": 68,
+                "exchange": "NYSE/Nasdaq",
+                "reason": "exchange closed / not in this session",
+                "next_session": "us"
+              },
+              {
+                "symbol": "ANET",
+                "side": "buy",
+                "quantity": 223,
+                "exchange": "NYSE/Nasdaq",
+                "reason": "exchange closed / not in this session",
+                "next_session": "us"
+              }
+            ],
+            "last_attempt": {
+              "at": "2026-12-25T02:54:32+01:00",
+              "session": "asia",
+              "fills": 0
+            },
+            "had_fills": false
+          },
           "last_completed_plan": null
         },
         "comparison_vs_previous": {
@@ -6018,17 +6103,43 @@
           }
         },
         "next_signal": {
-          "signal_date": "2026-12-23",
-          "execute_on": "2026-12-24",
-          "targets": {},
-          "cash_weight": 1,
-          "rebalance_due": false,
-          "last_signal_change": "2026-12-10",
-          "reason": "^GSPC regime OFF (below 200d SMA band) -> defensive: CHF cash (gold below 200d SMA)",
-          "regime": {
-            "bull": false
+          "signal_date": "2026-12-24",
+          "execute_on": "2026-12-25",
+          "targets": {
+            "GMAB.CO": 0.3333,
+            "MU": 0.3333,
+            "ANET": 0.3333
           },
-          "instruments": {}
+          "cash_weight": 0.0,
+          "rebalance_due": true,
+          "last_signal_change": "2026-12-24",
+          "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: GMAB.CO +95%, MU +89%, ANET +75%",
+          "regime": {
+            "bull": true
+          },
+          "instruments": {
+            "GMAB.CO": {
+              "name": "Genmab A/S",
+              "exchange": "Nasdaq Copenhagen",
+              "region": "europe",
+              "fills_in_session": "europe",
+              "currency": "DKK"
+            },
+            "MU": {
+              "name": "Micron Technology, Inc.",
+              "exchange": "NYSE/Nasdaq",
+              "region": "us",
+              "fills_in_session": "us",
+              "currency": "USD"
+            },
+            "ANET": {
+              "name": "Arista Networks, Inc.",
+              "exchange": "NYSE/Nasdaq",
+              "region": "us",
+              "fills_in_session": "us",
+              "currency": "USD"
+            }
+          }
         },
         "simulated": true
       },
@@ -6751,6 +6862,11 @@
               "date": "2026-12-24",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-25",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -6795,8 +6911,8 @@
           "note": "S2 trades only QQQ3.L / LQQ.PA / ZGLD.SW - universe expansion does not affect it; change vs previous run = Degiro per-exchange fees + holiday-aware fills"
         },
         "next_signal": {
-          "signal_date": "2026-12-23",
-          "execute_on": "2026-12-24",
+          "signal_date": "2026-12-24",
+          "execute_on": "2026-12-25",
           "targets": {},
           "cash_weight": 1,
           "rebalance_due": false,
@@ -8749,7 +8865,7 @@
           }
         ],
         "live": {
-          "status": "defensive cash",
+          "status": "defensive cash (orders pending)",
           "cash_chf": 136690.3,
           "nav_chf": 136690.3,
           "positions": {},
@@ -8803,12 +8919,53 @@
               "date": "2026-12-24",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-25",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
           "return_since_start_pct": 0.0,
           "last_rebalance": null,
-          "pending_plan": null,
+          "pending_plan": {
+            "signal_date": "2026-12-24",
+            "targets": {
+              "PME.AX": 0.25,
+              "BHC": 0.25
+            },
+            "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: PME.AX RS +62%, BHC RS +59%",
+            "created_at": "2026-12-25T02:54:32+01:00",
+            "created_session": "asia",
+            "fresh": true,
+            "attempts": 1,
+            "status": "pending - exchange(s) closed",
+            "deferred": [
+              {
+                "symbol": "PME.AX",
+                "side": "buy",
+                "quantity": 224,
+                "exchange": "Australian Securities Exchange",
+                "reason": "exchange closed / not in this session",
+                "next_session": "asia"
+              },
+              {
+                "symbol": "BHC",
+                "side": "buy",
+                "quantity": 4521,
+                "exchange": "NYSE/Nasdaq",
+                "reason": "exchange closed / not in this session",
+                "next_session": "us"
+              }
+            ],
+            "last_attempt": {
+              "at": "2026-12-25T02:54:32+01:00",
+              "session": "asia",
+              "fills": 0
+            },
+            "had_fills": false
+          },
           "last_completed_plan": {
             "signal_date": "2026-12-22",
             "targets": {},
@@ -8878,18 +9035,36 @@
           }
         },
         "next_signal": {
-          "signal_date": "2026-12-23",
-          "execute_on": "2026-12-24",
-          "targets": {},
-          "cash_weight": 1,
-          "rebalance_due": false,
-          "last_signal_change": "2026-12-22",
-          "reason": "bi-weekly drift check; core defensive: CHF cash (gold below 200d SMA); sleeve: ^GSPC below 200d band -> defensive: CHF cash (gold below 200d SMA)",
+          "signal_date": "2026-12-24",
+          "execute_on": "2026-12-25",
+          "targets": {
+            "PME.AX": 0.25,
+            "BHC": 0.25
+          },
+          "cash_weight": 0.5,
+          "rebalance_due": true,
+          "last_signal_change": "2026-12-24",
+          "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: PME.AX RS +62%, BHC RS +59%",
           "regime": {
             "ndx_bull": false,
-            "spx_bull": false
+            "spx_bull": true
           },
-          "instruments": {}
+          "instruments": {
+            "PME.AX": {
+              "name": "Pro Medicus Limited",
+              "exchange": "Australian Securities Exchange",
+              "region": "asia",
+              "fills_in_session": "asia",
+              "currency": "AUD"
+            },
+            "BHC": {
+              "name": "Bausch Health Companies Inc.",
+              "exchange": "NYSE/Nasdaq",
+              "region": "us",
+              "fills_in_session": "us",
+              "currency": "USD"
+            }
+          }
         },
         "simulated": true
       }
