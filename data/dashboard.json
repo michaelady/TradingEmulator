@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-28T16:23:11+01:00",
+  "generated_at": "2026-12-28T16:23:15+01:00",
   "as_of": "2026-12-24",
   "inception_date": "2026-12-11",
   "source": {
@@ -6090,7 +6090,7 @@
           }
         ],
         "live": {
-          "status": "invested (orders pending)",
+          "status": "invested",
           "cash_chf": 863.89,
           "nav_chf": 136505.41,
           "positions": {
@@ -6281,7 +6281,8 @@
           ],
           "return_since_start_pct": -0.135,
           "last_rebalance": "2026-12-28T16:23:06+01:00",
-          "pending_plan": {
+          "pending_plan": null,
+          "last_completed_plan": {
             "signal_date": "2026-12-24",
             "targets": {
               "GMAB.CO": 0.3333,
@@ -6292,34 +6293,17 @@
             "created_at": "2026-12-25T02:54:32+01:00",
             "created_session": "asia",
             "fresh": true,
-            "attempts": 5,
-            "status": "partially filled - waiting for exchange sessions",
-            "deferred": [
-              {
-                "symbol": "MU",
-                "side": "buy",
-                "quantity": 68,
-                "exchange": "NYSE/Nasdaq",
-                "reason": "exchange closed / not in this session",
-                "next_session": "us"
-              },
-              {
-                "symbol": "ANET",
-                "side": "buy",
-                "quantity": 222,
-                "exchange": "NYSE/Nasdaq",
-                "reason": "exchange closed / not in this session",
-                "next_session": "us"
-              }
-            ],
+            "attempts": 6,
+            "status": "complete",
+            "deferred": [],
             "last_attempt": {
-              "at": "2026-12-28T09:40:59+01:00",
-              "session": "europe",
-              "fills": 1
+              "at": "2026-12-28T16:23:06+01:00",
+              "session": "us",
+              "fills": 2
             },
-            "had_fills": true
-          },
-          "last_completed_plan": null
+            "had_fills": true,
+            "completed_at": "2026-12-28T16:23:06+01:00"
+          }
         },
         "comparison_vs_previous": {
           "previous_run_95_names_flat_fees": {
@@ -9140,9 +9124,23 @@
         ],
         "live": {
           "status": "defensive cash (orders pending)",
-          "cash_chf": 136690.3,
-          "nav_chf": 136690.3,
-          "positions": {},
+          "cash_chf": 102658.01,
+          "nav_chf": 136586.62,
+          "positions": {
+            "BHC": {
+              "shares": 4544,
+              "cost_chf": 34032.29,
+              "currency": "USD",
+              "exchange": "NYSE/Nasdaq",
+              "region": "us",
+              "last_price": 8.635,
+              "fx_to_chf": 0.8647,
+              "price_time": "2026-12-28T16:21:06+01:00",
+              "market_value_chf": 33928.61,
+              "unrealized_chf": -103.68,
+              "weight_pct": 24.84
+            }
+          },
           "nav_history": [
             {
               "date": "2026-12-11",
@@ -9205,9 +9203,37 @@
               "note": "europe session run"
             }
           ],
-          "trades": [],
-          "return_since_start_pct": 0.0,
-          "last_rebalance": null,
+          "trades": [
+            {
+              "timestamp": "2026-12-28T16:23:06+01:00",
+              "strategy": "S3_breakout_hybrid",
+              "symbol": "BHC",
+              "exchange": "NYSE/Nasdaq",
+              "region": "us",
+              "side": "buy",
+              "quantity": 4544,
+              "reference_price": 8.635,
+              "fill_price": 8.639317,
+              "currency": "USD",
+              "fx_rate_to_chf": 0.8647,
+              "gross_chf": 33945.58,
+              "commission_chf": 86.71,
+              "fee_breakdown": {
+                "degiro_commission_handling_chf": 1.84,
+                "autofx_chf": 84.86,
+                "transaction_tax_chf": 0.0
+              },
+              "slippage_bps": 5,
+              "rationale": "[live us session; signal 2026-12-24 close] core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: PME.AX RS +62%, BHC RS +59%",
+              "simulated": true,
+              "net_cash_chf": -34032.29,
+              "id": "S3-0001",
+              "session": "us",
+              "price_time": "2026-12-28T16:21:06+01:00"
+            }
+          ],
+          "return_since_start_pct": -0.076,
+          "last_rebalance": "2026-12-28T16:23:06+01:00",
           "pending_plan": {
             "signal_date": "2026-12-24",
             "targets": {
