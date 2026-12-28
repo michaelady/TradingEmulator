@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-25T22:35:39+01:00",
+  "generated_at": "2026-12-28T02:53:45+01:00",
   "as_of": "2026-12-24",
   "inception_date": "2026-12-11",
   "source": {
@@ -3806,15 +3806,15 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-25T16:19:11+01:00",
+    "live_last_run": "2026-12-28T02:53:45+01:00",
     "indicators_last_close": {
       "^GSPC": {
         "close": 7430.9302,
         "sma200": 7391.3311
       },
       "^NDX": {
-        "close": 28003.5117,
-        "sma50": 27653.9798,
+        "close": 28003.5098,
+        "sma50": 27653.9797,
         "sma200": 28298.684,
         "vol20_annual": 0.2912
       },
@@ -3830,14 +3830,14 @@
             "blended_momentum_pct": 94.7
           },
           {
-            "symbol": "MU",
-            "exchange": "NYSE/Nasdaq",
-            "blended_momentum_pct": 89.1
-          },
-          {
             "symbol": "ANET",
             "exchange": "NYSE/Nasdaq",
-            "blended_momentum_pct": 75.1
+            "blended_momentum_pct": 77.1
+          },
+          {
+            "symbol": "6098.T",
+            "exchange": "Tokyo Stock Exchange",
+            "blended_momentum_pct": 73.9
           }
         ],
         "S3_sleeve_top2_if_regime_on": [
@@ -3849,7 +3849,7 @@
           {
             "symbol": "BHC",
             "exchange": "NYSE/Nasdaq",
-            "rel_strength_63d_pct": 59.3
+            "rel_strength_63d_pct": 59.5
           }
         ]
       },
@@ -4404,18 +4404,6 @@
     "session_runs": [
       {
         "session": "asia",
-        "at": "2026-12-24T02:51:30+01:00",
-        "forced": false,
-        "signal_date": "2026-12-23",
-        "open_instruments": [],
-        "strategies": {
-          "S1_momentum_leaders": "no orders (holdings match latest targets)",
-          "S2_leveraged_trend": "no orders (holdings match latest targets)",
-          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
-        }
-      },
-      {
-        "session": "asia",
         "at": "2026-12-24T02:52:13+01:00",
         "forced": false,
         "signal_date": "2026-12-23",
@@ -4617,6 +4605,58 @@
               [
                 "buy",
                 4529,
+                "BHC",
+                "exchange closed / not in this session"
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "session": "asia",
+        "at": "2026-12-28T02:53:45+01:00",
+        "forced": false,
+        "signal_date": "2026-12-24",
+        "open_instruments": [
+          "6098.T"
+        ],
+        "strategies": {
+          "S1_momentum_leaders": {
+            "fills": [],
+            "deferred": [
+              [
+                "buy",
+                99,
+                "GMAB.CO",
+                "exchange closed / not in this session"
+              ],
+              [
+                "buy",
+                68,
+                "MU",
+                "exchange closed / not in this session"
+              ],
+              [
+                "buy",
+                223,
+                "ANET",
+                "exchange closed / not in this session"
+              ]
+            ]
+          },
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": {
+            "fills": [],
+            "deferred": [
+              [
+                "buy",
+                225,
+                "PME.AX",
+                "exchange closed / not in this session"
+              ],
+              [
+                "buy",
+                4517,
                 "BHC",
                 "exchange closed / not in this session"
               ]
@@ -6069,6 +6109,11 @@
               "date": "2026-12-25",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-28",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -6085,7 +6130,7 @@
             "created_at": "2026-12-25T02:54:32+01:00",
             "created_session": "asia",
             "fresh": true,
-            "attempts": 3,
+            "attempts": 4,
             "status": "pending - exchange(s) closed",
             "deferred": [
               {
@@ -6099,7 +6144,7 @@
               {
                 "symbol": "MU",
                 "side": "buy",
-                "quantity": 69,
+                "quantity": 68,
                 "exchange": "NYSE/Nasdaq",
                 "reason": "exchange closed / not in this session",
                 "next_session": "us"
@@ -6107,15 +6152,15 @@
               {
                 "symbol": "ANET",
                 "side": "buy",
-                "quantity": 224,
+                "quantity": 223,
                 "exchange": "NYSE/Nasdaq",
                 "reason": "exchange closed / not in this session",
                 "next_session": "us"
               }
             ],
             "last_attempt": {
-              "at": "2026-12-25T16:19:11+01:00",
-              "session": "us",
+              "at": "2026-12-28T02:53:45+01:00",
+              "session": "asia",
               "fills": 0
             },
             "had_fills": false
@@ -6177,13 +6222,13 @@
           "execute_on": "2026-12-25",
           "targets": {
             "GMAB.CO": 0.3333,
-            "MU": 0.3333,
-            "ANET": 0.3333
+            "ANET": 0.3333,
+            "6098.T": 0.3333
           },
           "cash_weight": 0.0,
           "rebalance_due": true,
           "last_signal_change": "2026-12-24",
-          "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: GMAB.CO +95%, MU +89%, ANET +75%",
+          "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: GMAB.CO +95%, ANET +77%, 6098.T +74%",
           "regime": {
             "bull": true
           },
@@ -6195,19 +6240,19 @@
               "fills_in_session": "europe",
               "currency": "DKK"
             },
-            "MU": {
-              "name": "Micron Technology, Inc.",
-              "exchange": "NYSE/Nasdaq",
-              "region": "us",
-              "fills_in_session": "us",
-              "currency": "USD"
-            },
             "ANET": {
               "name": "Arista Networks, Inc.",
               "exchange": "NYSE/Nasdaq",
               "region": "us",
               "fills_in_session": "us",
               "currency": "USD"
+            },
+            "6098.T": {
+              "name": "Recruit Holdings Co., Ltd.",
+              "exchange": "Tokyo Stock Exchange",
+              "region": "asia",
+              "fills_in_session": "asia",
+              "currency": "JPY"
             }
           }
         },
@@ -6937,6 +6982,11 @@
               "date": "2026-12-25",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-28",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -8994,6 +9044,11 @@
               "date": "2026-12-25",
               "nav_chf": 136690.3,
               "note": "end-of-day mark"
+            },
+            {
+              "date": "2026-12-28",
+              "nav_chf": 136690.3,
+              "note": "asia session run"
             }
           ],
           "trades": [],
@@ -9009,13 +9064,13 @@
             "created_at": "2026-12-25T02:54:32+01:00",
             "created_session": "asia",
             "fresh": true,
-            "attempts": 3,
+            "attempts": 4,
             "status": "pending - exchange(s) closed",
             "deferred": [
               {
                 "symbol": "PME.AX",
                 "side": "buy",
-                "quantity": 224,
+                "quantity": 225,
                 "exchange": "Australian Securities Exchange",
                 "reason": "exchange closed / not in this session",
                 "next_session": "asia"
@@ -9023,15 +9078,15 @@
               {
                 "symbol": "BHC",
                 "side": "buy",
-                "quantity": 4529,
+                "quantity": 4517,
                 "exchange": "NYSE/Nasdaq",
                 "reason": "exchange closed / not in this session",
                 "next_session": "us"
               }
             ],
             "last_attempt": {
-              "at": "2026-12-25T16:19:11+01:00",
-              "session": "us",
+              "at": "2026-12-28T02:53:45+01:00",
+              "session": "asia",
               "fills": 0
             },
             "had_fills": false
@@ -9114,7 +9169,7 @@
           "cash_weight": 0.5,
           "rebalance_due": true,
           "last_signal_change": "2026-12-24",
-          "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: PME.AX RS +62%, BHC RS +59%",
+          "reason": "core defensive: CHF cash (gold below 200d SMA); sleeve breakout leaders: PME.AX RS +62%, BHC RS +60%",
           "regime": {
             "ndx_bull": false,
             "spx_bull": true
