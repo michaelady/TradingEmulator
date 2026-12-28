@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-28T16:23:06+01:00",
+  "generated_at": "2026-12-28T16:23:11+01:00",
   "as_of": "2026-12-24",
   "inception_date": "2026-12-11",
   "source": {
@@ -6091,8 +6091,8 @@
         ],
         "live": {
           "status": "invested (orders pending)",
-          "cash_chf": 46246.23,
-          "nav_chf": 136643.05,
+          "cash_chf": 863.89,
+          "nav_chf": 136505.41,
           "positions": {
             "GMAB.CO": {
               "shares": 99,
@@ -6105,7 +6105,7 @@
               "price_time": "2026-12-28T16:22:12+01:00",
               "market_value_chf": 45401.38,
               "unrealized_chf": 89.64,
-              "weight_pct": 33.23
+              "weight_pct": 33.26
             },
             "MU": {
               "shares": 70,
@@ -6118,7 +6118,20 @@
               "price_time": "2026-12-28T16:23:05+01:00",
               "market_value_chf": 44995.44,
               "unrealized_chf": -136.89,
-              "weight_pct": 32.93
+              "weight_pct": 32.96
+            },
+            "ANET": {
+              "shares": 224,
+              "cost_chf": 45382.34,
+              "currency": "USD",
+              "exchange": "NYSE/Nasdaq",
+              "region": "us",
+              "last_price": 233.59,
+              "fx_to_chf": 0.8647,
+              "price_time": "2026-12-28T16:23:00+01:00",
+              "market_value_chf": 45244.7,
+              "unrealized_chf": -137.64,
+              "weight_pct": 33.14
             }
           },
           "nav_history": [
@@ -6237,9 +6250,36 @@
               "id": "S1-0002",
               "session": "us",
               "price_time": "2026-12-28T16:23:05+01:00"
+            },
+            {
+              "timestamp": "2026-12-28T16:23:06+01:00",
+              "strategy": "S1_momentum_leaders",
+              "symbol": "ANET",
+              "exchange": "NYSE/Nasdaq",
+              "region": "us",
+              "side": "buy",
+              "quantity": 224,
+              "reference_price": 233.59,
+              "fill_price": 233.706795,
+              "currency": "USD",
+              "fx_rate_to_chf": 0.8647,
+              "gross_chf": 45267.32,
+              "commission_chf": 115.01,
+              "fee_breakdown": {
+                "degiro_commission_handling_chf": 1.84,
+                "autofx_chf": 113.17,
+                "transaction_tax_chf": 0.0
+              },
+              "slippage_bps": 5,
+              "rationale": "[live us session; signal 2026-12-24 close] ^GSPC regime ON: top-3 blended 6/12m momentum: GMAB.CO +95%, MU +89%, ANET +75%",
+              "simulated": true,
+              "net_cash_chf": -45382.34,
+              "id": "S1-0003",
+              "session": "us",
+              "price_time": "2026-12-28T16:23:00+01:00"
             }
           ],
-          "return_since_start_pct": -0.035,
+          "return_since_start_pct": -0.135,
           "last_rebalance": "2026-12-28T16:23:06+01:00",
           "pending_plan": {
             "signal_date": "2026-12-24",
