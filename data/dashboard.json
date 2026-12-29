@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-29T09:36:23+01:00",
+  "generated_at": "2026-12-29T16:22:59+01:00",
   "as_of": "2026-12-28",
   "inception_date": "2026-12-11",
   "source": {
@@ -6209,8 +6209,8 @@
         ],
         "live": {
           "status": "invested (orders pending)",
-          "cash_chf": 863.89,
-          "nav_chf": 136699.56,
+          "cash_chf": 44821.11,
+          "nav_chf": 135639.97,
           "positions": {
             "GMAB.CO": {
               "shares": 99,
@@ -6218,25 +6218,12 @@
               "currency": "DKK",
               "exchange": "Nasdaq Copenhagen",
               "region": "europe",
-              "last_price": 3702.0,
-              "fx_to_chf": 0.12346437346437346,
-              "price_time": "2026-12-29T09:35:19+01:00",
-              "market_value_chf": 45249.45,
-              "unrealized_chf": -62.29,
-              "weight_pct": 33.1
-            },
-            "MU": {
-              "shares": 70,
-              "cost_chf": 45132.33,
-              "currency": "USD",
-              "exchange": "NYSE/Nasdaq",
-              "region": "us",
-              "last_price": 746.26,
-              "fx_to_chf": 0.8643,
-              "price_time": "2026-12-28T22:00:00+01:00",
-              "market_value_chf": 45149.48,
-              "unrealized_chf": 17.15,
-              "weight_pct": 33.03
+              "last_price": 3692.0,
+              "fx_to_chf": 0.12367733367604848,
+              "price_time": "2026-12-29T16:22:48+01:00",
+              "market_value_chf": 45205.05,
+              "unrealized_chf": -106.69,
+              "weight_pct": 33.33
             },
             "ANET": {
               "shares": 224,
@@ -6244,12 +6231,12 @@
               "currency": "USD",
               "exchange": "NYSE/Nasdaq",
               "region": "us",
-              "last_price": 234.69,
-              "fx_to_chf": 0.8643,
-              "price_time": "2026-12-28T22:00:02+01:00",
-              "market_value_chf": 45436.74,
-              "unrealized_chf": 54.4,
-              "weight_pct": 33.24
+              "last_price": 235.115,
+              "fx_to_chf": 0.8661,
+              "price_time": "2026-12-29T16:22:56+01:00",
+              "market_value_chf": 45613.81,
+              "unrealized_chf": 231.47,
+              "weight_pct": 33.63
             }
           },
           "nav_history": [
@@ -6400,10 +6387,38 @@
               "id": "S1-0003",
               "session": "us",
               "price_time": "2026-12-28T16:23:00+01:00"
+            },
+            {
+              "timestamp": "2026-12-29T16:22:59+01:00",
+              "strategy": "S1_momentum_leaders",
+              "symbol": "MU",
+              "exchange": "NYSE/Nasdaq",
+              "region": "us",
+              "side": "sell",
+              "quantity": 70,
+              "reference_price": 727.255,
+              "fill_price": 726.891372,
+              "currency": "USD",
+              "fx_rate_to_chf": 0.8661,
+              "gross_chf": 44069.24,
+              "commission_chf": 112.02,
+              "fee_breakdown": {
+                "degiro_commission_handling_chf": 1.85,
+                "autofx_chf": 110.17,
+                "transaction_tax_chf": 0.0
+              },
+              "slippage_bps": 5,
+              "rationale": "[live us session; signal 2026-12-28 close] ^GSPC regime ON: top-3 blended 6/12m momentum: GMAB.CO +95%, ANET +77%, 6098.T +74%",
+              "simulated": true,
+              "realized_pnl_chf": -1175.11,
+              "net_cash_chf": 43957.22,
+              "id": "S1-0004",
+              "session": "us",
+              "price_time": "2026-12-29T16:22:58+01:00"
             }
           ],
-          "return_since_start_pct": 0.007,
-          "last_rebalance": "2026-12-28T16:23:06+01:00",
+          "return_since_start_pct": -0.768,
+          "last_rebalance": "2026-12-29T16:22:59+01:00",
           "pending_plan": {
             "signal_date": "2026-12-28",
             "targets": {
@@ -9308,7 +9323,7 @@
         "live": {
           "status": "invested",
           "cash_chf": 68719.89,
-          "nav_chf": 136455.67,
+          "nav_chf": 136001.47,
           "positions": {
             "BHC": {
               "shares": 4544,
@@ -9316,12 +9331,12 @@
               "currency": "USD",
               "exchange": "NYSE/Nasdaq",
               "region": "us",
-              "last_price": 8.61,
-              "fx_to_chf": 0.8643,
-              "price_time": "2026-12-28T22:00:02+01:00",
-              "market_value_chf": 33814.73,
-              "unrealized_chf": -217.56,
-              "weight_pct": 24.78
+              "last_price": 8.47,
+              "fx_to_chf": 0.8661,
+              "price_time": "2026-12-29T16:22:37+01:00",
+              "market_value_chf": 33334.18,
+              "unrealized_chf": -698.11,
+              "weight_pct": 24.51
             },
             "PME.AX": {
               "shares": 222,
@@ -9330,11 +9345,11 @@
               "exchange": "Australian Securities Exchange",
               "region": "asia",
               "last_price": 270.98,
-              "fx_to_chf": 0.5638700417536534,
+              "fx_to_chf": 0.5643080531665363,
               "price_time": "2026-12-29T06:10:21+01:00",
-              "market_value_chf": 33921.05,
-              "unrealized_chf": -17.07,
-              "weight_pct": 24.86
+              "market_value_chf": 33947.4,
+              "unrealized_chf": 9.28,
+              "weight_pct": 24.96
             }
           },
           "nav_history": [
@@ -9460,7 +9475,7 @@
               "price_time": "2026-12-29T02:35:44+01:00"
             }
           ],
-          "return_since_start_pct": -0.172,
+          "return_since_start_pct": -0.504,
           "last_rebalance": "2026-12-29T02:55:50+01:00",
           "pending_plan": null,
           "last_completed_plan": {
