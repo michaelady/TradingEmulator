@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2026-12-30T09:37:00+01:00",
+  "generated_at": "2026-12-30T16:17:08+01:00",
   "as_of": "2026-12-29",
   "inception_date": "2026-12-11",
   "source": {
@@ -3842,7 +3842,7 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2026-12-30T09:37:00+01:00",
+    "live_last_run": "2026-12-30T16:17:08+01:00",
     "indicators_last_close": {
       "^GSPC": {
         "close": 7393.3999,
@@ -4439,56 +4439,6 @@
     },
     "session_runs": [
       {
-        "session": "us",
-        "at": "2026-12-25T16:19:11+01:00",
-        "forced": false,
-        "signal_date": "2026-12-24",
-        "open_instruments": [],
-        "strategies": {
-          "S1_momentum_leaders": {
-            "fills": [],
-            "deferred": [
-              [
-                "buy",
-                99,
-                "GMAB.CO",
-                "exchange closed / not in this session"
-              ],
-              [
-                "buy",
-                69,
-                "MU",
-                "exchange closed / not in this session"
-              ],
-              [
-                "buy",
-                224,
-                "ANET",
-                "exchange closed / not in this session"
-              ]
-            ]
-          },
-          "S2_leveraged_trend": "no orders (holdings match latest targets)",
-          "S3_breakout_hybrid": {
-            "fills": [],
-            "deferred": [
-              [
-                "buy",
-                224,
-                "PME.AX",
-                "exchange closed / not in this session"
-              ],
-              [
-                "buy",
-                4529,
-                "BHC",
-                "exchange closed / not in this session"
-              ]
-            ]
-          }
-        }
-      },
-      {
         "session": "asia",
         "at": "2026-12-28T02:53:45+01:00",
         "forced": false,
@@ -4791,6 +4741,22 @@
         "forced": false,
         "signal_date": "2026-12-29",
         "open_instruments": [
+          "GMAB.CO"
+        ],
+        "strategies": {
+          "S1_momentum_leaders": "no orders (holdings match latest targets)",
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
+        }
+      },
+      {
+        "session": "us",
+        "at": "2026-12-30T16:17:08+01:00",
+        "forced": false,
+        "signal_date": "2026-12-29",
+        "open_instruments": [
+          "ANET",
+          "BHC",
           "GMAB.CO"
         ],
         "strategies": {
@@ -6187,7 +6153,7 @@
         "live": {
           "status": "invested",
           "cash_chf": 89.52,
-          "nav_chf": 135464.43,
+          "nav_chf": 136123.58,
           "positions": {
             "GMAB.CO": {
               "shares": 99,
@@ -6195,12 +6161,12 @@
               "currency": "DKK",
               "exchange": "Nasdaq Copenhagen",
               "region": "europe",
-              "last_price": 3743.0,
-              "fx_to_chf": 0.12320949447054982,
-              "price_time": "2026-12-30T09:36:39+01:00",
-              "market_value_chf": 45656.14,
-              "unrealized_chf": 344.4,
-              "weight_pct": 33.7
+              "last_price": 3735.0,
+              "fx_to_chf": 0.12314200939820269,
+              "price_time": "2026-12-30T16:16:47+01:00",
+              "market_value_chf": 45533.61,
+              "unrealized_chf": 221.87,
+              "weight_pct": 33.45
             },
             "ANET": {
               "shares": 224,
@@ -6208,12 +6174,12 @@
               "currency": "USD",
               "exchange": "NYSE/Nasdaq",
               "region": "us",
-              "last_price": 232.72,
-              "fx_to_chf": 0.8679,
-              "price_time": "2026-12-29T22:00:02+01:00",
-              "market_value_chf": 45243.0,
-              "unrealized_chf": -139.34,
-              "weight_pct": 33.4
+              "last_price": 236.871,
+              "fx_to_chf": 0.8674,
+              "price_time": "2026-12-30T16:16:32+01:00",
+              "market_value_chf": 46023.47,
+              "unrealized_chf": 641.13,
+              "weight_pct": 33.81
             },
             "6098.T": {
               "shares": 500,
@@ -6222,11 +6188,11 @@
               "exchange": "Tokyo Stock Exchange",
               "region": "asia",
               "last_price": 16650.0,
-              "fx_to_chf": 0.005342435397097024,
+              "fx_to_chf": 0.005342580502106482,
               "price_time": "2026-12-30T07:30:00+01:00",
-              "market_value_chf": 44475.77,
-              "unrealized_chf": -255.82,
-              "weight_pct": 32.83
+              "market_value_chf": 44476.98,
+              "unrealized_chf": -254.61,
+              "weight_pct": 32.67
             }
           },
           "nav_history": [
@@ -6297,8 +6263,8 @@
             },
             {
               "date": "2026-12-30",
-              "nav_chf": 135464.43,
-              "note": "europe session run"
+              "nav_chf": 136123.58,
+              "note": "us session run"
             }
           ],
           "trades": [
@@ -6439,7 +6405,7 @@
               "price_time": "2026-12-30T02:41:54+01:00"
             }
           ],
-          "return_since_start_pct": -0.897,
+          "return_since_start_pct": -0.415,
           "last_rebalance": "2026-12-30T02:57:06+01:00",
           "pending_plan": null,
           "last_completed_plan": {
@@ -7309,7 +7275,7 @@
             {
               "date": "2026-12-30",
               "nav_chf": 136690.3,
-              "note": "europe session run"
+              "note": "us session run"
             }
           ],
           "trades": [],
@@ -9310,7 +9276,7 @@
         "live": {
           "status": "invested",
           "cash_chf": 68719.89,
-          "nav_chf": 136550.56,
+          "nav_chf": 136572.69,
           "positions": {
             "BHC": {
               "shares": 4544,
@@ -9318,12 +9284,12 @@
               "currency": "USD",
               "exchange": "NYSE/Nasdaq",
               "region": "us",
-              "last_price": 8.58,
-              "fx_to_chf": 0.8679,
-              "price_time": "2026-12-29T22:00:02+01:00",
-              "market_value_chf": 33837.27,
-              "unrealized_chf": -195.02,
-              "weight_pct": 24.78
+              "last_price": 8.6,
+              "fx_to_chf": 0.8674,
+              "price_time": "2026-12-30T16:16:20+01:00",
+              "market_value_chf": 33896.6,
+              "unrealized_chf": -135.69,
+              "weight_pct": 24.82
             },
             "PME.AX": {
               "shares": 222,
@@ -9332,11 +9298,11 @@
               "exchange": "Australian Securities Exchange",
               "region": "asia",
               "last_price": 272.09,
-              "fx_to_chf": 0.5627674750356634,
+              "fx_to_chf": 0.562151652624757,
               "price_time": "2026-12-30T06:10:23+01:00",
-              "market_value_chf": 33993.4,
-              "unrealized_chf": 55.28,
-              "weight_pct": 24.89
+              "market_value_chf": 33956.2,
+              "unrealized_chf": 18.08,
+              "weight_pct": 24.86
             }
           },
           "nav_history": [
@@ -9407,8 +9373,8 @@
             },
             {
               "date": "2026-12-30",
-              "nav_chf": 136550.56,
-              "note": "europe session run"
+              "nav_chf": 136572.69,
+              "note": "us session run"
             }
           ],
           "trades": [
@@ -9467,7 +9433,7 @@
               "price_time": "2026-12-29T02:35:44+01:00"
             }
           ],
-          "return_since_start_pct": -0.102,
+          "return_since_start_pct": -0.086,
           "last_rebalance": "2026-12-29T02:55:50+01:00",
           "pending_plan": null,
           "last_completed_plan": {
