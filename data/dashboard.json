@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2027-01-01T02:57:11+01:00",
+  "generated_at": "2027-01-01T09:36:49+01:00",
   "as_of": "2026-12-31",
   "inception_date": "2026-12-11",
   "source": {
@@ -3878,7 +3878,7 @@
       }
     },
     "live_start_date": "2026-12-14",
-    "live_last_run": "2027-01-01T02:57:11+01:00",
+    "live_last_run": "2027-01-01T09:36:48+01:00",
     "indicators_last_close": {
       "^GSPC": {
         "close": 7265.6099,
@@ -4475,36 +4475,6 @@
     },
     "session_runs": [
       {
-        "session": "europe",
-        "at": "2026-12-29T09:36:23+01:00",
-        "forced": false,
-        "signal_date": "2026-12-28",
-        "open_instruments": [
-          "GMAB.CO"
-        ],
-        "strategies": {
-          "S1_momentum_leaders": {
-            "fills": [],
-            "deferred": [
-              [
-                "sell",
-                70,
-                "MU",
-                "exchange closed / not in this session"
-              ],
-              [
-                "buy",
-                500,
-                "6098.T",
-                "exchange closed / not in this session"
-              ]
-            ]
-          },
-          "S2_leveraged_trend": "no orders (holdings match latest targets)",
-          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
-        }
-      },
-      {
         "session": "us",
         "at": "2026-12-29T16:22:59+01:00",
         "forced": false,
@@ -4635,6 +4605,28 @@
       {
         "session": "asia",
         "at": "2027-01-01T02:57:11+01:00",
+        "forced": false,
+        "signal_date": "2026-12-31",
+        "open_instruments": [],
+        "strategies": {
+          "S1_momentum_leaders": {
+            "fills": [],
+            "deferred": [
+              [
+                "sell",
+                100,
+                "6098.T",
+                "exchange closed / not in this session"
+              ]
+            ]
+          },
+          "S2_leveraged_trend": "no orders (holdings match latest targets)",
+          "S3_breakout_hybrid": "no orders (holdings match latest targets)"
+        }
+      },
+      {
+        "session": "europe",
+        "at": "2027-01-01T09:36:48+01:00",
         "forced": false,
         "signal_date": "2026-12-31",
         "open_instruments": [],
@@ -6042,7 +6034,7 @@
         "live": {
           "status": "invested (orders pending)",
           "cash_chf": 89.52,
-          "nav_chf": 134916.9,
+          "nav_chf": 135018.21,
           "positions": {
             "GMAB.CO": {
               "shares": 99,
@@ -6051,11 +6043,11 @@
               "exchange": "Nasdaq Copenhagen",
               "region": "europe",
               "last_price": 3727.0,
-              "fx_to_chf": 0.12326004484747627,
+              "fx_to_chf": 0.12330235378735527,
               "price_time": "2026-12-30T16:59:50+01:00",
-              "market_value_chf": 45479.63,
-              "unrealized_chf": 167.89,
-              "weight_pct": 33.71
+              "market_value_chf": 45495.24,
+              "unrealized_chf": 183.5,
+              "weight_pct": 33.7
             },
             "ANET": {
               "shares": 224,
@@ -6064,11 +6056,11 @@
               "exchange": "NYSE/Nasdaq",
               "region": "us",
               "last_price": 228.02,
-              "fx_to_chf": 0.874,
+              "fx_to_chf": 0.8743,
               "price_time": "2026-12-31T22:00:03+01:00",
-              "market_value_chf": 44640.84,
-              "unrealized_chf": -741.5,
-              "weight_pct": 33.09
+              "market_value_chf": 44656.17,
+              "unrealized_chf": -726.17,
+              "weight_pct": 33.07
             },
             "6098.T": {
               "shares": 500,
@@ -6077,11 +6069,11 @@
               "exchange": "Tokyo Stock Exchange",
               "region": "asia",
               "last_price": 16650.0,
-              "fx_to_chf": 0.005370199692780338,
+              "fx_to_chf": 0.00537865272223931,
               "price_time": "2026-12-30T07:30:00+01:00",
-              "market_value_chf": 44706.91,
-              "unrealized_chf": -24.68,
-              "weight_pct": 33.14
+              "market_value_chf": 44777.28,
+              "unrealized_chf": 45.69,
+              "weight_pct": 33.16
             }
           },
           "nav_history": [
@@ -6162,8 +6154,8 @@
             },
             {
               "date": "2027-01-01",
-              "nav_chf": 134916.9,
-              "note": "asia session run"
+              "nav_chf": 135018.21,
+              "note": "europe session run"
             }
           ],
           "trades": [
@@ -6304,7 +6296,7 @@
               "price_time": "2026-12-30T02:41:54+01:00"
             }
           ],
-          "return_since_start_pct": -1.297,
+          "return_since_start_pct": -1.223,
           "last_rebalance": "2026-12-30T02:57:06+01:00",
           "pending_plan": {
             "signal_date": "2026-12-31",
@@ -6317,7 +6309,7 @@
             "created_at": "2027-01-01T02:57:11+01:00",
             "created_session": "asia",
             "fresh": false,
-            "attempts": 1,
+            "attempts": 2,
             "status": "pending - exchange(s) closed",
             "deferred": [
               {
@@ -6330,8 +6322,8 @@
               }
             ],
             "last_attempt": {
-              "at": "2027-01-01T02:57:11+01:00",
-              "session": "asia",
+              "at": "2027-01-01T09:36:48+01:00",
+              "session": "europe",
               "fills": 0
             },
             "skipped_small_resizes": [
@@ -6339,8 +6331,8 @@
                 "symbol": "GMAB.CO",
                 "side": "sell",
                 "quantity": 2,
-                "value_chf": 918.78,
-                "threshold_chf": 4047.51
+                "value_chf": 919.1,
+                "threshold_chf": 4050.55
               }
             ],
             "had_fills": false
@@ -7222,7 +7214,7 @@
             {
               "date": "2027-01-01",
               "nav_chf": 136690.3,
-              "note": "asia session run"
+              "note": "europe session run"
             }
           ],
           "trades": [],
@@ -9223,7 +9215,7 @@
         "live": {
           "status": "invested",
           "cash_chf": 68719.89,
-          "nav_chf": 136039.62,
+          "nav_chf": 136062.72,
           "positions": {
             "BHC": {
               "shares": 4544,
@@ -9232,11 +9224,11 @@
               "exchange": "NYSE/Nasdaq",
               "region": "us",
               "last_price": 8.39,
-              "fx_to_chf": 0.874,
+              "fx_to_chf": 0.8743,
               "price_time": "2026-12-31T22:00:02+01:00",
-              "market_value_chf": 33320.52,
-              "unrealized_chf": -711.77,
-              "weight_pct": 24.49
+              "market_value_chf": 33331.95,
+              "unrealized_chf": -700.34,
+              "weight_pct": 24.5
             },
             "PME.AX": {
               "shares": 222,
@@ -9245,11 +9237,11 @@
               "exchange": "Australian Securities Exchange",
               "region": "asia",
               "last_price": 270.5,
-              "fx_to_chf": 0.5661721837144522,
+              "fx_to_chf": 0.5663665219926151,
               "price_time": "2026-12-31T04:10:14+01:00",
-              "market_value_chf": 33999.21,
-              "unrealized_chf": 61.09,
-              "weight_pct": 24.99
+              "market_value_chf": 34010.88,
+              "unrealized_chf": 72.76,
+              "weight_pct": 25.0
             }
           },
           "nav_history": [
@@ -9330,8 +9322,8 @@
             },
             {
               "date": "2027-01-01",
-              "nav_chf": 136039.62,
-              "note": "asia session run"
+              "nav_chf": 136062.72,
+              "note": "europe session run"
             }
           ],
           "trades": [
@@ -9390,7 +9382,7 @@
               "price_time": "2026-12-29T02:35:44+01:00"
             }
           ],
-          "return_since_start_pct": -0.476,
+          "return_since_start_pct": -0.459,
           "last_rebalance": "2026-12-29T02:55:50+01:00",
           "pending_plan": null,
           "last_completed_plan": {
