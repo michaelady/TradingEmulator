@@ -3,7 +3,7 @@
   "disclaimer": "SIMULATION ONLY. Paper trading emulator; no real orders are ever placed and no brokerage is connected. All balances, trades and P&L are simulated.",
   "base_currency": "CHF",
   "timezone": "Europe/Zurich",
-  "generated_at": "2027-01-01T22:39:12+01:00",
+  "generated_at": "2027-01-01T22:48:35+01:00",
   "as_of": "2026-12-31",
   "inception_date": "2026-12-11",
   "source": {
@@ -6032,7 +6032,7 @@
           }
         ],
         "live": {
-          "status": "invested (orders pending)",
+          "status": "invested",
           "cash_chf": 89.52,
           "nav_chf": 135018.21,
           "positions": {
@@ -6298,7 +6298,8 @@
           ],
           "return_since_start_pct": -1.223,
           "last_rebalance": "2026-12-30T02:57:06+01:00",
-          "pending_plan": {
+          "pending_plan": null,
+          "last_completed_plan": {
             "signal_date": "2026-12-31",
             "targets": {
               "GMAB.CO": 0.3333,
@@ -6310,17 +6311,8 @@
             "created_session": "asia",
             "fresh": false,
             "attempts": 2,
-            "status": "pending - exchange(s) closed",
-            "deferred": [
-              {
-                "symbol": "6098.T",
-                "side": "sell",
-                "quantity": 100,
-                "exchange": "Tokyo Stock Exchange",
-                "reason": "exchange closed / not in this session",
-                "next_session": "asia"
-              }
-            ],
+            "status": "complete",
+            "deferred": [],
             "last_attempt": {
               "at": "2027-01-01T09:36:48+01:00",
               "session": "europe",
@@ -6335,44 +6327,11 @@
                 "threshold_chf": 4050.55
               }
             ],
-            "had_fills": false
-          },
-          "last_completed_plan": {
-            "signal_date": "2026-12-29",
-            "targets": {
-              "GMAB.CO": 0.3333,
-              "ANET": 0.3333,
-              "6098.T": 0.3333
-            },
-            "reason": "^GSPC regime ON: top-3 blended 6/12m momentum: GMAB.CO +95%, ANET +77%, 6098.T +74%",
-            "created_at": "2026-12-30T02:57:06+01:00",
-            "created_session": "asia",
-            "fresh": true,
-            "attempts": 1,
-            "status": "complete",
-            "deferred": [],
-            "last_attempt": {
-              "at": "2026-12-30T02:57:06+01:00",
-              "session": "asia",
-              "fills": 1
-            },
-            "skipped_small_resizes": [
-              {
-                "symbol": "GMAB.CO",
-                "side": "sell",
-                "quantity": 1,
-                "value_chf": 456.36,
-                "threshold_chf": 4056.84
-              },
-              {
-                "symbol": "ANET",
-                "side": "sell",
-                "quantity": 3,
-                "value_chf": 605.72,
-                "threshold_chf": 4056.84
-              }
-            ],
-            "completed_at": "2026-12-30T02:57:06+01:00"
+            "had_fills": false,
+            "recomputed_at": "2027-01-01T22:45:04+01:00",
+            "recompute_note": "pending orders recomputed offline on 2027-01-01 after the board-lot rounding fix (a held name is resized only to the lot quantity closest to its target; the current holding is kept when at least as close); no fills",
+            "completed_at": "2027-01-01T22:45:04+01:00",
+            "completion_note": "the deferred lot-rounding sell was an artifact; remaining orders are small resizes skipped by the minimum-trade rule"
           }
         },
         "comparison_vs_previous": {
